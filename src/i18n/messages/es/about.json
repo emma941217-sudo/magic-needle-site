@@ -1,0 +1,58 @@
+{
+  "title": "Sobre la clínica",
+  "lead": "Magic Needle es una clínica integrativa en Chino, California. Unimos la Medicina China clásica con la ciencia moderna del movimiento para que el tratamiento sea preciso, cómodo y fácil de llevar a la vida diaria.",
+  "howTitle": "Cómo trabajamos",
+  "items": [
+    {
+      "icon": "channel",
+      "title": "Palpación de canales",
+      "text": "Empezamos con las manos. Siguiendo la Teoría de Canales Aplicada de Wang Ju-Yi, palpamos los canales en busca de nódulos, tensión y cambios de temperatura, y lo que encontramos decide dónde tratar."
+    },
+    {
+      "icon": "chrono",
+      "title": "Crono-acupuntura",
+      "text": "Zi-Wu Liu-Zhu describe cómo circulan el qi y la sangre por los canales a lo largo del día. Lo usamos para orientar la selección de puntos y el momento de la atención."
+    },
+    {
+      "icon": "tung",
+      "title": "Acupuntura Tung",
+      "text": "Un sistema de puntos distales que trata el cuello, la espalda y las extremidades a distancia. Es suave con las zonas doloridas y se combina bien con movimiento activo durante el tratamiento."
+    },
+    {
+      "icon": "fascia",
+      "title": "Biomecánica miofascial",
+      "text": "Observamos cómo se para, camina y levanta peso, y las líneas fasciales que unen esos movimientos. Combinamos las agujas con movimiento para que su cuerpo aproveche el nuevo rango."
+    },
+    {
+      "icon": "moxa",
+      "title": "Moxibustión robótica con IA",
+      "text": "La moxibustión es el lado cálido de la acupuntura. Nuestro equipo robótico aplica calor infrarrojo sin humo a varias articulaciones a la vez, con temperatura constante."
+    },
+    {
+      "icon": "bath",
+      "title": "Vapor y baño de hierbas",
+      "text": "La inmersión en un baño de 15 hierbas clásicas favorece la circulación y una sudoración suave, y es una forma tranquila de cerrar un ciclo de tratamiento."
+    }
+  ],
+  "visitTitle": "Cómo es una visita",
+  "steps": [
+    {
+      "t": "Una conversación",
+      "d": "Empezamos con su historia, sus objetivos y su vida diaria, incluyendo el sueño, la digestión, el movimiento y el estrés."
+    },
+    {
+      "t": "Una evaluación manual",
+      "d": "Palpación de canales, evaluación de lengua y pulso, y una mirada a su postura y movimiento."
+    },
+    {
+      "t": "Tratamiento",
+      "d": "Un protocolo de agujas personalizado, con calor infrarrojo, moxa, ventosas o trabajo manual cuando ayudan."
+    },
+    {
+      "t": "Un plan",
+      "d": "Se va con un ritmo de visitas sugerido y algunas prácticas sencillas para casa."
+    }
+  ],
+  "cta": "¿Listo para venir?",
+  "meet": "Conozca a los profesionales"
+}

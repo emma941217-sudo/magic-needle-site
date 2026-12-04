@@ -1,0 +1,94 @@
+[
+  {
+    "id": "vid-01",
+    "course": 2,
+    "motif": "channel",
+    "title": {
+      "en": "What exactly are meridians? Anatomical and fascial evidence",
+      "zh": "什么是经络？看不见摸得着吗？",
+      "es": "¿Qué son exactamente los meridianos? Evidencia anatómica y fascial"
+    },
+    "key": {
+      "en": "Sets aside the mystique and looks at the interstitium and myofascial chains as ways to understand sensations that travel along channels.",
+      "zh": "破除玄学标签，从间质组织（Interstitium）与肌筋膜链的角度，了解沿经络传导的感觉。",
+      "es": "Deja a un lado el misterio y examina el intersticio y las cadenas miofasciales para entender las sensaciones que viajan por los canales."
+    }
+  },
+  {
+    "id": "vid-02",
+    "course": 4,
+    "motif": "needle",
+    "title": {
+      "en": "The neurobiology of acupuncture: how needling affects pain",
+      "zh": "一根细针如何影响疼痛？针灸的神经生物学",
+      "es": "La neurobiología de la acupuntura: cómo influye la aguja en el dolor"
+    },
+    "key": {
+      "en": "Explains gate-control theory, local circulation and the release of endorphins and other endogenous opioids.",
+      "zh": "讲解脊髓门控理论、局部微循环，以及内啡肽等内源性阿片肽的释放。",
+      "es": "Explica la teoría de la compuerta, la circulación local y la liberación de endorfinas y otros opioides endógenos."
+    }
+  },
+  {
+    "id": "vid-03",
+    "course": 5,
+    "motif": "leaf",
+    "title": {
+      "en": "Demystifying the “four natures and five flavors” of herbs",
+      "zh": "中药的“四气五味”到底是什么？",
+      "es": "Desmitificando las «cuatro naturalezas y cinco sabores» de las hierbas"
+    },
+    "key": {
+      "en": "Looks at warm, cool, hot and cold through plant chemistry (volatile oils, alkaloids, flavonoids) and the body’s steady state.",
+      "zh": "从植物化学成分（挥发油、生物碱、黄酮类）与内环境稳态，来理解温热寒凉。",
+      "es": "Examina lo cálido, lo fresco, lo caliente y lo frío a través de la química vegetal (aceites volátiles, alcaloides, flavonoides) y el equilibrio del cuerpo."
+    }
+  },
+  {
+    "id": "vid-04",
+    "course": 0,
+    "motif": "moxa",
+    "link": "/shop/p/smokeless-moxa-warmer",
+    "title": {
+      "en": "More than just heat: the photobiomodulation science of moxa",
+      "zh": "艾灸不仅是发热：红外热辐射与热休克蛋白",
+      "es": "Más que calor: la ciencia de la fotobiomodulación de la moxa"
+    },
+    "key": {
+      "en": "Covers near- and far-infrared penetration, heat shock proteins and why steady temperature control matters.",
+      "zh": "讲解近红外与远红外的穿透深度、热休克蛋白，以及恒温控制为何重要。",
+      "es": "Cubre la penetración del infrarrojo cercano y lejano, las proteínas de choque térmico y por qué importa el control constante de la temperatura."
+    }
+  },
+  {
+    "id": "vid-05",
+    "course": 0,
+    "motif": "bath",
+    "link": "/services",
+    "title": {
+      "en": "What do cupping marks reveal? Bruising versus microcirculation",
+      "zh": "拔罐后的“黑紫印”是毒素还是淤血？",
+      "es": "¿Qué revelan las marcas de las ventosas? Hematoma frente a microcirculación"
+    },
+    "key": {
+      "en": "Explains what the marks are and why “darker means more toxins” is a myth.",
+      "zh": "说明罐印究竟是什么，并澄清“颜色越深毒素越多”的误解。",
+      "es": "Explica qué son las marcas y por qué «cuanto más oscuras, más toxinas» es un mito."
+    }
+  },
+  {
+    "id": "vid-06",
+    "course": 4,
+    "motif": "chrono",
+    "title": {
+      "en": "The vagus nerve and the ear: an anatomy primer on acupressure, breathing and somatic practice",
+      "zh": "迷走神经与耳穴：按压、呼吸与身体练习",
+      "es": "El nervio vago y el oído: introducción anatómica a la acupresión, la respiración y la práctica somática"
+    },
+    "key": {
+      "en": "Shows where the vagal branch reaches the ear, how to apply gentle pressure, and how 90/90 breathing fits in.",
+      "zh": "演示迷走神经耳支在耳部的位置与轻柔按压方式，并结合 90/90 腹式呼吸。",
+      "es": "Muestra dónde llega la rama vagal al oído, cómo aplicar una presión suave y cómo encaja la respiración 90/90."
+    }
+  }
+]

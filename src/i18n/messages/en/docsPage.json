@@ -1,0 +1,55 @@
+{
+  "title": "Our practitioners",
+  "lead": "Two licensed acupuncturists who share one approach: careful hands-on assessment, classical technique and modern movement science.",
+  "focus": "Focus areas",
+  "creds": "Training and credentials",
+  "phil": "Practice philosophy",
+  "view": "View profile",
+  "all": "All practitioners",
+  "bookWith": "Book with",
+  "licensed": "Licensed in California",
+  "eason": {
+    "slug": "eason-wan",
+    "key": "eason",
+    "name": "Eason Wan, L.Ac., DAOM Candidate",
+    "role": "Clinical Director",
+    "focus": "Orthopedic, neuro-functional and internal medicine",
+    "book": "Book with Eason",
+    "spec": [
+      "Stubborn musculoskeletal pain",
+      "Sports biomechanics and postural restoration",
+      "Neuro-functional recovery",
+      "Chrono-acupuncture",
+      "Autonomic nervous system regulation"
+    ],
+    "cred": [
+      "California Licensed Acupuncturist (L.Ac.)",
+      "Doctor of Acupuncture and Oriental Medicine (DAOM) candidate, Five Branches University",
+      "Bachelor of Medicine in Traditional Chinese Medicine, Nanjing University of Chinese Medicine",
+      "Former clinical resident, Nanjing Hospital of Chinese Medicine"
+    ],
+    "quote": "True healing happens where structural biomechanics intersect with systemic energy pathways. By mapping palpated channel changes and applying targeted functional movement, we work to release tension along neurovascular pathways, free up joint mechanics and support easier, more comfortable movement."
+  },
+  "maggie": {
+    "slug": "maggie-koo",
+    "key": "maggie",
+    "name": "Dr. Maggie Koo, DAOM, L.Ac.",
+    "role": "Associate Clinical Director",
+    "focus": "Women’s health, metabolic and cosmetic acupuncture",
+    "book": "Book with Dr. Koo",
+    "spec": [
+      "Hormonal and endocrine balance",
+      "Fertility and prenatal support",
+      "Menstrual pain and PCOS",
+      "Sleep and anxiety support",
+      "Facial rejuvenation (cosmetic acupuncture)",
+      "Clinical food therapy"
+    ],
+    "cred": [
+      "California Licensed Acupuncturist (L.Ac.)",
+      "Doctor of Acupuncture and Oriental Medicine (DAOM), Five Branches University",
+      "Clinical mentor in classical herbal food therapy and dermatological acupuncture"
+    ],
+    "quote": "External radiance is an outward reflection of internal metabolic harmony. By harmonizing the Zang-Fu organ networks, smoothing liver Qi, and deeply nourishing vital essence and blood, we support women through every biological transition with grace, vitality and balance."
+  }
+}

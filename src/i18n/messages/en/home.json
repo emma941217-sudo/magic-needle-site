@@ -1,0 +1,186 @@
+{
+  "title": "Magic Needle Acupuncture & Integrative Wellness | Chino, CA",
+  "hero": {
+    "place": "Acupuncture and integrative wellness in Chino, California",
+    "title": "Precision Classical Medicine Meets Functional Longevity",
+    "lead": "A calm, integrative clinic where classical Chinese medicine (Wang Ju-Yi’s Applied Channel Theory, chronotherapy and Tung’s Acupuncture) meets modern myofascial biomechanics, AI robotic moxibustion and medicinal hydrotherapy. We don’t chase quick symptom suppression. We work to restore your body’s structure and internal harmony.",
+    "book": "Book online",
+    "services": "Services & pricing",
+    "facts": [
+      "California-licensed acupuncturists (L.Ac.)",
+      "Open seven days, 9:00 AM to 6:00 PM, by appointment",
+      "First visit: 60 minutes, $150"
+    ],
+    "alt": "A moon gate opening onto a garden at sunrise, with a dotted line of acupoints winding through the hills."
+  },
+  "ways": {
+    "title": "One practice, four ways in",
+    "items": [
+      {
+        "k": "clinic",
+        "icon": "needle",
+        "tint": "sage",
+        "title": "Visit the clinic",
+        "text": "Acupuncture, robotic moxibustion, herbal hydrotherapy and cosmetic acupuncture with two licensed practitioners.",
+        "cta": "Explore the clinic"
+      },
+      {
+        "k": "shop",
+        "icon": "bag",
+        "tint": "ivory",
+        "title": "Shop the botanical store",
+        "text": "Herbal teas, meridian tools and botanical living essentials, shipped within the U.S.",
+        "cta": "Browse the shop"
+      },
+      {
+        "k": "learn",
+        "icon": "book",
+        "tint": "celadon",
+        "title": "Learn the practice",
+        "text": "A knowledge blog, evidence-informed videos and on-demand courses. The first lesson of every course is free.",
+        "cta": "Start learning"
+      },
+      {
+        "k": "exp",
+        "icon": "peaks",
+        "tint": "apricot",
+        "title": "Experience it in person",
+        "text": "Workshops in the Los Angeles area, a 7-day immersion camp, and wellness journeys to Taiwan and China.",
+        "cta": "See experiences"
+      }
+    ]
+  },
+  "approach": {
+    "title": "Classical roots, modern mechanics",
+    "lead": "Every plan starts with careful palpation and listening. We trace where your body holds tension along its channels and fascial lines, then combine needle work with movement and warmth so the work carries into daily life.",
+    "items": [
+      {
+        "icon": "channel",
+        "title": "Channel palpation",
+        "text": "Wang Ju-Yi’s Applied Channel Theory: hands-on mapping of channel changes to guide each treatment."
+      },
+      {
+        "icon": "chrono",
+        "title": "Chronotherapy",
+        "text": "Point selection informed by the body’s daily rhythms (Zi-Wu Liu-Zhu)."
+      },
+      {
+        "icon": "tung",
+        "title": "Tung’s Acupuncture",
+        "text": "Distal-point strategies used to ease pain and tension at a distance."
+      },
+      {
+        "icon": "fascia",
+        "title": "Myofascial biomechanics",
+        "text": "Posture and movement assessment to understand how you load joints and tissue."
+      },
+      {
+        "icon": "moxa",
+        "title": "AI robotic moxibustion",
+        "text": "Smoke-free, multi-joint infrared warmth with steady temperature control."
+      },
+      {
+        "icon": "bath",
+        "title": "Herbal steam and bath",
+        "text": "Whole-body immersion with 15 classical raw herbs to encourage circulation and a gentle sweat."
+      }
+    ]
+  },
+  "docs": {
+    "title": "Two licensed practitioners, one integrative practice",
+    "meet": "Meet",
+    "bookWith": "Book with",
+    "eason": {
+      "name": "Eason Wan, L.Ac., DAOM Candidate",
+      "role": "Clinical Director",
+      "focus": "Orthopedic, neuro-functional and internal medicine",
+      "bio": "Stubborn musculoskeletal pain, sports biomechanics and postural restoration, chrono-acupuncture and autonomic nervous system regulation.",
+      "cred": "DAOM candidate, Five Branches University. Bachelor of Medicine in TCM, Nanjing University of Chinese Medicine.",
+      "first": "Eason",
+      "btnMeet": "Meet Eason",
+      "btnBook": "Book with Eason"
+    },
+    "maggie": {
+      "name": "Dr. Maggie Koo, DAOM, L.Ac.",
+      "role": "Associate Clinical Director",
+      "focus": "Women’s health, metabolic and cosmetic acupuncture",
+      "bio": "Hormonal and endocrine balance, fertility and prenatal support, sleep and anxiety, facial rejuvenation and clinical food therapy.",
+      "cred": "DAOM, Five Branches University. Clinical mentor in classical herbal food therapy and dermatological acupuncture.",
+      "btnMeet": "Meet Dr. Koo",
+      "btnBook": "Book with Dr. Koo"
+    }
+  },
+  "services": {
+    "title": "Care you can plan around",
+    "lead": "Clear prices, with packages for ongoing care.",
+    "min": "min",
+    "book": "Book",
+    "p5": {
+      "t": "5 follow-up sessions",
+      "price": "$550",
+      "n": "Save $50. Valid for 6 months and shareable with immediate family."
+    },
+    "p10": {
+      "t": "10-session comprehensive package",
+      "price": "$1,000",
+      "n": "Save $200. Includes one complimentary robotic moxa or herbal bath session."
+    },
+    "more": "See all services, add-ons and packages"
+  },
+  "camp": {
+    "title": "7-day TCM and Daoist culture immersion camp",
+    "text": "An all-inclusive week of standing practice, qigong, Daoist classics and medicinal dinners. The first cohort meets in Los Angeles and is limited to 10 to 12 guests. Dates and pricing are being finalized: join the presale list to hear first.",
+    "items": [
+      "Mornings: Daoist standing practice and moving qigong",
+      "Afternoons: Daoist classics and cultural arts",
+      "Evenings: medicinal-food dinners",
+      "Lodging, meals, materials, a camp tee, signature snacks and keepsakes included"
+    ],
+    "note": "A cultural experience, not a medical service.",
+    "cta": "Join the presale list",
+    "ws": "Workshops from $95",
+    "alt": "A pale moon over layered misty mountains with a lone pine."
+  },
+  "ins": {
+    "title": "Check your benefits before you come in",
+    "text": "Send us your coverage details and our billing team will review your benefits, deductible and visit limits within 24 business hours. After every visit we provide an itemized superbill you can submit to your insurer for possible reimbursement, and HSA/FSA receipts are available. Coverage varies by plan.",
+    "cta": "Request benefit verification"
+  },
+  "faq": {
+    "title": "Questions we hear often",
+    "items": [
+      {
+        "q": "What happens at a first visit?",
+        "a": "Your first visit lasts about 60 minutes. It includes a full intake, channel palpation, tongue and pulse evaluation, a customized needle protocol and infrared therapy."
+      },
+      {
+        "q": "Does acupuncture hurt?",
+        "a": "The needles are hair-thin. Most people feel little more than a brief pinch, a dull ache or a warm, heavy sensation, and many find treatment deeply relaxing."
+      },
+      {
+        "q": "How many sessions will I need?",
+        "a": "It depends on your goals and how long you’ve lived with the issue. After your first visit your practitioner will outline a suggested plan, and 5- and 10-session packages are available for ongoing care."
+      },
+      {
+        "q": "Do you accept insurance?",
+        "a": "We provide an itemized superbill after every visit so you can submit it to your insurer for possible reimbursement, and you can send us your coverage details for a benefit review. Coverage varies by plan."
+      },
+      {
+        "q": "What is the cancellation policy?",
+        "a": "Please give at least 24 hours’ notice to cancel or reschedule. A card on file holds your appointment, and late cancellations or missed visits may be charged."
+      },
+      {
+        "q": "Can I shop or learn without visiting?",
+        "a": "Yes. Our botanical store ships within the U.S., and the blog, videos and courses are open to everyone online. The first lesson of every course is free."
+      }
+    ]
+  },
+  "visit": {
+    "title": "Find us in Chino",
+    "hours": "Monday to Sunday, 9:00 AM to 6:00 PM",
+    "appt": "By appointment only",
+    "maps": "Open in Google Maps",
+    "call": "Call the clinic",
+    "mapAlt": "Illustrated map showing the clinic location."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Servicios y tarifas",
+  "lead": "Precios claros para cada tratamiento, con paquetes para la atención continua y planes remotos para acompañarle entre visitas.",
+  "tx": {
+    "title": "Tratamientos",
+    "lead": "Elija un tratamiento y luego un horario que le convenga. Tanto pacientes nuevos como recurrentes pueden reservar una consulta inicial."
+  },
+  "short": {
+    "title": "Sesiones cortas",
+    "lead": "Sesiones enfocadas de treinta minutos que puede reservar por separado."
+  },
+  "addons": {
+    "title": "Complementos",
+    "lead": "Agréguelos al reservar cualquier visita de 45 minutos o más."
+  },
+  "min": "min",
+  "book": "Reservar",
+  "perArea": "por zona",
+  "pk": {
+    "title": "Paquetes",
+    "lead": "Pague por adelantado un ciclo de visitas y ahorre. Los paquetes se compran en línea y se registran en su cuenta.",
+    "buy": "Comprar paquete",
+    "p5": {
+      "t": "Paquete de 5 sesiones de seguimiento",
+      "facts": [
+        "Ahorre $50",
+        "Válido por 6 meses",
+        "Compartible con familiares directos"
+      ]
+    },
+    "p10": {
+      "t": "Paquete integral de 10 sesiones",
+      "facts": [
+        "Ahorre $200",
+        "Incluye una sesión de moxibustión robótica o baño de hierbas"
+      ]
+    }
+  },
+  "plans": {
+    "title": "Planes de acompañamiento remoto",
+    "lead": "Acompañamiento personalizado por video y mensajes entre visitas. Empiece con 30 días o elija un plan de 180 días.",
+    "avail": "Los servicios remotos están disponibles donde nuestros profesionales están autorizados a ejercer. La disponibilidad se confirma al pagar.",
+    "renew": "Se renueva automáticamente hasta que lo cancele. Puede cancelar en cualquier momento desde su cuenta, y el precio y la fecha de renovación se muestran antes de pagar.",
+    "d30": "30 días",
+    "d180": "180 días",
+    "choose": "Elegir",
+    "forLabel": "Pensado para",
+    "incl": "Qué incluye",
+    "bonus": "Incluido con el plan de 180 días",
+    "food": {
+      "t": "Plan personalizado de terapia alimentaria medicinal",
+      "who": "Profesionales con mucho estrés, recuperación posparto, inquietudes metabólicas y fatiga digestiva crónica.",
+      "items": [
+        "Una evaluación inicial por video de 30 minutos con fotos de la lengua, digestión, ritmo de trabajo y viajes, y lo que tiene en su despensa.",
+        "Una guía alimentaria quincenal adaptada a su constitución y a los 24 términos solares, con caldos herbales medidos al gramo y listas de compras para mercados del sur de California (Whole Foods, 99 Ranch, H Mart).",
+        "Apoyo por mensajes de lunes a viernes para elegir en restaurantes, sustituir ingredientes y viajar.",
+        "Una revisión de progreso de 15 minutos cada 14 días para actualizar su plan."
+      ],
+      "bonus": "Un paquete inicial de caldo medicinal de temporada y una ventana de reservas VIP por telesalud."
+    },
+    "move": {
+      "t": "Prescripción personalizada de movimiento y biomecánica",
+      "who": "Tensión en cuello, zona lumbar y postura, estabilidad del suelo pélvico, y adultos activos que desean una práctica de movimiento guiada y con base clínica.",
+      "items": [
+        "Una evaluación de movimiento por video de 30 minutos: mecánica del pie, simetría pélvica, caja torácica, movilidad espinal y respiración.",
+        "Una rutina que combina qigong médico (Baduanjin, Xianren Roufu, Yi Jin Jing) con entrenamiento funcional (DNS, estabilización en espiral, marcha).",
+        "Una biblioteca de videos HD personalizada con ángulos articulares, ritmo de respiración y trayectorias de movimiento adaptados a sus límites.",
+        "Corrección de la técnica: envíe hasta 3 videos de movimiento por semana y reciba una respuesta en audio en 24 horas hábiles.",
+        "Una reevaluación mensual del rango de movimiento, el equilibrio y el dolor (EVA) para progresar en su entrenamiento."
+      ],
+      "bonus": "Un kit de bola para liberación de la fascia, bandas de resistencia y acceso VIP de seguimiento."
+    }
+  },
+  "insNote": "¿Usará seguro?",
+  "insLink": "Solicitar revisión de beneficios"
+}

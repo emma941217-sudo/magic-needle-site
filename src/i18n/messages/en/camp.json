@@ -1,0 +1,262 @@
+{
+  "tbd": "To be announced",
+  "tabs": {
+    "culture": "Culture immersion",
+    "wellness": "Wellness immersion",
+    "label": "Choose a camp style"
+  },
+  "v": {
+    "culture": {
+      "title": "Seven days inside Daoist culture",
+      "lead": "Practice the movement arts, read the classics and make things with your hands, with Chinese medicine at the table every evening.",
+      "points": [
+        "The classics: Daodejing and Zhuangzi",
+        "Cultural arts: BaZi, talismans, feng shui, face and palm reading",
+        "Daily qigong and standing practice",
+        "A medicinal dinner every evening"
+      ],
+      "who": "For curious people who want to experience Daoist culture first-hand. No experience needed."
+    },
+    "wellness": {
+      "title": "Seven days to learn how to eat, move and rest the Chinese-medicine way",
+      "lead": "Learn everyday Chinese-medicine habits from two licensed acupuncturists: daily qigong, seasonal medicinal dinners and unhurried afternoons that show you how to take it all home.",
+      "points": [
+        "Daily qigong and standing practice",
+        "Medicinal dinners and food basics",
+        "Seasons, constitution and daily rhythm",
+        "Cultural afternoons: Daoist classics and traditional arts"
+      ],
+      "who": "For people who want practical habits for daily rhythm, energy and stress. No experience needed."
+    }
+  },
+  "cta": {
+    "join": "Join the presale list",
+    "joinFull": "Join the waitlist",
+    "week": "See the week"
+  },
+  "facts": {
+    "title": "The camp at a glance",
+    "dur": "Length",
+    "durV": "7 days, all-inclusive",
+    "dates": "Dates",
+    "where": "Where",
+    "whereV": "Los Angeles area. The venue is announced with the dates.",
+    "size": "Group size",
+    "sizeV": "10 to 12 guests",
+    "price": "Price",
+    "deposit": "Deposit"
+  },
+  "incl": {
+    "title": "What’s included",
+    "items": [
+      "Lodging",
+      "All meals, with a medicinal dinner every evening",
+      "Course materials",
+      "A camp T-shirt",
+      "Signature snacks",
+      "Keepsakes to take home, including the feng shui bowl you make"
+    ],
+    "note": "Travel to Los Angeles is arranged by you."
+  },
+  "week": {
+    "title": "A week at camp",
+    "lead": "Mornings are for movement, afternoons for study and craft, evenings for medicinal dinners. This is the draft schedule; details are finalized before the first cohort.",
+    "day": "Day",
+    "am": "Morning",
+    "pm": "Afternoon",
+    "eve": "Evening"
+  },
+  "days": [
+    {
+      "t": "Arrival and opening",
+      "am": {
+        "t": "Arrival and settling in",
+        "d": "Check in, meet the group and learn the basic standing posture (zhan zhuang) that the week builds on."
+      },
+      "pm": {
+        "t": "Daodejing: the way of softness",
+        "d": "An introduction to the Daoist classic, read slowly and discussed together."
+      },
+      "eve": {
+        "t": "Welcome dinner",
+        "d": "A medicinal dinner built around warming roots and grains."
+      }
+    },
+    {
+      "t": "The Five Animals",
+      "am": {
+        "t": "Wuqinxi, the Five Animals",
+        "d": "A movement set inspired by the tiger, deer, bear, ape and crane."
+      },
+      "pm": {
+        "t": "Zhuangzi: freedom and play",
+        "d": "Stories from the Zhuangzi and what they ask of everyday life."
+      },
+      "eve": {
+        "t": "Wood-phase dinner",
+        "d": "Green, lightly sour dishes drawn from the Wood phase of the Five Phases."
+      }
+    },
+    {
+      "t": "The Eight Brocades",
+      "am": {
+        "t": "Baduanjin, the Eight Brocades",
+        "d": "A gentle eight-movement set that links breath, spine and shoulders."
+      },
+      "pm": {
+        "t": "Four Pillars (BaZi)",
+        "d": "An introduction to Chinese birth-chart reading as a cultural lens on timing and temperament."
+      },
+      "eve": {
+        "t": "Fire-phase dinner",
+        "d": "Bitter greens and red ingredients from the Fire phase."
+      }
+    },
+    {
+      "t": "The Six Healing Sounds",
+      "am": {
+        "t": "Liu Zi Jue, the Six Healing Sounds",
+        "d": "Breath and sound practice, each tone paired with a traditional organ association."
+      },
+      "pm": {
+        "t": "Talismans and the Five Phases",
+        "d": "The history and symbolism of Daoist talismans, and how the Five Phases organize them."
+      },
+      "eve": {
+        "t": "Earth-phase dinner",
+        "d": "Golden, gently sweet dishes from the Earth phase."
+      }
+    },
+    {
+      "t": "Changing sinews and space",
+      "am": {
+        "t": "Yi Jin Jing, the Sinew-Changing Classic",
+        "d": "Slow, strong stretching and holding postures."
+      },
+      "pm": {
+        "t": "Feng shui and the feng shui bowl",
+        "d": "Principles of space and flow, then you make a bowl of your own to take home."
+      },
+      "eve": {
+        "t": "Metal-phase dinner",
+        "d": "White, lightly pungent dishes from the Metal phase."
+      }
+    },
+    {
+      "t": "The Seven Stars",
+      "am": {
+        "t": "Qixing Gong, the Seven Stars practice",
+        "d": "A Daoist movement practice taught by your instructors."
+      },
+      "pm": {
+        "t": "Palm and face reading",
+        "d": "A playful introduction to the traditional reading of hands and faces."
+      },
+      "eve": {
+        "t": "Water-phase dinner",
+        "d": "Dark, deeply savory dishes from the Water phase."
+      }
+    },
+    {
+      "t": "Self-care and closing",
+      "am": {
+        "t": "Sun Simiao’s thirteen health methods",
+        "d": "Simple daily self-care routines from the Tang-dynasty physician, to keep practicing at home."
+      },
+      "pm": {
+        "t": "Quanzhen Daoism: cultivating nature and life",
+        "d": "An introduction to the Quanzhen school’s paired path of inner cultivation, then a closing circle."
+      },
+      "eve": {
+        "t": "Farewell feast",
+        "d": "A five-color table that brings the week together."
+      }
+    }
+  ],
+  "team": {
+    "title": "Your teachers",
+    "both": "Both teachers lead the afternoon sessions.",
+    "lic": "Licensed acupuncturists in California",
+    "eason": {
+      "n": "Eason Wan, L.Ac.",
+      "d": "Leads the daily qigong and movement practice. Rehabilitation, exercise prescription and qigong-daoyin."
+    },
+    "maggie": {
+      "n": "Dr. Maggie Koo, DAOM, L.Ac.",
+      "d": "Leads the medicinal dinners and food teaching. Medicinal food therapy, nutrition and constitution."
+    },
+    "profile": "View profile"
+  },
+  "how": {
+    "title": "How the presale works",
+    "steps": [
+      "Apply with a few details: movement and health notes, dietary needs and an emergency contact.",
+      "We review your application and reply by email.",
+      "Pay a deposit to reserve your seat once dates and pricing are announced.",
+      "Pay the balance before the camp.",
+      "Sign the e-waiver and receive your pre-arrival guide."
+    ],
+    "refund": "If the camp doesn’t reach its minimum group size, you receive a full refund."
+  },
+  "form": {
+    "title": "Join the presale list",
+    "titleFull": "Join the waitlist",
+    "name": "Full name",
+    "email": "Email address",
+    "phone": "Phone",
+    "style": "Which camp style interests you?",
+    "either": "Either one",
+    "seats": "Seats",
+    "seatsOne": "1 seat",
+    "seatsTwo": "2 seats",
+    "move": "Movement and health notes",
+    "moveHelp": "Optional. Mention anything that affects standing or moving practice, such as injuries or limits, so we can plan. This is not for emergencies.",
+    "diet": "Dietary needs and allergies",
+    "dietHelp": "Optional. Dinners are planned around the group.",
+    "ec": "Emergency contact",
+    "ecName": "Contact name",
+    "ecPhone": "Contact phone",
+    "consent": "I agree to be contacted about this camp. I understand it is a cultural and educational experience, not medical care.",
+    "submit": "Join the list",
+    "submitFull": "Join the waitlist",
+    "done": "You’re on the list",
+    "doneText": "We’ll email you when dates and pricing are announced, and you’ll be first to get the deposit link.",
+    "ref": "Reference",
+    "pay": "Pay the deposit",
+    "preview": "Preview only: nothing was sent or stored.",
+    "again": "Add another person"
+  },
+  "note": "The camp is a cultural and educational experience. It does not diagnose or treat any condition and is not a substitute for medical care. Practices such as BaZi, talismans, feng shui and face and palm reading are offered as cultural study, with no health claims.",
+  "faq": {
+    "title": "Questions about the camp",
+    "items": [
+      {
+        "q": "Do I need any experience?",
+        "a": "No. Every practice is taught from the beginning and can be adapted to your body."
+      },
+      {
+        "q": "Is this medical care?",
+        "a": "No. The camp is a cultural and educational experience led by licensed acupuncturists. It does not diagnose or treat any condition and is not a substitute for medical care."
+      },
+      {
+        "q": "Where does it take place?",
+        "a": "The first cohort is in the Los Angeles area. The venue and lodging are announced together with the dates."
+      },
+      {
+        "q": "What does the price include?",
+        "a": "Lodging, all meals, course materials, a camp T-shirt, signature snacks and keepsakes. Travel to Los Angeles is arranged by you."
+      },
+      {
+        "q": "What if I have dietary needs or allergies?",
+        "a": "Tell us in your application. Dinners are planned around the group’s needs."
+      },
+      {
+        "q": "What if the camp doesn’t fill?",
+        "a": "We run each cohort only if it reaches its minimum group size. If it doesn’t, you receive a full refund."
+      }
+    ]
+  },
+  "last": {
+    "title": "Be first in line for the first cohort"
+  }
+}

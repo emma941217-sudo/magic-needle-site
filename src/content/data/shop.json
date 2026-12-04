@@ -1,0 +1,781 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "slug": "herbal-nutrition",
+      "tint": "sage"
+    },
+    {
+      "id": 2,
+      "slug": "meridian-tools",
+      "tint": "celadon"
+    },
+    {
+      "id": 3,
+      "slug": "botanical-living",
+      "tint": "apricot"
+    },
+    {
+      "id": 4,
+      "slug": "cultural-living",
+      "tint": "oat"
+    },
+    {
+      "id": 5,
+      "slug": "clinic-exclusive",
+      "tint": "ivory"
+    }
+  ],
+  "goals": [
+    "sleep",
+    "digestion",
+    "relax",
+    "warmth"
+  ],
+  "products": [
+    {
+      "sku": 101,
+      "slug": "moisture-balance-tea",
+      "cat": 1,
+      "price": 24,
+      "tags": [
+        "digestion"
+      ],
+      "sub": true,
+      "art": "tin",
+      "ext": false,
+      "name": {
+        "en": "Herbal Moisture Balance Tea",
+        "zh": "四神祛湿润中茶",
+        "es": "Té herbal de equilibrio de humedad"
+      },
+      "short": {
+        "en": "A mild, earthy, caffeine-free blend built on the classic Si Shen herbs, for everyday digestive comfort.",
+        "zh": "以经典四神配方为基础，佐以新会陈皮，温和、清淡、不含咖啡因，适合日常调养脾胃。",
+        "es": "Una mezcla suave, terrosa y sin cafeína basada en las hierbas clásicas Si Shen, para el bienestar digestivo de todos los días."
+      },
+      "spec": {
+        "en": "15 biodegradable pyramid tea bags (105 g)",
+        "zh": "15 个可降解三角茶包（105 克）",
+        "es": "15 bolsitas piramidales biodegradables (105 g)"
+      },
+      "ingr": {
+        "en": [
+          "Poria",
+          "Chinese yam",
+          "Lotus seed",
+          "Euryale seed",
+          "Coix seed",
+          "Aged tangerine peel (Xinhui)"
+        ],
+        "zh": [
+          "茯苓",
+          "山药",
+          "莲子",
+          "芡实",
+          "薏苡仁",
+          "新会陈皮"
+        ],
+        "es": [
+          "Poria (fuling)",
+          "Ñame chino",
+          "Semilla de loto",
+          "Semilla de euríale",
+          "Semilla de coix",
+          "Cáscara de mandarina añeja (Xinhui)"
+        ]
+      },
+      "pack": {
+        "en": "Matte tin cylinder with a foil seal",
+        "zh": "哑光圆筒铁罐，附铝箔封口",
+        "es": "Lata cilíndrica mate con sello de aluminio"
+      },
+      "related": [
+        102,
+        104,
+        204
+      ],
+      "clinic": {
+        "path": "/services",
+        "k": "food"
+      }
+    },
+    {
+      "sku": 102,
+      "slug": "deep-rest-night-tea",
+      "cat": 1,
+      "price": 28,
+      "tags": [
+        "sleep",
+        "relax"
+      ],
+      "sub": true,
+      "art": "box",
+      "ext": false,
+      "name": {
+        "en": "Deep Rest Jujube Seed & Lily Night Tea",
+        "zh": "酸枣仁百合晚安茶",
+        "es": "Té nocturno de semilla de azufaifo y lirio"
+      },
+      "short": {
+        "en": "A soothing evening blend of jujube seed, lily bulb, longan, rose and lavender to help you unwind at the end of the day.",
+        "zh": "以炒酸枣仁、百合、桂圆、玫瑰与薰衣草调配的晚间茶饮，帮助您在一天结束时放松下来。",
+        "es": "Una mezcla nocturna relajante de semilla de azufaifo, bulbo de lirio, longan, rosa y lavanda para ayudarle a desconectar al final del día."
+      },
+      "spec": {
+        "en": "14 night packets (84 g)",
+        "zh": "14 包晚安茶包（84 克）",
+        "es": "14 sobres nocturnos (84 g)"
+      },
+      "ingr": {
+        "en": [
+          "Stir-fried spiny jujube seed",
+          "Lily bulb",
+          "Longan aril",
+          "Rose petals",
+          "Lavender"
+        ],
+        "zh": [
+          "炒酸枣仁",
+          "百合",
+          "桂圆肉",
+          "重瓣红玫瑰",
+          "薰衣草"
+        ],
+        "es": [
+          "Semilla de azufaifo espinoso tostada",
+          "Bulbo de lirio",
+          "Arilo de longan",
+          "Pétalos de rosa",
+          "Lavanda"
+        ]
+      },
+      "pack": {
+        "en": "Drawer-style box with individual tear-notch sachets",
+        "zh": "抽屉式盒装，独立易撕小包",
+        "es": "Caja tipo cajón con sobres individuales de apertura fácil"
+      },
+      "related": [
+        101,
+        204,
+        303
+      ],
+      "clinic": {
+        "path": "/services",
+        "k": "food"
+      }
+    },
+    {
+      "sku": 103,
+      "slug": "polygonatum-sesame-balls",
+      "cat": 1,
+      "price": 32,
+      "tags": [
+        "warmth"
+      ],
+      "sub": true,
+      "art": "jar",
+      "ext": false,
+      "name": {
+        "en": "Nine-Steamed Polygonatum & Black Sesame Balls",
+        "zh": "九蒸九晒黄精黑芝麻丸",
+        "es": "Bolitas de polygonatum y sésamo negro, nueve veces al vapor"
+      },
+      "short": {
+        "en": "Soft, lightly sweet bites made with polygonatum prepared by the traditional nine-steaming, nine-sunning method, with black sesame and wild honey.",
+        "zh": "以传统九蒸九晒法制作的黄精，配黑芝麻与天然土蜂蜜手工制成，软糯微甘，可随身携带。",
+        "es": "Bocados suaves y ligeramente dulces con polygonatum preparado por el método tradicional de nueve cocciones al vapor y nueve secados al sol, con sésamo negro y miel silvestre."
+      },
+      "spec": {
+        "en": "20 individually wrapped pieces per jar (180 g)",
+        "zh": "每罐 20 颗独立包装（180 克）",
+        "es": "20 piezas envueltas individualmente por frasco (180 g)"
+      },
+      "ingr": {
+        "en": [
+          "Nine-steamed polygonatum (Polygonatum kingianum)",
+          "Black sesame",
+          "Black rice",
+          "Black soybean",
+          "Wild honey"
+        ],
+        "zh": [
+          "九蒸九晒黄精",
+          "黑芝麻",
+          "黑米",
+          "黑豆",
+          "天然土蜂蜜"
+        ],
+        "es": [
+          "Polygonatum cocido al vapor nueve veces (Polygonatum kingianum)",
+          "Sésamo negro",
+          "Arroz negro",
+          "Soja negra",
+          "Miel silvestre"
+        ]
+      },
+      "pack": {
+        "en": "Amber glass jar; each piece wrapped in wax paper",
+        "zh": "琥珀色玻璃罐，每颗以蜡纸单独包裹",
+        "es": "Frasco de vidrio ámbar; cada pieza envuelta en papel encerado"
+      },
+      "related": [
+        101,
+        102,
+        104
+      ],
+      "clinic": {
+        "path": "/services",
+        "k": "food"
+      }
+    },
+    {
+      "sku": 104,
+      "slug": "soup-tonic-pear-sea-coconut",
+      "cat": 1,
+      "price": 16,
+      "tags": [
+        "digestion",
+        "warmth"
+      ],
+      "sub": false,
+      "art": "pack",
+      "ext": false,
+      "name": {
+        "en": "Pear & Sea Coconut Soup Tonic Pack",
+        "zh": "清润雪梨海底椰玉竹炖汤包",
+        "es": "Paquete de sopa de pera y coco de mar"
+      },
+      "short": {
+        "en": "Pre-measured raw botanicals for a slow-simmered soup with chicken, ribs or plant-based protein. A traditional choice for dry seasons.",
+        "zh": "免称重的原药材汤料包，可与鸡肉、排骨或植物蛋白慢炖，是干燥季节的传统汤品。",
+        "es": "Botánicos crudos ya medidos para una sopa de cocción lenta con pollo, costillas o proteína vegetal. Una opción tradicional para las estaciones secas."
+      },
+      "spec": {
+        "en": "1 vacuum-sealed bundle (120 g), serves 3 to 4",
+        "zh": "1 袋真空包装（120 克），3 至 4 人份",
+        "es": "1 paquete sellado al vacío (120 g), para 3 a 4 personas"
+      },
+      "ingr": {
+        "en": [
+          "Sea coconut",
+          "Dried Asian pear",
+          "Polygonatum odoratum (Yu Zhu)",
+          "Glehnia root",
+          "Goji berry"
+        ],
+        "zh": [
+          "海底椰",
+          "雪梨干",
+          "玉竹",
+          "北沙参",
+          "宁夏枸杞"
+        ],
+        "es": [
+          "Coco de mar",
+          "Pera asiática deshidratada",
+          "Polygonatum odoratum (Yu Zhu)",
+          "Raíz de glehnia",
+          "Bayas de goji"
+        ]
+      },
+      "pack": {
+        "en": "Kraft paper vacuum pack with a clear window",
+        "zh": "牛皮纸真空袋，带透明视窗",
+        "es": "Bolsa de papel kraft sellada al vacío con ventana transparente"
+      },
+      "related": [
+        101,
+        103,
+        402
+      ],
+      "clinic": {
+        "path": "/services",
+        "k": "food"
+      }
+    },
+    {
+      "sku": 201,
+      "slug": "smokeless-moxa-warmer",
+      "cat": 2,
+      "price": 89,
+      "tags": [
+        "warmth"
+      ],
+      "sub": false,
+      "art": "device",
+      "ext": false,
+      "name": {
+        "en": "Smart Smokeless Thermal Moxa Warmer",
+        "zh": "智能恒温无烟艾灸仪（便携装）",
+        "es": "Calentador de moxa inteligente sin humo"
+      },
+      "short": {
+        "en": "Far-infrared warmth with purified wormwood gel discs: no smoke, no open flame, three temperature settings.",
+        "zh": "远红外温热结合纯化艾草凝胶片：无烟、无明火，三档控温。",
+        "es": "Calor infrarrojo lejano con discos de gel de artemisa purificada: sin humo ni llama abierta, con tres niveles de temperatura."
+      },
+      "spec": {
+        "en": "1 rechargeable unit + 20 adhesive moxa gel discs",
+        "zh": "1 台充电主机 + 20 片自粘艾草凝胶片",
+        "es": "1 unidad recargable + 20 discos adhesivos de gel de moxa"
+      },
+      "cert": [
+        "FCC",
+        "CE",
+        "RoHS"
+      ],
+      "related": [
+        204,
+        202,
+        303
+      ],
+      "clinic": {
+        "path": "/book",
+        "q": {
+          "service": "moxa"
+        },
+        "k": "moxa"
+      }
+    },
+    {
+      "sku": 202,
+      "slug": "bianstone-gua-sha",
+      "cat": 2,
+      "price": 38,
+      "tags": [
+        "relax"
+      ],
+      "sub": false,
+      "art": "stone",
+      "ext": false,
+      "name": {
+        "en": "Sibin Bianstone Gua Sha Board",
+        "zh": "泗滨砭石鱼形经络刮痧板",
+        "es": "Tabla de guasha de piedra Bian Sibin"
+      },
+      "short": {
+        "en": "A smooth fish-shaped board cut from genuine Sibin Bianstone, with contoured edges for the face, neck and back. Includes a velvet pouch.",
+        "zh": "以天然泗滨砭石切制的鱼形刮痧板，圆弧边缘适合面部、颈部与背部，附丝绒收纳袋。",
+        "es": "Una tabla lisa en forma de pez tallada en piedra Bian Sibin auténtica, con bordes contorneados para rostro, cuello y espalda. Incluye bolsa de terciopelo."
+      },
+      "spec": {
+        "en": "1 polished stone piece, about 11 × 6 cm, with velvet pouch",
+        "zh": "1 块抛光石板，约 11 × 6 厘米，附丝绒袋",
+        "es": "1 pieza de piedra pulida de unos 11 × 6 cm, con bolsa de terciopelo"
+      },
+      "pack": {
+        "en": "Rigid magnetic gift box with a bilingual instruction booklet",
+        "zh": "磁吸硬质礼盒，附中英双语使用手册",
+        "es": "Caja de regalo rígida con cierre magnético y folleto bilingüe"
+      },
+      "related": [
+        203,
+        301,
+        201
+      ],
+      "clinic": {
+        "path": "/book",
+        "q": {
+          "service": "cosmetic"
+        },
+        "k": "cosmetic"
+      }
+    },
+    {
+      "sku": 203,
+      "slug": "jiangzhen-scalp-comb",
+      "cat": 2,
+      "price": 42,
+      "tags": [
+        "relax"
+      ],
+      "sub": false,
+      "art": "comb",
+      "ext": false,
+      "name": {
+        "en": "Jiangzhen Meridian Scalp Comb",
+        "zh": "降真香整木宽齿头部经络梳",
+        "es": "Peine craneal de madera jiangzhen"
+      },
+      "short": {
+        "en": "A hand-carved whole-wood comb with wide, rounded teeth for scalp massage along the Gallbladder and Bladder channels. Naturally aromatic.",
+        "zh": "整木手工雕刻，宽齿圆润，用于沿胆经与膀胱经梳理头皮，自带天然木香。",
+        "es": "Un peine de madera maciza tallado a mano, con púas anchas y redondeadas, para masajear el cuero cabelludo a lo largo de los canales de la Vesícula Biliar y la Vejiga. Aromático de forma natural."
+      },
+      "spec": {
+        "en": "1 hand-carved whole-wood comb",
+        "zh": "1 把整木手工雕刻梳",
+        "es": "1 peine de madera maciza tallado a mano"
+      },
+      "pack": {
+        "en": "Cotton drawstring dust bag in a minimalist kraft slide box",
+        "zh": "棉质抽绳防尘袋，极简牛皮纸推盖盒",
+        "es": "Bolsa de algodón con cordón en una caja kraft minimalista"
+      },
+      "related": [
+        202,
+        102,
+        301
+      ],
+      "clinic": {
+        "path": "/book",
+        "q": {
+          "service": "auricular"
+        },
+        "k": "auricular"
+      }
+    },
+    {
+      "sku": 204,
+      "slug": "mugwort-ginger-foot-soak",
+      "cat": 2,
+      "price": 22,
+      "tags": [
+        "warmth",
+        "sleep"
+      ],
+      "sub": true,
+      "art": "pouch",
+      "ext": false,
+      "name": {
+        "en": "Warming Mugwort & Ginger Foot Soak",
+        "zh": "艾草干姜温通草本足浴汤包",
+        "es": "Baño de pies de artemisa y jengibre"
+      },
+      "short": {
+        "en": "A coarse-ground herbal blend of mugwort, ginger and more, for a warm, unhurried foot soak at the end of the day.",
+        "zh": "以艾叶、干姜等药材粗颗粒制成，适合一天结束时泡一次温暖、不赶时间的足浴。",
+        "es": "Una mezcla herbal de molienda gruesa con artemisa, jengibre y más, para un baño de pies cálido y sin prisas al final del día."
+      },
+      "spec": {
+        "en": "10 extra-large steeping bags (350 g total)",
+        "zh": "10 个超大号煮泡袋（共 350 克）",
+        "es": "10 bolsas grandes para infusión (350 g en total)"
+      },
+      "ingr": {
+        "en": [
+          "Qichun mugwort leaf",
+          "Dried ginger",
+          "Safflower",
+          "Achyranthes",
+          "Motherwort"
+        ],
+        "zh": [
+          "蕲春陈艾叶",
+          "干姜",
+          "红花",
+          "牛膝",
+          "益母草"
+        ],
+        "es": [
+          "Hoja de artemisa de Qichun",
+          "Jengibre seco",
+          "Cártamo",
+          "Aquiranto (niu xi)",
+          "Agripalma"
+        ]
+      },
+      "pack": {
+        "en": "Resealable aluminum-barrier pouch",
+        "zh": "可重复封口的铝箔袋",
+        "es": "Bolsa resellable con barrera de aluminio"
+      },
+      "related": [
+        102,
+        201,
+        101
+      ],
+      "clinic": {
+        "path": "/book",
+        "q": {
+          "service": "bath"
+        },
+        "k": "bath"
+      }
+    },
+    {
+      "sku": 301,
+      "slug": "meridian-flow-rollerball",
+      "cat": 3,
+      "price": 26,
+      "tags": [
+        "relax"
+      ],
+      "sub": false,
+      "art": "roller",
+      "ext": true,
+      "name": {
+        "en": "Meridian Flow Botanical Rollerball",
+        "zh": "草本便携滚珠香油",
+        "es": "Roll-on botánico Meridian Flow"
+      },
+      "short": {
+        "en": "A cooling aromatic roll-on in a jojoba base, for temples, neck, wrists and shoulders.",
+        "zh": "以荷荷巴油为基底的清凉芳香滚珠油，适合点涂太阳穴、颈部、手腕与肩部。",
+        "es": "Un roll-on aromático y refrescante con base de jojoba, para sienes, cuello, muñecas y hombros."
+      },
+      "spec": {
+        "en": "10 ml amber glass roller bottle with stainless steel ball",
+        "zh": "10 毫升琥珀玻璃滚珠瓶，不锈钢滚珠",
+        "es": "Frasco roll-on de vidrio ámbar de 10 ml con bola de acero inoxidable"
+      },
+      "ingr": {
+        "en": [
+          "Camphor",
+          "Peppermint",
+          "Safflower oil extract",
+          "Sichuan lovage essential oil",
+          "Notoginseng extract",
+          "Jojoba oil"
+        ],
+        "zh": [
+          "樟脑",
+          "薄荷",
+          "红花浸出油",
+          "川芎精油",
+          "三七萃取物",
+          "荷荷巴油"
+        ],
+        "es": [
+          "Alcanfor",
+          "Menta",
+          "Extracto oleoso de cártamo",
+          "Aceite esencial de ligústico de Sichuan",
+          "Extracto de notoginseng",
+          "Aceite de jojoba"
+        ]
+      },
+      "related": [
+        202,
+        203,
+        302
+      ]
+    },
+    {
+      "sku": 302,
+      "slug": "lithospermum-skin-balm",
+      "cat": 3,
+      "price": 19,
+      "tags": [],
+      "sub": false,
+      "art": "balm",
+      "ext": true,
+      "name": {
+        "en": "Lithospermum Skin Balm",
+        "zh": "紫草本草润肤膏",
+        "es": "Bálsamo de litospermo para la piel"
+      },
+      "short": {
+        "en": "A deep-red balm of lithospermum root in cold-pressed sesame oil and beeswax, for dry, everyday skin.",
+        "zh": "以紫草根浸入冷榨芝麻油，配蜂蜡制成的深红色润肤膏，适合日常干燥肌肤。",
+        "es": "Un bálsamo rojo intenso de raíz de litospermo en aceite de sésamo prensado en frío y cera de abejas, para la piel seca de todos los días."
+      },
+      "spec": {
+        "en": "30 g aluminum tin",
+        "zh": "30 克铝罐",
+        "es": "Lata de aluminio de 30 g"
+      },
+      "ingr": {
+        "en": [
+          "Gromwell (lithospermum) root extract",
+          "Angelica dahurica",
+          "Cold-pressed sesame oil",
+          "Beeswax",
+          "Tea tree essential oil"
+        ],
+        "zh": [
+          "紫草提取",
+          "白芷",
+          "冷榨芝麻油",
+          "蜂蜡",
+          "茶树精油"
+        ],
+        "es": [
+          "Extracto de raíz de litospermo",
+          "Angélica dahurica",
+          "Aceite de sésamo prensado en frío",
+          "Cera de abejas",
+          "Aceite esencial de árbol de té"
+        ]
+      },
+      "related": [
+        301,
+        202,
+        303
+      ]
+    },
+    {
+      "sku": 303,
+      "slug": "seasonal-herbal-sachet",
+      "cat": 3,
+      "price": 25,
+      "tags": [
+        "relax"
+      ],
+      "sub": false,
+      "art": "sachet",
+      "ext": false,
+      "name": {
+        "en": "Four-Seasons Aromatic Sachet",
+        "zh": "二十四节气草本香囊",
+        "es": "Saquito aromático de las cuatro estaciones"
+      },
+      "short": {
+        "en": "An embroidered brocade sachet filled with aromatic herbs, traditionally worn or hung for a fresh, earthy scent. Includes two refill cores.",
+        "zh": "苏绣锦缎香囊，内填芳香草本，传统上用于佩戴或悬挂，清香悠远。附 2 个替换香芯。",
+        "es": "Un saquito de brocado bordado relleno de hierbas aromáticas, que tradicionalmente se lleva puesto o se cuelga por su aroma fresco y terroso. Incluye dos recambios."
+      },
+      "spec": {
+        "en": "1 embroidered brocade pouch + 2 sealed herbal refill cores",
+        "zh": "1 个刺绣锦缎袋 + 2 个密封草本香芯",
+        "es": "1 bolsita de brocado bordada + 2 recambios herbales sellados"
+      },
+      "ingr": {
+        "en": [
+          "Agastache",
+          "Acorus",
+          "Angelica dahurica",
+          "Mugwort",
+          "Clove",
+          "Borneol"
+        ],
+        "zh": [
+          "藿香",
+          "石菖蒲",
+          "白芷",
+          "艾草",
+          "丁香",
+          "冰片"
+        ],
+        "es": [
+          "Agastache",
+          "Acoro",
+          "Angélica dahurica",
+          "Artemisa",
+          "Clavo",
+          "Borneol"
+        ]
+      },
+      "related": [
+        102,
+        203,
+        403
+      ]
+    },
+    {
+      "sku": 401,
+      "slug": "linen-movement-set",
+      "cat": 4,
+      "price": 118,
+      "tags": [
+        "relax"
+      ],
+      "sub": false,
+      "art": "robe",
+      "ext": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "name": {
+        "en": "Linen Baduanjin & Taiji Movement Set",
+        "zh": "极简棉麻八段锦/太极禅修导引服套装",
+        "es": "Conjunto de lino para Baduanjin y Taiji"
+      },
+      "short": {
+        "en": "A relaxed two-piece set in washed linen and cotton, cut with a soft drop shoulder for freedom of movement in qigong, tai chi and meditation.",
+        "zh": "水洗棉麻两件套，微落肩宽松剪裁，方便练习八段锦、太极与打坐时自由活动。",
+        "es": "Un conjunto holgado de dos piezas en lino lavado y algodón, con hombro caído suave para moverse con libertad en qigong, tai chi y meditación."
+      },
+      "spec": {
+        "en": "Unisex 2-piece set (top and trousers), sizes XS to XXL",
+        "zh": "男女同款两件套（上衣与长裤），XS 至 XXL",
+        "es": "Conjunto unisex de 2 piezas (parte superior y pantalón), tallas XS a XXL"
+      },
+      "material": {
+        "en": "70% washed linen, 30% long-staple cotton",
+        "zh": "70% 水洗亚麻，30% 长绒棉",
+        "es": "70% lino lavado, 30% algodón de fibra larga"
+      },
+      "related": [
+        403,
+        303,
+        402
+      ],
+      "clinic": {
+        "path": "/services",
+        "k": "move"
+      }
+    },
+    {
+      "sku": 402,
+      "slug": "botanical-decoction-kettle",
+      "cat": 4,
+      "price": 78,
+      "tags": [
+        "digestion"
+      ],
+      "sub": false,
+      "art": "kettle",
+      "ext": false,
+      "name": {
+        "en": "Smart Precision Botanical Decoction Kettle",
+        "zh": "智能变频微沸本草煎养壶",
+        "es": "Hervidor inteligente de precisión para decocciones"
+      },
+      "short": {
+        "en": "A 1.5 L borosilicate glass kettle with preset gentle-simmer and rolling-boil programs and two filter baskets for herbs and roots. 110V US plug.",
+        "zh": "1.5 升高硼硅玻璃壶，预设文火与武火程序，配两个滤篮，适合草本与根茎类药材。110V 美标插头。",
+        "es": "Un hervidor de vidrio de borosilicato de 1,5 L con programas preajustados de cocción suave y hervor fuerte, y dos cestas filtro para hierbas y raíces. Enchufe estadounidense de 110 V."
+      },
+      "spec": {
+        "en": "1.5 L high-borosilicate glass body, SUS316 stainless steel heating plate",
+        "zh": "1.5 升高硼硅玻璃壶身，SUS316 不锈钢加热盘",
+        "es": "Cuerpo de vidrio de alto borosilicato de 1,5 L, placa calefactora de acero inoxidable SUS316"
+      },
+      "cert": [
+        "ETL"
+      ],
+      "related": [
+        101,
+        104,
+        403
+      ]
+    },
+    {
+      "sku": 403,
+      "slug": "solar-term-planner",
+      "cat": 4,
+      "price": 29,
+      "tags": [],
+      "sub": false,
+      "art": "journal",
+      "ext": false,
+      "name": {
+        "en": "24 Solar Terms Living & Acupoint Planner",
+        "zh": "二十四节气起居修身手账",
+        "es": "Agenda de los 24 términos solares y puntos de acupuntura"
+      },
+      "short": {
+        "en": "A clothbound planner with weekly seasonal guidance, daily meridian-hour reminders and hand-drawn acupoint illustrations, with space to journal.",
+        "zh": "布面精装手账，含每周节气起居提示、子午流注时辰提醒与手绘穴位插图，留有书写空间。",
+        "es": "Una agenda con tapa de tela con guía estacional semanal, recordatorios de las horas de los meridianos e ilustraciones de puntos dibujadas a mano, con espacio para escribir."
+      },
+      "spec": {
+        "en": "Hardcover clothbound, 220 pages, 120 gsm fountain-pen-friendly paper",
+        "zh": "布面精装，220 页，120 克适合钢笔书写的纸张",
+        "es": "Tapa dura de tela, 220 páginas, papel de 120 g apto para pluma estilográfica"
+      },
+      "related": [
+        303,
+        401,
+        402
+      ]
+    }
+  ]
+}

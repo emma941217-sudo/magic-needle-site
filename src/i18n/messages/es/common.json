@@ -1,0 +1,91 @@
+{
+  "home": "Inicio",
+  "menu": "Menú",
+  "close": "Cerrar",
+  "account": "Cuenta",
+  "cart": "Carrito",
+  "language": "Idioma",
+  "skip": "Saltar al contenido",
+  "brandAlt": "Magic Needle, inicio",
+  "nav": {
+    "clinic": "Clínica",
+    "about": "Sobre la clínica",
+    "doctors": "Médicos",
+    "services": "Servicios y tarifas",
+    "insurance": "Verificación de seguro",
+    "book": "Reservar en línea",
+    "shop": "Tienda",
+    "shopAll": "Todos los productos",
+    "c1": "Nutrición herbal",
+    "c2": "Herramientas para meridianos",
+    "c3": "Vida botánica",
+    "c4": "Vida cultural",
+    "c5": "Exclusivo de la clínica",
+    "learn": "Aprender",
+    "blog": "Blog",
+    "videos": "Videos",
+    "courses": "Cursos",
+    "experiences": "Experiencias",
+    "workshops": "Talleres",
+    "camp": "Campamento de 7 días",
+    "tours": "Viajes a China y Taiwán",
+    "contact": "Contacto"
+  },
+  "legal": {
+    "privacy": "Política de privacidad",
+    "terms": "Términos de uso",
+    "npp": "Aviso de prácticas de privacidad",
+    "refund": "Reembolsos y cancelaciones",
+    "access": "Accesibilidad"
+  },
+  "footer": {
+    "cta": "¿Listo para comenzar?",
+    "ctaText": "Su consulta inicial y tratamiento dura 60 minutos y cuesta $150.",
+    "address": "Dirección",
+    "hours": "Lunes a domingo, de 9:00 a 18:00",
+    "byAppt": "Solo con cita previa",
+    "newsTitle": "Notas de temporada por correo",
+    "newsText": "Notas de bienestar por términos solares, nuevos cursos y fechas de talleres. Puede darse de baja cuando quiera.",
+    "emailLabel": "Correo electrónico",
+    "subscribe": "Suscribirme",
+    "subscribed": "Gracias. Esta es una vista previa, por lo que no se envió nada.",
+    "wechat": "Código QR de WeChat (por proporcionar)",
+    "disclaimer": "Las declaraciones sobre suplementos de hierbas, planes dietéticos y recomendaciones de estilo de vida no han sido evaluadas por la Administración de Alimentos y Medicamentos (FDA). No tienen como propósito diagnosticar, tratar, curar ni prevenir enfermedades. Los acupuntores con licencia en California ejercen según las regulaciones de la Junta de Acupuntura de California.",
+    "rights": "Todos los derechos reservados.",
+    "style": "Sistema de diseño (vista previa)"
+  },
+  "login": {
+    "title": "Inicie sesión o cree una cuenta",
+    "sub": "Una sola cuenta para citas, pedidos, cursos y eventos.",
+    "email": "Correo electrónico",
+    "send": "Enviarme un código",
+    "google": "Continuar con Google",
+    "apple": "Continuar con Apple",
+    "or": "o",
+    "sent": "Solo vista previa. En el sitio real se le enviaría por correo un código de 6 dígitos."
+  },
+  "cartD": {
+    "title": "Su carrito",
+    "empty": "Su carrito está vacío.",
+    "browse": "Ver la tienda",
+    "checkout": "Pagar"
+  },
+  "coming": {
+    "title": "Próximamente",
+    "body": "Esta página se publicará cuando se haya revisado su texto.",
+    "roadmap": "Orden de construcción",
+    "done": "Listo",
+    "next": "Siguiente",
+    "back": "Volver al inicio",
+    "steps": [
+      "Sistema de diseño y página de inicio",
+      "Páginas de la clínica y reservas en línea",
+      "Página de preventa del campamento de 7 días",
+      "Tienda",
+      "Aprender: blog, videos, cursos, talleres, viajes"
+    ]
+  },
+  "pageTitles": {
+    "/_design": "Sistema de diseño"
+  }
+}

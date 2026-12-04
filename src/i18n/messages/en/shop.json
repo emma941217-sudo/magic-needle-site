@@ -1,0 +1,126 @@
+{
+  "title": "Shop",
+  "lead": "Herbal teas, home tools and everyday botanicals from the Chinese medicine tradition. Shipped within the United States.",
+  "find": {
+    "title": "Find by goal",
+    "all": "All products",
+    "sleep": "Sleep support",
+    "digestion": "Digestive comfort",
+    "relax": "Stress relaxation",
+    "warmth": "Warmth and comfort"
+  },
+  "browse": "Shop by category",
+  "items": "products",
+  "none": "No products match that goal yet.",
+  "subSave": "Subscribe and save",
+  "cats": {
+    "c1": {
+      "t": "Herbal nutrition",
+      "d": "Easy-to-prepare herbal teas, snacks and soup mixes from the “food and medicine share a source” tradition."
+    },
+    "c2": {
+      "t": "Meridian therapy tools",
+      "d": "Warmth, stone and wood for caring for yourself at home."
+    },
+    "c3": {
+      "t": "Botanical living",
+      "d": "Aromatic, plant-based everyday items from the Chinese herbal tradition."
+    },
+    "c4": {
+      "t": "Cultural living",
+      "d": "Gifts and everyday objects that bring the seasonal rhythm of Chinese medicine into your routine."
+    },
+    "c5": {
+      "t": "Clinic exclusive",
+      "d": "Preparations made for you by your practitioner."
+    }
+  },
+  "c5": {
+    "title": "Clinic exclusive",
+    "text": "Some preparations, such as seasonal acupoint patches and personalized concentrated granule formulas, are made only after a consultation with your practitioner. They are not sold in the online shop.",
+    "text2": "If you would like to learn whether a preparation is right for you, book a visit and your practitioner will talk it through.",
+    "cta": "Book a visit"
+  },
+  "dshea": "These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.",
+  "pdp": {
+    "add": "Add to cart",
+    "qty": "Quantity",
+    "size": "Size",
+    "pickSize": "Choose a size",
+    "once": "One-time purchase",
+    "subscribe": "Subscribe and save",
+    "save": "Save",
+    "every": "Deliver every",
+    "weeks": "weeks",
+    "subNote": "Pause or cancel any time from your account.",
+    "spec": "Details",
+    "ingr": "Ingredients",
+    "pack": "Packaging",
+    "cert": "Certifications",
+    "material": "Material",
+    "ship": "Ships within the United States. Shipping and sales tax are calculated at checkout.",
+    "stock": "In stock",
+    "related": "You may also like",
+    "clinic": "From the clinic",
+    "back": "All products",
+    "ext": "For external use only.",
+    "each": "per delivery",
+    "clinicK": {
+      "food": "Explore our food therapy plans",
+      "moxa": "Book a robotic moxibustion session",
+      "cosmetic": "Book a cosmetic acupuncture session",
+      "auricular": "Book an auricular and scalp comb session",
+      "bath": "Book an herbal steam and bath session",
+      "move": "Explore our movement prescription plans"
+    }
+  },
+  "cart": {
+    "title": "Your cart",
+    "empty": "Your cart is empty.",
+    "browse": "Browse the shop",
+    "subtotal": "Subtotal",
+    "note": "Shipping and sales tax are calculated at checkout.",
+    "checkout": "Checkout",
+    "keep": "Continue shopping",
+    "remove": "Remove",
+    "qty": "Quantity",
+    "size": "Size",
+    "delivery": "Delivered every {n} weeks",
+    "added": "Added to your cart"
+  },
+  "co": {
+    "title": "Checkout",
+    "contact": "Contact",
+    "email": "Email address",
+    "ship": "Shipping address",
+    "usOnly": "We currently ship within the United States only.",
+    "name": "Full name",
+    "a1": "Street address",
+    "a2": "Apartment, suite (optional)",
+    "city": "City",
+    "state": "State",
+    "pickState": "Select a state",
+    "zip": "ZIP code",
+    "phone": "Phone (for delivery questions)",
+    "pay": "Payment",
+    "payBox": "Secure payment form (Stripe), with Apple Pay and Google Pay, appears here",
+    "summary": "Order summary",
+    "sub": "Subtotal",
+    "shipping": "Shipping",
+    "tax": "Sales tax",
+    "total": "Total today",
+    "calc": "Calculated at payment",
+    "place": "Place order",
+    "terms": "I agree to the Terms of use and the Refund & cancellation policy.",
+    "subConsent": "I agree that my subscription items renew automatically on the schedule shown until I cancel. I can pause or cancel any time from my account.",
+    "renews": "Renews every {n} weeks at",
+    "empty": "Your cart is empty.",
+    "back": "Back to the shop",
+    "req": "Please complete the highlighted fields.",
+    "done": "Order placed",
+    "doneText": "A confirmation is on its way to your email.",
+    "num": "Order number",
+    "preview": "Preview only: nothing was charged or sent.",
+    "again": "Continue shopping"
+  }
+}

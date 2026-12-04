@@ -1,0 +1,185 @@
+{
+  "title": "Magic Needle Acupuntura y Bienestar Integrativo | Chino, CA",
+  "hero": {
+    "place": "Acupuntura y bienestar integrativo en Chino, California",
+    "title": "Medicina Tradicional Clásica y Biomecánica Funcional",
+    "lead": "Una clínica integrativa y serena donde la Medicina China clásica (la Teoría de Canales Aplicada de Wang Ju-Yi, la crono-acupuntura y la acupuntura Tung) se une a la biomecánica miofascial moderna, la moxibustión robótica inteligente y los baños de hierbas medicinales. No buscamos suprimir síntomas con rapidez: trabajamos para restablecer la estructura de su cuerpo y su armonía interna.",
+    "book": "Reservar en línea",
+    "services": "Servicios y tarifas",
+    "facts": [
+      "Acupuntores con licencia de California (L.Ac.)",
+      "Abierto los siete días, de 9:00 a 18:00, con cita previa",
+      "Primera visita: 60 minutos, $150"
+    ],
+    "alt": "Una puerta circular que se abre a un jardín al amanecer, con una línea punteada de acupuntos que serpentea entre las colinas."
+  },
+  "ways": {
+    "title": "Una práctica, cuatro puertas de entrada",
+    "items": [
+      {
+        "k": "clinic",
+        "icon": "needle",
+        "tint": "sage",
+        "title": "Visite la clínica",
+        "text": "Acupuntura, moxibustión robótica, hidroterapia herbal y acupuntura cosmética con dos profesionales con licencia.",
+        "cta": "Conocer la clínica"
+      },
+      {
+        "k": "shop",
+        "icon": "bag",
+        "tint": "ivory",
+        "title": "Tienda botánica",
+        "text": "Tés herbales, herramientas para meridianos y artículos de vida botánica, con envío dentro de EE. UU.",
+        "cta": "Ver la tienda"
+      },
+      {
+        "k": "learn",
+        "icon": "book",
+        "tint": "celadon",
+        "title": "Aprenda la práctica",
+        "text": "Blog de conocimiento, videos con base científica y cursos a su ritmo. La primera lección de cada curso es gratis.",
+        "cta": "Empezar a aprender"
+      },
+      {
+        "k": "exp",
+        "icon": "peaks",
+        "tint": "apricot",
+        "title": "Viva la experiencia",
+        "text": "Talleres en el área de Los Ángeles, un campamento de inmersión de 7 días y viajes de bienestar a Taiwán y China.",
+        "cta": "Ver experiencias"
+      }
+    ]
+  },
+  "approach": {
+    "title": "Raíces clásicas, mecánica moderna",
+    "lead": "Cada plan comienza con una palpación y una escucha cuidadosas. Rastreamos dónde acumula tensión su cuerpo a lo largo de los canales y las líneas fasciales, y combinamos agujas, movimiento y calor para que el trabajo continúe en su vida diaria.",
+    "items": [
+      {
+        "icon": "channel",
+        "title": "Palpación de canales",
+        "text": "Teoría de Canales Aplicada de Wang Ju-Yi: mapeo manual de los cambios en los canales para guiar cada tratamiento."
+      },
+      {
+        "icon": "chrono",
+        "title": "Crono-acupuntura",
+        "text": "Selección de puntos según los ritmos diarios del cuerpo (Zi-Wu Liu-Zhu)."
+      },
+      {
+        "icon": "tung",
+        "title": "Acupuntura Tung",
+        "text": "Estrategias de puntos distales para aliviar el dolor y la tensión a distancia."
+      },
+      {
+        "icon": "fascia",
+        "title": "Biomecánica miofascial",
+        "text": "Evaluación postural y del movimiento para entender cómo carga sus articulaciones y tejidos."
+      },
+      {
+        "icon": "moxa",
+        "title": "Moxibustión robótica con IA",
+        "text": "Calor infrarrojo multiarticular, sin humo y con temperatura constante."
+      },
+      {
+        "icon": "bath",
+        "title": "Vapor y baño de hierbas",
+        "text": "Inmersión de cuerpo completo con 15 hierbas clásicas para favorecer la circulación y una sudoración suave."
+      }
+    ]
+  },
+  "docs": {
+    "title": "Dos profesionales con licencia, una práctica integrativa",
+    "meet": "Conocer a",
+    "bookWith": "Reservar con",
+    "eason": {
+      "name": "Eason Wan, L.Ac., candidato a DAOM",
+      "role": "Director clínico",
+      "focus": "Medicina ortopédica, neurofuncional e interna",
+      "bio": "Dolor musculoesquelético persistente, biomecánica deportiva y restauración postural, crono-acupuntura y regulación del sistema nervioso autónomo.",
+      "cred": "Candidato a DAOM, Five Branches University. Licenciatura en Medicina China, Universidad de Medicina China de Nanjing.",
+      "btnMeet": "Conocer a Eason",
+      "btnBook": "Reservar con Eason"
+    },
+    "maggie": {
+      "name": "Dra. Maggie Koo, DAOM, L.Ac.",
+      "role": "Directora clínica asociada",
+      "focus": "Salud femenina, metabólica y acupuntura cosmética",
+      "bio": "Equilibrio hormonal y endocrino, apoyo a la fertilidad y prenatal, sueño y ansiedad, rejuvenecimiento facial y terapia alimentaria clínica.",
+      "cred": "DAOM, Five Branches University. Mentora clínica en terapia alimentaria herbal clásica y acupuntura dermatológica.",
+      "btnMeet": "Conocer a la Dra. Koo",
+      "btnBook": "Reservar con la Dra. Koo"
+    }
+  },
+  "services": {
+    "title": "Atención que puede planificar",
+    "lead": "Precios claros y paquetes para la atención continua.",
+    "min": "min",
+    "book": "Reservar",
+    "p5": {
+      "t": "5 sesiones de seguimiento",
+      "price": "$550",
+      "n": "Ahorre $50. Válido por 6 meses y compartible con familiares directos."
+    },
+    "p10": {
+      "t": "Paquete integral de 10 sesiones",
+      "price": "$1,000",
+      "n": "Ahorre $200. Incluye una sesión de moxibustión robótica o baño de hierbas."
+    },
+    "more": "Ver todos los servicios, complementos y paquetes"
+  },
+  "camp": {
+    "title": "Campamento de inmersión de 7 días: Medicina China y cultura daoísta",
+    "text": "Una semana todo incluido de práctica de pie, qigong, clásicos daoístas y cenas de alimentación medicinal. La primera cohorte se reúne en Los Ángeles y está limitada a 10 o 12 personas. Las fechas y los precios se están definiendo: únase a la lista de preventa para ser de los primeros en saberlo.",
+    "items": [
+      "Mañanas: práctica daoísta de pie y qigong en movimiento",
+      "Tardes: clásicos daoístas y artes culturales",
+      "Noches: cenas de alimentación medicinal",
+      "Incluye alojamiento, comidas, materiales, camiseta del campamento, bocadillos y obsequios"
+    ],
+    "note": "Es una experiencia cultural, no un servicio médico.",
+    "cta": "Unirme a la lista de preventa",
+    "ws": "Talleres desde $95",
+    "alt": "Una luna pálida sobre montañas brumosas en capas, con un pino solitario."
+  },
+  "ins": {
+    "title": "Revise sus beneficios antes de venir",
+    "text": "Envíenos los datos de su cobertura y nuestro equipo de facturación revisará sus beneficios, deducible y límite de visitas en un plazo de 24 horas hábiles. Después de cada visita le entregamos una factura detallada (superbill) para que la presente a su aseguradora y solicite un posible reembolso; también ofrecemos recibos para HSA/FSA. La cobertura varía según el plan.",
+    "cta": "Solicitar verificación de beneficios"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Qué sucede en la primera visita?",
+        "a": "La primera visita dura unos 60 minutos e incluye una historia completa, palpación de canales, evaluación de lengua y pulso, un protocolo de agujas personalizado y terapia infrarroja."
+      },
+      {
+        "q": "¿Duele la acupuntura?",
+        "a": "Las agujas son finas como un cabello. La mayoría de las personas siente apenas un pinchazo breve, una molestia sorda o una sensación cálida y pesada, y muchas encuentran el tratamiento muy relajante."
+      },
+      {
+        "q": "¿Cuántas sesiones necesitaré?",
+        "a": "Depende de sus objetivos y de cuánto tiempo lleva con el problema. Después de la primera visita su profesional le propondrá un plan, y hay paquetes de 5 y 10 sesiones para la atención continua."
+      },
+      {
+        "q": "¿Aceptan seguro médico?",
+        "a": "Después de cada visita le entregamos una factura detallada (superbill) para que la presente a su aseguradora y solicite un posible reembolso, y puede enviarnos los datos de su cobertura para revisar sus beneficios. La cobertura varía según el plan."
+      },
+      {
+        "q": "¿Cuál es la política de cancelación?",
+        "a": "Avísenos con al menos 24 horas de anticipación para cancelar o reprogramar. Una tarjeta en archivo reserva su cita, y las cancelaciones tardías o inasistencias pueden tener cargo."
+      },
+      {
+        "q": "¿Puedo comprar o aprender sin visitar la clínica?",
+        "a": "Sí. Nuestra tienda botánica envía dentro de EE. UU., y el blog, los videos y los cursos están abiertos en línea para todos. La primera lección de cada curso es gratis."
+      }
+    ]
+  },
+  "visit": {
+    "title": "Encuéntrenos en Chino",
+    "hours": "Lunes a domingo, de 9:00 a 18:00",
+    "appt": "Solo con cita previa",
+    "maps": "Abrir en Google Maps",
+    "call": "Llamar a la clínica",
+    "mapAlt": "Mapa ilustrado con la ubicación de la clínica."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "launch": "Ask us",
+  "launchAria": "Open the AI assistant",
+  "title": "AI assistant",
+  "sub": "Questions about services, prices and booking",
+  "notice": "I'm an AI assistant, not a practitioner, and I can't give medical advice. Please don't share health details, ID numbers or insurance information here.",
+  "emergency": "In an emergency, call 911.",
+  "welcome": "Hello! I can help with services, prices, hours, booking, the shop and classes. What would you like to know?",
+  "chips": [
+    "What happens at a first visit?",
+    "How much do treatments cost?",
+    "How do I book an appointment?",
+    "Can I get insurance reimbursement?"
+  ],
+  "placeholder": "Type your question",
+  "send": "Send",
+  "stop": "Stop",
+  "thinking": "Thinking",
+  "newChat": "New chat",
+  "close": "Close chat",
+  "you": "You",
+  "bot": "Assistant",
+  "left": "characters left",
+  "errGeneric": "Sorry, I couldn't answer just now. Please try again, or call (909) 380-2793.",
+  "errRate": "There have been a lot of questions for now. Please try again in a few minutes, or call (909) 380-2793.",
+  "errOff": "The assistant isn't available right now. Please call (909) 380-2793 or use the contact page."
+}

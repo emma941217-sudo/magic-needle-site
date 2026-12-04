@@ -1,0 +1,177 @@
+{
+  "main": [
+    {
+      "id": "initial",
+      "min": 60,
+      "price": 150,
+      "tint": "sage",
+      "name": {
+        "en": "Initial Consultation & Treatment",
+        "zh": "初诊全面问诊与针灸治疗",
+        "es": "Consulta inicial y tratamiento"
+      },
+      "desc": {
+        "en": "Full intake, channel palpation, tongue and pulse evaluation, a customized needle protocol and infrared therapy.",
+        "zh": "完整问诊、切经、舌脉诊察，量身制订针灸方案，并配合红外理疗。",
+        "es": "Historia completa, palpación de canales, evaluación de lengua y pulso, protocolo de agujas personalizado y terapia infrarroja."
+      }
+    },
+    {
+      "id": "followup",
+      "min": 45,
+      "price": 120,
+      "tint": "oat",
+      "name": {
+        "en": "Follow-up Acupuncture",
+        "zh": "复诊针灸与经络调理",
+        "es": "Acupuntura de seguimiento"
+      },
+      "desc": {
+        "en": "Progress check, channel reassessment, focused needle treatment and targeted manual adjustment.",
+        "zh": "评估进展、重新切经，针灸重点治疗并配合针对性手法调整。",
+        "es": "Revisión del progreso, reevaluación de canales, tratamiento focalizado con agujas y ajuste manual dirigido."
+      }
+    },
+    {
+      "id": "metabolic",
+      "min": 75,
+      "price": 200,
+      "tint": "oat",
+      "name": {
+        "en": "Metabolic Regulation Program",
+        "zh": "脏腑代谢平衡调理疗程",
+        "es": "Programa de regulación metabólica"
+      },
+      "desc": {
+        "en": "Abdominal palpation, electro-acupuncture, visceral release and chrono-point harmonization.",
+        "zh": "腹诊、电针调节、内脏松解与子午流注取穴协同。",
+        "es": "Palpación abdominal, electroacupuntura, liberación visceral y armonización de puntos cronológicos."
+      }
+    },
+    {
+      "id": "cosmetic",
+      "min": 75,
+      "price": 200,
+      "tint": "apricot",
+      "name": {
+        "en": "Cosmetic Acupuncture Rejuvenation",
+        "zh": "面部微针焕颜抗衰护理",
+        "es": "Rejuvenecimiento con acupuntura cosmética"
+      },
+      "desc": {
+        "en": "Intradermal facial needles, myofascial lymphatic drainage, Bianstone sculpting and a botanical hydration mist.",
+        "zh": "面部皮内针、肌筋膜淋巴引流、砭石塑形与植物保湿喷雾。",
+        "es": "Agujas intradérmicas faciales, drenaje linfático miofascial, escultura con piedra Bian y bruma botánica hidratante."
+      }
+    },
+    {
+      "id": "moxa",
+      "min": 45,
+      "price": 50,
+      "tint": "apricot",
+      "name": {
+        "en": "AI Robotic Moxibustion Therapy",
+        "zh": "智能多关节艾灸机器人温通疗程",
+        "es": "Terapia de moxibustión robótica con IA"
+      },
+      "desc": {
+        "en": "Smoke-free, automated multi-joint infrared moxa warmth for the joints and spine.",
+        "zh": "无烟、自动化的多关节远红外艾灸温热，针对关节与脊柱。",
+        "es": "Calor infrarrojo de moxa automatizado y sin humo para las articulaciones y la columna."
+      }
+    },
+    {
+      "id": "bath",
+      "min": 60,
+      "price": 90,
+      "tint": "celadon",
+      "name": {
+        "en": "Whole-Body Herbal Steam & Bath",
+        "zh": "全身中药古法熏蒸与15味药浴",
+        "es": "Vapor y baño de hierbas de cuerpo completo"
+      },
+      "desc": {
+        "en": "Immersion hydrotherapy infused with 15 classical raw medicinal herbs.",
+        "zh": "以15味古法药材浸浴熏蒸的全身水疗。",
+        "es": "Hidroterapia de inmersión con 15 hierbas medicinales clásicas."
+      }
+    }
+  ],
+  "standalone": [
+    {
+      "id": "cupping",
+      "min": 30,
+      "price": 60,
+      "tint": "oat",
+      "name": {
+        "en": "Myofascial Cupping & Gua Sha",
+        "zh": "靶向肌筋膜拔罐与刮痧",
+        "es": "Ventosas miofasciales y guasha"
+      },
+      "desc": {
+        "en": "Flash, stationary and sliding cupping paired with Bianstone myofascial release for back and neck stiffness.",
+        "zh": "闪罐、留罐与走罐，配合砭石肌筋膜松解，针对背颈僵硬。",
+        "es": "Ventosas flash, estáticas y deslizantes junto con liberación miofascial con piedra Bian para la rigidez de espalda y cuello."
+      }
+    },
+    {
+      "id": "auricular",
+      "min": 30,
+      "price": 60,
+      "tint": "celadon",
+      "name": {
+        "en": "Auricular Reset & Scalp Comb Release",
+        "zh": "耳穴神经调节与头部木梳疏理",
+        "es": "Reinicio auricular y peinado craneal"
+      },
+      "desc": {
+        "en": "Sandalwood multi-tooth combing along the Gallbladder and Bladder channels, then 24k gold ear seeds on auricular points for relaxation and sleep support.",
+        "zh": "檀木多齿梳沿胆经与膀胱经疏理头部，再于耳穴贴 24K 金耳籽，用于放松与睡眠支持。",
+        "es": "Peinado con peine de sándalo de varias púas a lo largo de los canales de la Vesícula Biliar y la Vejiga, y semillas auriculares de oro de 24k para la relajación y el apoyo al sueño."
+      }
+    }
+  ],
+  "addons": [
+    {
+      "id": "moxa",
+      "min": 15,
+      "price": 25,
+      "name": {
+        "en": "Local robotic moxa",
+        "zh": "局部艾灸机器人温热",
+        "es": "Moxa robótica localizada"
+      }
+    },
+    {
+      "id": "cupping",
+      "min": 15,
+      "price": 30,
+      "name": {
+        "en": "Sliding cupping / gua sha release",
+        "zh": "走罐 / 刮痧松解",
+        "es": "Ventosas deslizantes / guasha"
+      }
+    },
+    {
+      "id": "seeds",
+      "min": 0,
+      "price": 15,
+      "name": {
+        "en": "24k gold auricular seeds",
+        "zh": "24K 金耳穴耳籽",
+        "es": "Semillas auriculares de oro 24k"
+      }
+    },
+    {
+      "id": "plaster",
+      "min": 0,
+      "price": 20,
+      "perArea": true,
+      "name": {
+        "en": "Custom external herbal plaster",
+        "zh": "定制外用草药贴敷",
+        "es": "Parche herbal externo personalizado"
+      }
+    }
+  ]
+}

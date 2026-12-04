@@ -1,0 +1,17 @@
+{
+  "title": "Contacto",
+  "lead": "¿Preguntas sobre la atención, los cursos o los eventos? Envíenos un mensaje o llámenos.",
+  "find": "Cómo encontrarnos",
+  "hours": "Horario",
+  "call": "Llamar",
+  "f": {
+    "name": "Su nombre",
+    "email": "Correo electrónico",
+    "phone": "Teléfono (opcional)",
+    "lang": "Idioma preferido",
+    "msg": "¿En qué podemos ayudarle?",
+    "notice": "No incluya detalles de salud en este formulario. Para hablar de su atención, llámenos o reserve una visita.",
+    "send": "Enviar mensaje",
+    "sent": "Gracias. Esta es una vista previa, por lo que no se envió nada."
+  }
+}

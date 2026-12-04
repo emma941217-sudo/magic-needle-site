@@ -1,0 +1,58 @@
+{
+  "title": "About the clinic",
+  "lead": "Magic Needle is an integrative clinic in Chino, California. We bring classical Chinese medicine together with modern movement science, so treatment is precise, comfortable and easy to carry into daily life.",
+  "howTitle": "How we work",
+  "items": [
+    {
+      "icon": "channel",
+      "title": "Channel palpation",
+      "text": "We begin with our hands. Following Wang Ju-Yi’s Applied Channel Theory, we palpate the channels for nodules, tension and temperature changes, and let what we find decide where to treat."
+    },
+    {
+      "icon": "chrono",
+      "title": "Chronotherapy",
+      "text": "Zi-Wu Liu-Zhu describes how qi and blood move through the channels across the day. We use it to inform point selection and the timing of care."
+    },
+    {
+      "icon": "tung",
+      "title": "Tung’s Acupuncture",
+      "text": "A distal-point system that treats the neck, back and limbs from a distance. It is gentle on sore areas and pairs well with active movement during treatment."
+    },
+    {
+      "icon": "fascia",
+      "title": "Myofascial biomechanics",
+      "text": "We look at how you stand, walk and lift, and at the fascial lines that connect them. Needling is paired with movement so your body can use the new range."
+    },
+    {
+      "icon": "moxa",
+      "title": "AI robotic moxibustion",
+      "text": "Moxibustion is the warming side of acupuncture. Our robotic unit delivers smoke-free infrared warmth to several joints at once, with steady temperature control."
+    },
+    {
+      "icon": "bath",
+      "title": "Herbal steam and bath",
+      "text": "Immersion in a bath of 15 classical raw herbs encourages circulation and a gentle sweat, and is a calm way to close a course of treatment."
+    }
+  ],
+  "visitTitle": "What a visit looks like",
+  "steps": [
+    {
+      "t": "A conversation",
+      "d": "We start with your history, your goals and your daily life, including sleep, digestion, movement and stress."
+    },
+    {
+      "t": "A hands-on assessment",
+      "d": "Channel palpation, tongue and pulse evaluation, and a look at your posture and movement."
+    },
+    {
+      "t": "Treatment",
+      "d": "A customized needle protocol, with infrared warmth, moxa, cupping or manual work when they help."
+    },
+    {
+      "t": "A plan",
+      "d": "You leave with a suggested rhythm of visits and a few simple practices for home."
+    }
+  ],
+  "cta": "Ready to come in?",
+  "meet": "Meet the practitioners"
+}

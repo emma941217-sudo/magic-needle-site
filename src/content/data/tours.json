@@ -1,0 +1,246 @@
+[
+  {
+    "id": "taiwan",
+    "days": 8,
+    "nights": 7,
+    "tint": "sage",
+    "name": {
+      "en": "Taiwan Herbal Wellness & Zen Retreat",
+      "zh": "台湾养生、本草生活与禅茶慢调之旅",
+      "es": "Retiro de bienestar herbal y zen en Taiwán"
+    },
+    "tag": {
+      "en": "Gentle wellness, slow herbal living, natural hot springs and high-mountain tea.",
+      "zh": "轻养生、草本慢生活美学、天然温泉与高山禅茶。",
+      "es": "Bienestar suave, vida herbal pausada, aguas termales naturales y té de alta montaña."
+    },
+    "itin": [
+      {
+        "d": "1",
+        "t": {
+          "en": "Taipei: arrival and welcome dinner",
+          "zh": "台北集合与欢迎晚宴",
+          "es": "Taipei: llegada y cena de bienvenida"
+        },
+        "x": {
+          "en": "Check in to a boutique wellness hotel. Your accompanying practitioner meets you and hands out a personal travel kit.",
+          "zh": "入住精品人文养生酒店，随团医师与您见面，并分发个人旅行调理包。",
+          "es": "Check-in en un hotel boutique de bienestar. El profesional que le acompaña le recibe y le entrega un kit de viaje personal."
+        }
+      },
+      {
+        "d": "2",
+        "t": {
+          "en": "Dihua Street: a century of herb shops",
+          "zh": "迪化街：百年中药行走读",
+          "es": "Calle Dihua: un siglo de herboristerías"
+        },
+        "x": {
+          "en": "Walk Dadaocheng’s old herb street, watch a veteran herbalist demonstrate traditional preparation and hand-slicing, and taste inventive herbal desserts.",
+          "zh": "走进大稻埕迪化街的百年中草药行，看老药工演示传统炮制与手工切片，并品尝本草创意甜品。",
+          "es": "Pasee por la antigua calle de las hierbas de Dadaocheng, vea a un herbolario veterano demostrar la preparación y el corte a mano tradicionales y pruebe postres herbales creativos."
+        }
+      },
+      {
+        "d": "3",
+        "t": {
+          "en": "Beitou hot springs and herbal foot bath",
+          "zh": "北投温泉与草本足浴",
+          "es": "Aguas termales de Beitou y baño de pies herbal"
+        },
+        "x": {
+          "en": "Visit Beitou’s Thermal Valley, soak in natural hot spring water and enjoy a custom herbal foot soak.",
+          "zh": "参访北投地热谷，体验天然温泉，并享用定制本草足浴。",
+          "es": "Visite el Valle Termal de Beitou, sumérjase en agua termal natural y disfrute de un baño de pies herbal a medida."
+        }
+      },
+      {
+        "d": "4–5",
+        "t": {
+          "en": "Nantou: high-mountain tea and tea meditation",
+          "zh": "南投：高山茶园与以茶入静",
+          "es": "Nantou: té de alta montaña y meditación con té"
+        },
+        "x": {
+          "en": "Travel to the Lugu and Sun Moon Lake tea country, try picking and processing tea, practice Baduanjin in the morning light, and join a tea ceremony with five-tone meditation.",
+          "zh": "前往鹿谷、日月潭一带的高山茶区，体验采茶制茶，清晨在茶园里练八段锦，并参加配五音冥想的茶席。",
+          "es": "Viaje a la región del té de Lugu y el lago Sun Moon, pruebe la recolección y el procesado del té, practique Baduanjin con la luz de la mañana y participe en una ceremonia del té con meditación de cinco tonos."
+        }
+      },
+      {
+        "d": "6",
+        "t": {
+          "en": "Yunlin: slow living and herb farms",
+          "zh": "云林：慢生活与本草农场",
+          "es": "Yunlin: vida pausada y granjas de hierbas"
+        },
+        "x": {
+          "en": "Visit a local herbal extraction workshop and small farms to learn about organic growing, and try a mugwort craft.",
+          "zh": "参访当地本草提取作坊与小农农场，了解有机种植，并体验艾草手作。",
+          "es": "Visite un taller local de extracción herbal y pequeñas granjas para conocer el cultivo orgánico, y pruebe una artesanía de artemisa."
+        }
+      },
+      {
+        "d": "7",
+        "t": {
+          "en": "A seasonal herbal feast",
+          "zh": "时令药膳盛宴",
+          "es": "Un banquete herbal de temporada"
+        },
+        "x": {
+          "en": "A set-menu herbal meal at a well-known food-nourishing mountain lodge, with a focus on natural flavor and seasonal eating.",
+          "zh": "在知名食养山房享用无菜单药膳，体会食材本味与四季饮食之道。",
+          "es": "Una comida herbal de menú cerrado en un conocido refugio de montaña de alimentación saludable, con atención al sabor natural y a comer según la estación."
+        }
+      },
+      {
+        "d": "8",
+        "t": {
+          "en": "Closing circle and departure",
+          "zh": "结业圈与返程",
+          "es": "Círculo de cierre y regreso"
+        },
+        "x": {
+          "en": "The practitioner reviews your pulse and offers personalized home wellness suggestions before the flight home.",
+          "zh": "随团医师为您诊脉，并给出个性化的居家养生建议，然后启程返美。",
+          "es": "El profesional revisa su pulso y le ofrece sugerencias personalizadas de bienestar para casa antes del vuelo de regreso."
+        }
+      }
+    ]
+  },
+  {
+    "id": "china",
+    "days": 11,
+    "nights": 10,
+    "tint": "apricot",
+    "name": {
+      "en": "China Sacred Peaks & Herbal Heritage Tour",
+      "zh": "大陆道地本草溯源、道医气功与名山修习之旅",
+      "es": "Gira por las montañas sagradas de China y su herencia herbal"
+    },
+    "tag": {
+      "en": "Visit the sources of herbs, the old capitals of Chinese medicine, and Daoist mountains where inner practices are kept.",
+      "zh": "道地药材源头走读、中医古都学术探访、道教圣地内家功法修习。",
+      "es": "Recorra los orígenes de las hierbas, las antiguas capitales de la Medicina China y montañas daoístas donde se conservan las prácticas internas."
+    },
+    "itin": [
+      {
+        "d": "1",
+        "t": {
+          "en": "Nanjing: arrival and opening",
+          "zh": "南京：抵达与开营",
+          "es": "Nanjing: llegada e inauguración"
+        },
+        "x": {
+          "en": "Arrive in the old capital, check in to a wellness-themed hotel and begin with a welcome session and a bilingual introduction to Chinese medicine.",
+          "zh": "抵达古都南京，入住养生主题酒店，举行开营仪式与中医药双语概论。",
+          "es": "Llegue a la antigua capital, instálese en un hotel de bienestar y comience con una sesión de bienvenida y una introducción bilingüe a la Medicina China."
+        }
+      },
+      {
+        "d": "2",
+        "t": {
+          "en": "Nanjing University of Chinese Medicine and the medicinal botanical garden",
+          "zh": "南京中医药大学与药用植物园",
+          "es": "Universidad de Medicina China de Nanjing y el jardín botánico medicinal"
+        },
+        "x": {
+          "en": "Visit the university’s museum of Chinese medicine to see rare specimens and old texts, then walk the medicinal plant section of the Sun Yat-sen Botanical Garden with your practitioner.",
+          "zh": "参访南京中医药大学中医药博物馆，观摩珍稀标本与古籍善本，再与随团医师漫步中山植物园的药用植物区。",
+          "es": "Visite el museo de Medicina China de la universidad para ver especímenes raros y textos antiguos, y recorra con su profesional la sección de plantas medicinales del Jardín Botánico Sun Yat-sen."
+        }
+      },
+      {
+        "d": "3",
+        "t": {
+          "en": "A hospital visit: traditional external therapies",
+          "zh": "中医院见学：传统外治",
+          "es": "Visita a un hospital: terapias externas tradicionales"
+        },
+        "x": {
+          "en": "Observe acupuncture, tuina, thunder-fire moxa and traditional steaming at a tertiary Chinese medicine hospital, and experience a classical external therapy.",
+          "zh": "在三甲中医院观摩针灸、推拿、雷火灸与传统熏蒸，并亲身体验一项经典外治。",
+          "es": "Observe acupuntura, tuina, moxa de fuego de trueno y vapor tradicional en un hospital de Medicina China de tercer nivel, y pruebe una terapia externa clásica."
+        }
+      },
+      {
+        "d": "4",
+        "t": {
+          "en": "Bozhou: the herb capital",
+          "zh": "亳州：药都与道地药材",
+          "es": "Bozhou: la capital de las hierbas"
+        },
+        "x": {
+          "en": "Travel to Bozhou, home to the world’s largest herb market. Visit Hua Tuo’s former residence and handle thousands of raw herbs in a traditional market.",
+          "zh": "前往全球最大的中药材交易中心亳州，参访华佗故居，在传统药材市集里触摸成千上万种原药材。",
+          "es": "Viaje a Bozhou, sede del mayor mercado de hierbas del mundo. Visite la antigua residencia de Hua Tuo y toque miles de hierbas crudas en un mercado tradicional."
+        }
+      },
+      {
+        "d": "5–6",
+        "t": {
+          "en": "Wudang Mountain: Daoist practice",
+          "zh": "武当山：道教养生与内家功法",
+          "es": "Montaña Wudang: práctica daoísta"
+        },
+        "x": {
+          "en": "Stay in a quiet mountain inn. In the morning and evening, practice tai chi and Daoist breathing with a Wudang teacher, and learn about Daoist seasonal living and the tradition of fasting (observed, never required).",
+          "zh": "入住山中清幽客栈，清晨与傍晚由武当传人带练太极内功与道家吐纳，了解道家四时起居与辟谷传统（只作了解，不作要求）。",
+          "es": "Alójese en una posada tranquila de montaña. Por la mañana y la tarde, practique taichí y respiración daoísta con un maestro de Wudang, y conozca la vida estacional daoísta y la tradición del ayuno (solo para conocer, nunca obligatorio)."
+        }
+      },
+      {
+        "d": "7–8",
+        "t": {
+          "en": "Qingcheng Mountain: herb gathering and channel palpation",
+          "zh": "青城山：本草采撷与经络诊察",
+          "es": "Montaña Qingcheng: recolección de hierbas y palpación de canales"
+        },
+        "x": {
+          "en": "Fly to Chengdu and go to Qingcheng Mountain, “the most secluded under heaven.” Learn to recognize wild herbs with an experienced herb farmer, and join a channel-palpation workshop.",
+          "zh": "飞抵成都，前往“青城天下幽”的青城山，跟随资深药农辨识野生草药，并参加经络诊察工坊。",
+          "es": "Vuele a Chengdu y suba a la montaña Qingcheng, «la más recogida bajo el cielo». Aprenda a reconocer hierbas silvestres con un campesino experto y participe en un taller de palpación de canales."
+        }
+      },
+      {
+        "d": "9",
+        "t": {
+          "en": "Sichuan herbal cuisine and slow Chengdu",
+          "zh": "川派本草膳食与慢游成都",
+          "es": "Cocina herbal de Sichuan y un Chengdu pausado"
+        },
+        "x": {
+          "en": "Enjoy a clear herbal soup of chuanxiong, tianma and astragalus, and spend an afternoon in an old Chengdu tea house.",
+          "zh": "品尝以川芎、天麻、黄芪为底的川派本草清汤药膳，并在老成都茶馆里度过一个午后。",
+          "es": "Disfrute de una sopa herbal clara de chuanxiong, tianma y astrágalo, y pase una tarde en una antigua casa de té de Chengdu."
+        }
+      },
+      {
+        "d": "10",
+        "t": {
+          "en": "Closing pulse review and celebration dinner",
+          "zh": "结营脉诊复盘与庆典晚宴",
+          "es": "Revisión final del pulso y cena de celebración"
+        },
+        "x": {
+          "en": "Your practitioner team reviews each traveler’s pulse and tongue and looks back on the journey together.",
+          "zh": "随行医师团队为每位旅伴再次诊察脉象与舌象，并一起回顾这段旅程。",
+          "es": "El equipo de profesionales revisa el pulso y la lengua de cada viajero y repasan juntos el viaje."
+        }
+      },
+      {
+        "d": "11",
+        "t": {
+          "en": "Departure from Chengdu",
+          "zh": "成都出境返程",
+          "es": "Regreso desde Chengdu"
+        },
+        "x": {
+          "en": "Transfer to Chengdu airport for your flight home.",
+          "zh": "前往成都机场，搭乘航班返程。",
+          "es": "Traslado al aeropuerto de Chengdu para su vuelo de regreso."
+        }
+      }
+    ]
+  }
+]

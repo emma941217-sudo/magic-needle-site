@@ -1,0 +1,12 @@
+{
+  "title": "Revise su compra",
+  "price": "Precio",
+  "note": "Detalles",
+  "renew": "Acepto que este plan se renueve automáticamente al final de cada período hasta que lo cancele. Puedo cancelarlo en cualquier momento desde mi cuenta.",
+  "renewLine": "Se renueva cada",
+  "for": "por",
+  "pay": "Continuar al pago seguro",
+  "preview": "Solo vista previa: en el sitio real se abre aquí el pago de Stripe.",
+  "consent": "Marque la casilla de renovación para continuar.",
+  "days": "días"
+}

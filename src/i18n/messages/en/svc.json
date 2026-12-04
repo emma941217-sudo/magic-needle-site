@@ -1,0 +1,76 @@
+{
+  "title": "Services & pricing",
+  "lead": "Clear prices for every treatment, with packages for ongoing care and remote plans for guidance between visits.",
+  "tx": {
+    "title": "Treatments",
+    "lead": "Choose a treatment, then pick a time that suits you. New and returning patients can both book an initial consultation."
+  },
+  "short": {
+    "title": "Short sessions",
+    "lead": "Focused thirty-minute sessions you can book on their own."
+  },
+  "addons": {
+    "title": "Add-ons",
+    "lead": "Add these to any visit of 45 minutes or longer when you book."
+  },
+  "min": "min",
+  "book": "Book",
+  "perArea": "per area",
+  "pk": {
+    "title": "Packages",
+    "lead": "Prepay for a course of visits and save. Packages are bought online and tracked in your account.",
+    "buy": "Buy package",
+    "p5": {
+      "t": "5-session follow-up package",
+      "facts": [
+        "Save $50",
+        "Valid for 6 months",
+        "Shareable with immediate family"
+      ]
+    },
+    "p10": {
+      "t": "10-session comprehensive package",
+      "facts": [
+        "Save $200",
+        "Includes one complimentary robotic moxa or herbal bath session"
+      ]
+    }
+  },
+  "plans": {
+    "title": "Remote guidance plans",
+    "lead": "One-to-one guidance by video and message between visits. Start with 30 days, or commit to a 180-day plan.",
+    "avail": "Remote services are available where our practitioners are permitted to practice. Availability is confirmed at checkout.",
+    "renew": "Renews automatically until you cancel. You can cancel any time from your account, and the renewal price and date are shown before you pay.",
+    "d30": "30 days",
+    "d180": "180 days",
+    "choose": "Choose",
+    "forLabel": "Designed for",
+    "incl": "What’s included",
+    "bonus": "Included with the 180-day plan",
+    "food": {
+      "t": "Customized medicinal food therapy plan",
+      "who": "High-stress professionals, postpartum recovery, metabolic concerns and chronic digestive fatigue.",
+      "items": [
+        "A 30-minute video intake covering tongue photos, digestion, work and travel rhythm, and what is in your pantry.",
+        "A bi-weekly food blueprint matched to your constitution and the 24 solar terms, with gram-level herbal broth recipes and shopping lists for Southern California markets (Whole Foods, 99 Ranch, H Mart).",
+        "Messaging support Monday to Friday for restaurant choices, substitutions and travel.",
+        "A 15-minute progress review every 14 days to update your plan."
+      ],
+      "bonus": "A seasonal medicinal broth starter pack and a VIP telehealth booking window."
+    },
+    "move": {
+      "t": "Customized movement and biomechanical prescription",
+      "who": "Neck, low-back and postural strain, pelvic floor stability, and active adults who want guided, clinically informed movement practice.",
+      "items": [
+        "A 30-minute video movement screen: foot mechanics, pelvic symmetry, rib cage, spinal mobility and breathing.",
+        "A routine that blends medical qigong (Baduanjin, Xianren Roufu, Yi Jin Jing) with functional training (DNS, spiral stabilization, gait).",
+        "A personalized HD video library showing joint angles, breath cadence and movement paths matched to your limits.",
+        "Form coaching: send up to 3 movement clips a week and get a voice-over reply within 24 business hours.",
+        "A monthly re-assessment of range of motion, balance and pain score (VAS) to progress your training."
+      ],
+      "bonus": "A fascia-release ball kit, resistance bands and VIP check-in access."
+    }
+  },
+  "insNote": "Using insurance?",
+  "insLink": "Request a benefit review"
+}

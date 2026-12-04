@@ -1,0 +1,168 @@
+{
+  "p5": {
+    "kind": "package",
+    "price": 550,
+    "name": {
+      "en": "5-session follow-up package",
+      "zh": "5 次复诊套餐",
+      "es": "Paquete de 5 sesiones de seguimiento"
+    },
+    "note": {
+      "en": "Valid for 6 months. Shareable with immediate family.",
+      "zh": "6 个月内有效，可与直系亲属共享。",
+      "es": "Válido por 6 meses. Compartible con familiares directos."
+    }
+  },
+  "p10": {
+    "kind": "package",
+    "price": 1000,
+    "name": {
+      "en": "10-session comprehensive package",
+      "zh": "10 次综合调理套餐",
+      "es": "Paquete integral de 10 sesiones"
+    },
+    "note": {
+      "en": "Includes one complimentary robotic moxa or herbal bath session.",
+      "zh": "含 1 次智能艾灸或药浴体验。",
+      "es": "Incluye una sesión de moxibustión robótica o baño de hierbas."
+    }
+  },
+  "fm30": {
+    "kind": "plan",
+    "days": 30,
+    "price": 300,
+    "name": {
+      "en": "Medicinal food therapy plan, 30 days",
+      "zh": "药膳体质定制，30 天",
+      "es": "Terapia alimentaria medicinal, 30 días"
+    }
+  },
+  "fm180": {
+    "kind": "plan",
+    "days": 180,
+    "price": 1500,
+    "name": {
+      "en": "Medicinal food therapy plan, 180 days",
+      "zh": "药膳体质定制，180 天",
+      "es": "Terapia alimentaria medicinal, 180 días"
+    }
+  },
+  "mv30": {
+    "kind": "plan",
+    "days": 30,
+    "price": 300,
+    "name": {
+      "en": "Movement prescription, 30 days",
+      "zh": "运动处方定制，30 天",
+      "es": "Prescripción de movimiento, 30 días"
+    }
+  },
+  "mv180": {
+    "kind": "plan",
+    "days": 180,
+    "price": 1500,
+    "name": {
+      "en": "Movement prescription, 180 days",
+      "zh": "运动处方定制，180 天",
+      "es": "Prescripción de movimiento, 180 días"
+    }
+  },
+  "course-1": {
+    "kind": "course",
+    "price": 129,
+    "name": {
+      "en": "Wuqinxi: The Five Animals Vitality Practice",
+      "zh": "五禽戏与脏腑仿生导引全景班",
+      "es": "Wuqinxi: la práctica de vitalidad de los Cinco Animales"
+    },
+    "note": {
+      "en": "Learn the Five Animals set step by step, with the posture work that gives each animal its character.",
+      "zh": "一步一步学会五禽戏，并掌握让每一禽各具神韵的身形要领。",
+      "es": "Aprenda la serie de los Cinco Animales paso a paso, con el trabajo postural que da carácter a cada animal."
+    }
+  },
+  "course-2": {
+    "kind": "course",
+    "price": 99,
+    "name": {
+      "en": "Baduanjin and Fascial Movement",
+      "zh": "医家八段锦与现代筋膜解剖精解班",
+      "es": "Baduanjin y movimiento fascial"
+    },
+    "note": {
+      "en": "Learn each of the eight movements through foot mechanics and fascial lines, so the form works as well as it looks.",
+      "zh": "从足部力学与筋膜线入手学习八式，让动作不只好看，更有内在的支撑。",
+      "es": "Aprenda cada uno de los ocho movimientos a través de la mecánica del pie y las líneas fasciales, para que la forma funcione tan bien como se ve."
+    }
+  },
+  "course-3": {
+    "kind": "course",
+    "price": 149,
+    "name": {
+      "en": "Yi Jin Jing: Twelve Postures for Sinews and Joints",
+      "zh": "易筋经十二势与深层关节重塑课",
+      "es": "Yi Jin Jing: doce posturas para tendones y articulaciones"
+    },
+    "note": {
+      "en": "Twelve postures that build spiral tension and steady strength through the joints, taught slowly and in order.",
+      "zh": "十二势循序渐进，教你在关节中建立螺旋对拉的张力与稳定的力量。",
+      "es": "Doce posturas que desarrollan tensión en espiral y fuerza estable en las articulaciones, enseñadas despacio y en orden."
+    }
+  },
+  "course-4": {
+    "kind": "course",
+    "price": 89,
+    "name": {
+      "en": "Acupressure and Self-Massage for Home Care",
+      "zh": "家庭经穴按摩与自我保健手法课",
+      "es": "Acupresión y automasaje para el cuidado en casa"
+    },
+    "note": {
+      "en": "Find acupoints on your own body and learn simple routines for everyday self-care at home.",
+      "zh": "学会在自己身上找到穴位，掌握可在家日常使用的简单手法。",
+      "es": "Aprenda a encontrar puntos de acupuntura en su propio cuerpo y rutinas sencillas de autocuidado en casa."
+    }
+  },
+  "course-5": {
+    "kind": "course",
+    "price": 119,
+    "name": {
+      "en": "Plant-Based TCM Gastronomy: Seasonal Cooking",
+      "zh": "现代科学素食与四时药膳烹饪营",
+      "es": "Gastronomía MTC vegetal: cocina de temporada"
+    },
+    "note": {
+      "en": "Cook plant-based meals the Chinese-medicine way, balancing the nature and flavor of ingredients across the seasons.",
+      "zh": "以中医的思路做素食，随四季平衡食材的寒热属性与五味。",
+      "es": "Cocine platos vegetales al estilo de la Medicina China, equilibrando la naturaleza y el sabor de los ingredientes a lo largo de las estaciones."
+    }
+  },
+  "course-6": {
+    "kind": "course",
+    "price": 79,
+    "name": {
+      "en": "Herbal Aromatherapy and Sound for Unwinding",
+      "zh": "本草香学与自然音疗减压课",
+      "es": "Aromaterapia herbal y sonido para relajarse"
+    },
+    "note": {
+      "en": "Explore how scent and the five tones are used in Chinese tradition, with practices for winding down in the evening.",
+      "zh": "了解中国传统里香气与五音的运用，并学习适合晚间放松的练习。",
+      "es": "Explore cómo se usan el aroma y los cinco tonos en la tradición china, con prácticas para relajarse por la noche."
+    }
+  },
+  "bundle": {
+    "kind": "bundle",
+    "price": 599,
+    "name": {
+      "en": "All six courses",
+      "zh": "六门课全套",
+      "es": "Los seis cursos"
+    },
+    "note": {
+      "en": "Every course and every lesson in one purchase.",
+      "zh": "所有课程、所有课时，一次购买。",
+      "es": "Todos los cursos y todas las lecciones en una sola compra."
+    }
+  }
+}

@@ -1,0 +1,536 @@
+{
+  "columns": [
+    {
+      "id": 1,
+      "tint": "sage",
+      "name": {
+        "en": "Classical Wisdom & Clinical Notes",
+        "zh": "经典新解与临床随笔",
+        "es": "Sabiduría clásica y notas clínicas"
+      },
+      "pos": {
+        "en": "Close readings of the Neijing, the Shanghan Lun, Tung’s Acupuncture and Wang Ju-Yi’s channel palpation, for devoted readers and colleagues.",
+        "zh": "解读《黄帝内经》《伤寒论》、董氏奇穴与王居易经络诊察学说，面向深度爱好者与同行。",
+        "es": "Lecturas atentas del Neijing, el Shanghan Lun, la acupuntura Tung y la palpación de canales de Wang Ju-Yi, para lectores dedicados y colegas."
+      }
+    },
+    {
+      "id": 2,
+      "tint": "apricot",
+      "name": {
+        "en": "Seasonal Food Therapy & Herbal Kitchen",
+        "zh": "时令食疗与厨房本草",
+        "es": "Terapia alimentaria de temporada y cocina herbal"
+      },
+      "pos": {
+        "en": "Seasonal menus that join the food-as-medicine tradition with modern nutrition, using ingredients you can find in North America.",
+        "zh": "融合药食同源智慧与现代营养学，提供贴合北美本土食材的节气食单。",
+        "es": "Menús de temporada que unen la tradición de alimento y medicina con la nutrición moderna, con ingredientes que se consiguen en Norteamérica."
+      }
+    },
+    {
+      "id": 3,
+      "tint": "celadon",
+      "name": {
+        "en": "Biomechanics & Somatic Practice",
+        "zh": "筋膜骨骼与导引养生",
+        "es": "Biomecánica y práctica somática"
+      },
+      "pos": {
+        "en": "Anatomy Trains, muscle energy technique and traditional qigong, with a focus on desk-job strain and sports recovery.",
+        "zh": "结合解剖列车、肌肉能量技术与传统气功导引，聚焦工位劳损与运动康复。",
+        "es": "Anatomy Trains, técnica de energía muscular y qigong tradicional, con atención a la tensión de la vida de oficina y la recuperación deportiva."
+      }
+    },
+    {
+      "id": 4,
+      "tint": "oat",
+      "name": {
+        "en": "Women’s Longevity & Radiance",
+        "zh": "女性全周期与轻颜调养",
+        "es": "Longevidad y luminosidad femenina"
+      },
+      "pos": {
+        "en": "Hormonal balance, pregnancy and postpartum care, and channel-based facial care.",
+        "zh": "聚焦内分泌平衡、孕产周期照护与经络面雕。",
+        "es": "Equilibrio hormonal, cuidado del embarazo y el posparto, y cuidado facial basado en los canales."
+      }
+    }
+  ],
+  "articles": [
+    {
+      "slug": "relax-pelvic-floor",
+      "col": 3,
+      "author": "eason",
+      "title": {
+        "en": "Relaxing the pelvic floor: an “almost urinating” awareness practice",
+        "zh": "放松盆底：“似尿非尿”的觉察练习",
+        "es": "Relajar el suelo pélvico: una práctica de atención de «casi orinar»"
+      },
+      "summary": {
+        "en": "A three-to-five-minute practice that brings gentle attention to the pelvic floor, drawn from the martial-arts phrase “like urinating, but not quite.”",
+        "zh": "一个三五分钟的小练习，把注意力温柔地带到盆底，源自武术里“似尿非尿”的说法。",
+        "es": "Una práctica de tres a cinco minutos que lleva atención suave al suelo pélvico, basada en la frase de las artes marciales «como orinar, pero no del todo»."
+      },
+      "body": [
+        [
+          "p",
+          "长期久坐、习惯性紧绷或压力偏大时，很多人会不自觉地收紧盆底，尿道括约肌也常处于紧张状态，髋部和腰背随之积累酸胀。在传统的身体能量体系里，盆底这一区域对应“海底轮”，与安全感和根基感相关。下面这个练习，是把注意力温柔地带到这里，让它慢慢放松。"
+        ],
+        [
+          "p",
+          "这个思路在中国传统武术里早有记载，常说的“似尿非尿”就是它的概括：既不是真的排尿，也不是憋住，而是保持一种放松打开、似有若无的状态。不需要任何工具，随时随地都可以做。"
+        ],
+        [
+          "h",
+          "怎么做"
+        ],
+        [
+          "ol",
+          [
+            "找一个安静的地方，用三五分钟。可以盘腿静坐，臀下垫一个薄枕，让骨盆自然前倾；也可以舒服地平躺在柔软的床上。",
+            "先做两三次深呼吸，让身体安定下来。",
+            "开始观想：想象自己已经憋了一会儿尿，正站在卫生间里放松身体、开始排尿。把注意力温柔地放在盆底，不用力，只是关注。",
+            "男性可以把注意力放在身体中轴末端的生殖器根部，女性可以放在两侧大腿根之间的会阴部。都只是觉察，不去控制。",
+            "继续观想：有一只温热柔软的手，隔着皮肤轻轻按摩尿道，从上到下，把紧绷的地方一点点揉开。",
+            "全程自然地用鼻吸鼻呼，不憋气，也不刻意调整节奏。"
+          ]
+        ],
+        [
+          "p",
+          "不必追求特定的感觉。有人会慢慢觉得那里有轻微的跳动、发热或酸胀，这些都是常见的体验，也有人什么也没感觉，同样没关系。每次重复三到五轮后停下来，不少练习者会感到盆底更有弹性，髋部与腰背的紧绷有所松开，下半身也更轻松。"
+        ]
+      ]
+    },
+    {
+      "slug": "letting-go",
+      "col": 3,
+      "author": "eason",
+      "title": {
+        "en": "Letting go: repeat simple movements with care",
+        "zh": "学会放下：用心重复简单的动作",
+        "es": "Soltar: repetir con atención movimientos sencillos"
+      },
+      "summary": {
+        "en": "On effort, ease, and why the simplest practices tend to last.",
+        "zh": "关于“努力”与“放松”，以及为什么最简单的练习往往最能坚持。",
+        "es": "Sobre el esfuerzo, la soltura y por qué las prácticas más sencillas suelen durar."
+      },
+      "body": [
+        [
+          "p",
+          "你有多久没感受过身体里弹性舒展的力量、流动自然的气息了？"
+        ],
+        [
+          "p",
+          "放松，不是强迫自己去对抗本能，而是对身体里每一寸变化保持敬畏，尤其是气息，在一次次的觉察里，慢慢养出一种长久放松的状态。很多紧张，来自我们一直在“努力”，好像不努力就对不起自己、对不起人生。"
+        ],
+        [
+          "h",
+          "放下，不是躺平"
+        ],
+        [
+          "p",
+          "放下并不是什么都不做，而是顺着形势去行动：从最初的生疏笨拙，到慢慢自然顺畅。简单的动作重复做，重复的动作用心做。"
+        ],
+        [
+          "h",
+          "大道至简"
+        ],
+        [
+          "p",
+          "这个时代从不缺智者，也不缺方法和知识。遗憾的是，传统文化有时被玄幻化、神秘化，反而让传承变得更难。真正难的，不是把事情说得玄，而是把复杂的东西回归简单。"
+        ],
+        [
+          "p",
+          "我相信每个人本自具足，前人留下的经验值得尊重。近年来也有越来越多的研究在探索中医和传统武术，这很好；但在我看来，传统的价值不需要靠迎合现代科学来证明，我们可以保持开放，一边实践，一边观察。"
+        ],
+        [
+          "p",
+          "也有一些说法一开始就认定人是残缺的，需要向外索求圆满。我更愿意从另一个方向出发：你本来就是完整的，要找的，是与自己的连接。可以跟随先行者、跟随引路人，但最终，能成为你导师的，是你自己。"
+        ]
+      ]
+    },
+    {
+      "slug": "kidney-qi-circulation",
+      "col": 3,
+      "author": "eason",
+      "title": {
+        "en": "Kidney qi circulation: settle a tired body with your palms and imagery",
+        "zh": "肾气循环：用掌心与观想安顿疲惫",
+        "es": "Circulación del qi del Riñón: asentar un cuerpo cansado con las palmas y la imaginación"
+      },
+      "summary": {
+        "en": "A home practice built on the traditional idea of the kidney as the “root of life,” with two guided images for calming or for waking up.",
+        "zh": "一个居家练习，源于“肾为先天之本”的传统说法，配两种观想：放松，或提振精神。",
+        "es": "Una práctica en casa basada en la idea tradicional del riñón como «raíz de la vida», con dos imágenes guiadas: para calmar o para activar."
+      },
+      "body": [
+        [
+          "h",
+          "肾，传统上的“先天之本”"
+        ],
+        [
+          "p",
+          "中医理论里，肾被称为“先天之本”，是贮藏“精气”的地方，可以把它想成一块为身体供能的蓄电池。传统上认为，长期熬夜、过度劳累和压力过载，会让这块“电池”越用越少；当消耗大于补充，人就容易觉得虚弱乏力，没做什么也提不起精神，走路都觉得双腿发沉。"
+        ],
+        [
+          "h",
+          "能量的循环"
+        ],
+        [
+          "p",
+          "传统的讲法里，身体的能量有一条完整的循环：肾是贮藏的仓库，膀胱接收并传导，肾上腺（现代解剖的对应说法）调控向外释放的节奏。想持续地向外输出，就要先完成采集与储存，就像种地先留种子、出车先加满油。"
+        ],
+        [
+          "h",
+          "疲惫是在提醒我们"
+        ],
+        [
+          "p",
+          "持续的疲劳、突然的情绪崩溃、反复的小毛病，都是身体在提醒我们放慢。很多人这时选择靠咖啡、功能饮料硬撑，这样的透支式做法无助于恢复。给身体足够的休息、保暖和时间，是更基础的照顾。"
+        ],
+        [
+          "p",
+          "如果疲劳持续或不断加重，请及时就医检查，不要只靠练习或自己判断。"
+        ],
+        [
+          "h",
+          "居家练习"
+        ],
+        [
+          "ol",
+          [
+            "找一个舒服的坐姿，或躺下，让双腿自然屈曲。放松全身，双手放在身体后侧两肾对应的位置，腕部自然搭在下方肋骨上，掌心覆盖腰部肾区。",
+            "第一步，汇聚：闭上眼睛，调整呼吸，把注意力放在掌心，想象能量从手心流入腰部的肾区，慢慢汇聚。只想放松，就把它想成一束清透的淡蓝色的光，像春日清晨薄云笼罩的天空，慢慢充盈两侧的肾区。想振奋精神，就把它想成带着淡淡金光的暖红色，像晒了一下午太阳的暖石。",
+            "静静感受：呼吸也许会慢慢变深变长，紧绷的肩背逐渐松下来，内心趋于平静，骨盆位置变得轻盈舒展。",
+            "第二步，输送：继续跟着呼吸，想象充盈的气顺着输尿管向下，来到膀胱，再从膀胱扩散，慢慢充盈整个盆底区域。",
+            "第三步，定气：把全部注意力放在会阴的中心点，想象这个位置因为充满能量而微微向上抬起，保持观想和呼吸 3 到 5 分钟，再慢慢放松。"
+          ]
+        ],
+        [
+          "p",
+          "长期坚持，不少人会感到身体更安定，骨盆的姿势也更松弛自然。"
+        ]
+      ]
+    },
+    {
+      "slug": "learning-to-imagine",
+      "col": 3,
+      "author": "eason",
+      "title": {
+        "en": "Learning to imagine: a safe way to guide the body",
+        "zh": "学会想象：给身体一个安全的引导",
+        "es": "Aprender a imaginar: una forma segura de guiar el cuerpo"
+      },
+      "summary": {
+        "en": "Why imagery that follows real anatomy can help the body let go, with three simple examples for eyes, tongue and sit bones.",
+        "zh": "为什么贴合真实结构的想象，能帮助身体放松，并给出眼、舌、坐骨三个简单例子。",
+        "es": "Por qué una imaginación fiel a la anatomía real puede ayudar al cuerpo a soltar, con tres ejemplos sencillos para los ojos, la lengua y los isquiones."
+      },
+      "body": [
+        [
+          "p",
+          "从很多运动、康复和日常养护里都能看到一个规律：身体的训练，本质上是在给身体创造安全感。"
+        ],
+        [
+          "p",
+          "久坐起身时突然扭到腰，转头时颈部发紧卡顿，抬肩时关节弹响还带着牵扯——很多人的第一反应是关节出了问题。传统观点则认为，身体的这些“卡住”，有时是身体出于自我保护，限制了活动幅度，提醒我们某处不够安稳，脏腑位置与关节活动之间也存在联系。这是一种传统的说法，现代医学并没有证实这样的因果，所以我更愿意把它当作一个帮助放松的视角，而不是诊断的依据。如果疼痛持续或加重，请先让医师评估。"
+        ],
+        [
+          "h",
+          "想象，是建立在真实结构上的引导"
+        ],
+        [
+          "p",
+          "这里说的想象不是天马行空，而是建立在身体客观结构之上的正向引导。比如："
+        ],
+        [
+          "ul",
+          [
+            "想象眼球顺着眼眶向后轻轻滑动，像一块沉下去的海绵，贴靠到眼球后方的空间。盯了一天屏幕的眼周肌肉常会跟着松下来。",
+            "想象放松的舌头慢慢变软，自然沉入喉咙的空腔里。咬紧的下颌也常常跟着卸下力道。",
+            "想象坐骨上绑着一块石头，拉着坐骨自然下沉，再去感受尿道、肠道，用你能想象到的美好画面去关注它们。"
+          ]
+        ],
+        [
+          "p",
+          "这些练习符合身体的实际结构，不违背生理逻辑，本质上是帮身体一点点卸下防备。"
+        ],
+        [
+          "h",
+          "安全感需要长期练习"
+        ],
+        [
+          "p",
+          "安全感不是随便想想就能得到的，它需要长期、有意识的练习，才能慢慢融入潜意识，变成身体的常态。安全感充足的人，往往只是安静地站在那里就让人觉得沉静，因为长期的放松练习，让他们的身体从时刻警惕的状态（交感神经持续兴奋），慢慢切换到中医所说的“恬淡虚无”的安和状态（副交感神经更多参与）。"
+        ],
+        [
+          "p",
+          "打坐（静坐）养的是一个“静”字，也就是安全感。如果憋着气、硬撑着盘腿，哪来的静？不如选一个舒适的坐姿，或躺下来，先感受气息，感受坐骨这些客观存在的地方，慢慢去关注身体的每一处。我们总说活在当下，可身体这个“日月星辰”，我们常常从未认真看过它。向内求不是空谈，需要耐心、静心和一份敬畏。"
+        ]
+      ]
+    },
+    {
+      "slug": "eyes-sink-back",
+      "col": 3,
+      "author": "eason",
+      "title": {
+        "en": "Eyes sinking back: gather your attention and find three-cavity alignment",
+        "zh": "眼球后沉：收摄身心，找回三腔对位",
+        "es": "Los ojos se hunden hacia atrás: recoger la atención y hallar la alineación de las tres cavidades"
+      },
+      "summary": {
+        "en": "A one-to-three-minute practice that turns “looking out” into “letting the view come in,” in three steps.",
+        "zh": "一个一到三分钟的小练习，把“看出去”转为“让景物进来”，分三步完成。",
+        "es": "Una práctica de uno a tres minutos que convierte «mirar hacia fuera» en «dejar que el paisaje entre», en tres pasos."
+      },
+      "body": [
+        [
+          "p",
+          "在中国传统武术的养生体系里，流传着一个简单的收摄心神的练习：眼球后滑。不需要场地和器械，随时随地都能做。"
+        ],
+        [
+          "h",
+          "练习原理"
+        ],
+        [
+          "p",
+          "平时我们几乎一直在向外“看出去”：上班盯着屏幕，下班刷手机，出门盯着路况。眼球一直在向外用力，眼周和颈肩肌肉也跟着紧绷，呼吸变浅变短。眼球后滑，是把这种主动向外抓的“看出去”，转换成被动敞开的“让景物进来”。配合后脑勺内收与舌骨放松，常被用来帮助找回“三腔对位”（颅腔、胸腔、盆腔上下对位）的呼吸感觉。"
+        ],
+        [
+          "h",
+          "三步练习"
+        ],
+        [
+          "ol",
+          [
+            "眼球后滑：轻轻收拢视线，不聚焦任何具体的物体。想象眼球被一股柔和的力量向后推，或者被轻轻拉向后脑勺。不必追求位置精准，有向后放松的感觉就够了。",
+            "后脑勺自然放松：顺着眼球后滑的感觉，让后脑勺枕骨区轻轻内收，不用力、不憋气。颈后和上背会慢慢舒展开来。",
+            "舌骨放松：把注意力放在喉咙，让喉咙和舌根软下来，带动下巴轻轻内收，可以想象舌头松松地落进喉咙里。"
+          ]
+        ],
+        [
+          "h",
+          "找不到感觉时"
+        ],
+        [
+          "ul",
+          [
+            "想象眼眶后方涌出一眼温热的泉水，慢慢推着眼球向后。",
+            "想象用眼眶发力，带着眼球向后靠。",
+            "想象一个软软的小人站在眼球后方，轻轻拉着眼球往回走。"
+          ]
+        ],
+        [
+          "p",
+          "睡前也可以花几分钟做“眼球下沉”，顺着后滑的感觉让眼球沉向后方，不少人觉得这样更容易安静下来。"
+        ],
+        [
+          "h",
+          "注意事项"
+        ],
+        [
+          "p",
+          "要“用意不用力”，不要过度用力拉扯，用力反而会让肌肉更紧。每次 1 到 3 分钟，每天 2 到 4 组，同时留意沿着身体中轴流动的呼吸。坚持一段时间，不少人会发现站姿更挺拔，呼吸更深而稳。"
+        ]
+      ]
+    },
+    {
+      "slug": "ming-men-sacrum",
+      "col": 3,
+      "author": "eason",
+      "title": {
+        "en": "Ming Men and the sacrum: a practice note on “loosening the waist and dropping the hips”",
+        "zh": "命门与骶骨：一则关于“松腰落胯”的练习笔记",
+        "es": "Ming Men y el sacro: una nota de práctica sobre «aflojar la cintura y soltar las caderas»"
+      },
+      "summary": {
+        "en": "A practice note that borrows the language of yoga, martial arts and Chinese medicine to find and soften the sacrum.",
+        "zh": "一则练习笔记，借用瑜伽、武术与中医的语言，来找到并放松骶骨。",
+        "es": "Una nota de práctica que toma el lenguaje del yoga, las artes marciales y la Medicina China para encontrar y suavizar el sacro."
+      },
+      "body": [
+        [
+          "p",
+          "骶骨这一带，在东西方的修行文化里都很受重视。在瑜伽的说法里，这里是“昆达里尼”（拙火）的居所；在传统武术里，强调“松腰落胯、命门后突”；在中医里，八髎穴对应的正是脊柱末端这块稳固的骨头。这篇是一则练习笔记，借用了不同传统的语言。"
+        ],
+        [
+          "p",
+          "骶骨上附着一条关键的韧带：骶结节韧带，从坐骨一直延伸到腰骶连接处，像一条缆绳，稳住腰骶，支撑上半身的重量，也维系着骨盆的稳定。我们站立时身体的重心，恰好也落在这一带。"
+        ],
+        [
+          "h",
+          "怎么做"
+        ],
+        [
+          "ol",
+          [
+            "找一个安静的地方，站稳或舒服地坐下，让身体先放松下来。",
+            "把双手轻轻放在后腰下方、骨盆后侧，慢慢触摸骶骨的轮廓。不用按压，只是轻轻与它建立连接。",
+            "闭上眼睛，呼吸自然平稳。想象这块温热的骨头里，盘着一条蜷成三圈半的金色灵蛇，沉睡了很久，周身包裹着温润的雾气。",
+            "保持自然均匀的呼吸，想象灵蛇的身体微微松动，温热从坐骨向上，沿着骨盆漫过整个骶骨。",
+            "你可以想象像系鞋带一样，把松散的能量轻轻系紧。这个小小的想象，可以帮助你感知深层的骶结节韧带。"
+          ]
+        ],
+        [
+          "p",
+          "练习中，骶骨可能会自然地微微向后顶出，对应传统武术里“命门后突”的要求；不少人会感到骶骨区微微酸胀、发热，有的人会觉得一股淡淡的暖意沿着脊柱向上。不必执着追求强烈的热感或特别的体验，静静看着感受的变化，不抓取也不排斥，让松腰落胯的舒展感自然生出来。"
+        ],
+        [
+          "p",
+          "不必把这一区域神秘化。方法其实很简单，新手也能上手找到感觉。"
+        ],
+        [
+          "p",
+          "如果练习中出现头晕、心悸或强烈的情绪波动，请停下来，让身体回到平常的呼吸，并向专业人士咨询。"
+        ]
+      ]
+    },
+    {
+      "slug": "xu-ling-ding-jin",
+      "col": 3,
+      "author": "eason",
+      "title": {
+        "en": "Xu ling ding jin: lifting from the apex of the lungs",
+        "zh": "虚领顶劲：从肺尖的呼吸开始",
+        "es": "Xu ling ding jin: elevarse desde el ápice de los pulmones"
+      },
+      "summary": {
+        "en": "Why the “light lift of the crown” begins in the breath at the top of the chest, with a palm-on-throat-notch practice.",
+        "zh": "为什么“虚领顶劲”要从上胸的呼吸开始，并附一个手搭天突的练习。",
+        "es": "Por qué la «ligera elevación de la coronilla» empieza en la respiración de la parte alta del pecho, con una práctica de palma sobre la muesca de la garganta."
+      },
+      "body": [
+        [
+          "p",
+          "传统武术里常说的“虚领顶劲”，重点在“虚领”二字，而不是大家拼命练的“顶劲”。可以这样理解：虚领是原因，顶劲是虚领状态下自然生成的结果。很多练习者用“头顶有根绳子向上悬挂”的想象去体会，反而越练越找不到方向，往往是把因果弄反了。"
+        ],
+        [
+          "h",
+          "虚领，是肺尖的呼吸"
+        ],
+        [
+          "p",
+          "这里的“虚领”，指的是唤醒平时很少用到的肺尖呼吸。第一肋骨和锁骨在上胸腔形成一个稳定的环状结构，这个位置的打开，就是常说“挺胸”的核心（它与“含胸拔背”并不冲突，后面会另文说明）。环的中心靠近任脉的天突穴，在传统脉轮的说法里，大致对应喉轮的位置。这里的呼吸被唤醒了，就自然能体会到“虚领”，顶劲也随之而来，不需要刻意仰头找劲。"
+        ],
+        [
+          "h",
+          "怎么做"
+        ],
+        [
+          "ol",
+          [
+            "站稳或坐稳，让身体中正，不前倾也不后仰。保持自然的呼吸节奏，静静观察它的起伏。",
+            "把手心轻轻搭在天突穴上，不用力按压。",
+            "展开想象：这里像一个安静而深邃的空洞，呼吸不再从鼻子进出，气息都从天突涌入体内。只需清醒自然地觉察气息在这里涌动，它会慢慢顺着胸腔蔓延到整个上背。",
+            "舌尖自然抵在下颚放松，不用刻意顶上颚；嘴唇微微闭合，不要紧绷。把自己想象成一个敞开的空容器，天地间的清气顺着喉咙涌入，充满胸腔。",
+            "如果不好捕捉，可以想象这里站着一只洁白的鸽子，或者一位温柔的天使，轻轻把这部分向上领起来。喜欢别的意象，也可以换。"
+          ]
+        ],
+        [
+          "p",
+          "进入状态后，常会有两个变化：胸腔被气息充盈上提，原本容易下坠的盆底会变得更活跃轻盈；嘴唇和口腔会有些酥酥麻麻，口中津液也变多。保持 3 到 5 分钟即可结束，结束后，不少人会觉得精神状态与练习前不太一样。这个练习不占用太多时间，适合在干燥的季节做，尤其适合常觉咽喉干燥的朋友。"
+        ]
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "col": 1,
+      "t": {
+        "en": "Why channel palpation matters: reading the twelve channels through the fingertips",
+        "zh": "为什么切经是针灸辨证的关键？从指下结节看十二经络",
+        "es": "Por qué importa la palpación de canales: leer los doce canales con las yemas de los dedos"
+      }
+    },
+    {
+      "col": 1,
+      "t": {
+        "en": "“Winter ailments, summer treatment” and time medicine: Zi-Wu Liu-Zhu and body rhythms",
+        "zh": "“冬病夏治”与时间医学：子午流注与人体节律",
+        "es": "«Tratar en verano lo del invierno» y la medicina del tiempo: Zi-Wu Liu-Zhu y los ritmos del cuerpo"
+      }
+    },
+    {
+      "col": 1,
+      "t": {
+        "en": "Essentials of Tung point selection: distal points and movement-assisted needling",
+        "zh": "董氏奇穴选穴精要：远端取穴与动气针法",
+        "es": "Fundamentos de selección de puntos Tung: puntos distales y agujas con movimiento"
+      }
+    },
+    {
+      "col": 2,
+      "t": {
+        "en": "Spleen and stomach care through the 24 solar terms: Si Shen substitutes from North American supermarkets",
+        "zh": "二十四节气脾胃养护：北美超市能买到的“四神”替代食材",
+        "es": "Cuidado de bazo y estómago con los 24 términos solares: sustitutos de los Si Shen en supermercados de Norteamérica"
+      }
+    },
+    {
+      "col": 2,
+      "t": {
+        "en": "Why does damp-clearing tea leave you thirsty? Cold-damp versus damp-heat constitutions",
+        "zh": "为什么一喝祛湿茶反而口干？辨清“寒湿”与“湿热”",
+        "es": "¿Por qué un té para eliminar humedad da sed? Constituciones frío-humedad y calor-humedad"
+      }
+    },
+    {
+      "col": 2,
+      "t": {
+        "en": "Herbal kitchen: three warming soups for desk-bound days",
+        "zh": "本草厨房：三道适合办公桌边的暖身汤方",
+        "es": "Cocina herbal: tres sopas reconfortantes para los días de oficina"
+      }
+    },
+    {
+      "col": 3,
+      "t": {
+        "en": "Sitting, anterior pelvic tilt and the Belt channel: rebuilding the core with belly breathing and spiral stabilization",
+        "zh": "久坐骨盆前倾与“带脉”：用腹式呼吸与螺旋稳定重建核心",
+        "es": "Estar sentado, inclinación pélvica anterior y el canal Cintura: reconstruir el núcleo con respiración abdominal y estabilización en espiral"
+      }
+    },
+    {
+      "col": 3,
+      "t": {
+        "en": "A stiff neck: don’t just turn your head. The sternocleidomastoid, Gallbladder fascia and the deep pull chain",
+        "zh": "脖子僵硬别盲目转头：胸锁乳突肌、胆经筋膜与深层牵拉链",
+        "es": "Cuello rígido: no gire la cabeza a ciegas. Esternocleidomastoideo, fascia de la Vesícula Biliar y la cadena profunda de tracción"
+      }
+    },
+    {
+      "col": 3,
+      "t": {
+        "en": "Beyond the squat: the traditional “vajra squat” and the soleus through a modern anatomy lens",
+        "zh": "深蹲之外：传统“金刚蹲”与比目鱼肌的现代解剖学视角",
+        "es": "Más allá de la sentadilla: la «sentadilla vajra» tradicional y el sóleo desde la anatomía moderna"
+      }
+    },
+    {
+      "col": 4,
+      "t": {
+        "en": "Facial micro-needling and intradermal needles: channel pathways and the thinking behind cosmetic acupuncture",
+        "zh": "面部微针与皮内针：经络走向与美容针灸的思路",
+        "es": "Microagujas faciales y agujas intradérmicas: trayectos de canales y la lógica de la acupuntura cosmética"
+      }
+    },
+    {
+      "col": 4,
+      "t": {
+        "en": "From liver qi stagnation to qi stagnation: herbs and routines across four phases of the menstrual cycle",
+        "zh": "从肝郁到气滞：月经周期四阶段的本草与作息",
+        "es": "Del estancamiento del Qi del hígado al del Qi: hierbas y rutinas en las cuatro fases del ciclo menstrual"
+      }
+    },
+    {
+      "col": 4,
+      "t": {
+        "en": "When nights are restless: Heart–Kidney harmony and auricular vagal points",
+        "zh": "夜醒多梦时：心肾相交与耳穴迷走神经的调息思路",
+        "es": "Cuando las noches son inquietas: armonía Corazón-Riñón y puntos auriculares vagales"
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "title": "Book online",
+  "lead": "Choose a practitioner, a service and a time. It takes about two minutes.",
+  "steps": [
+    "Practitioner",
+    "Service",
+    "Time",
+    "Details"
+  ],
+  "s1": {
+    "title": "Who would you like to see?",
+    "eason": {
+      "n": "Eason Wan, L.Ac.",
+      "d": "Orthopedic, sports rehab and neurological pain"
+    },
+    "maggie": {
+      "n": "Dr. Maggie Koo, DAOM, L.Ac.",
+      "d": "Women’s health, fertility, cosmetic and internal medicine"
+    },
+    "any": {
+      "n": "First available",
+      "d": "We’ll match you with whoever has your time open"
+    }
+  },
+  "s2": {
+    "title": "What would you like to book?",
+    "main": "Treatments",
+    "short": "Short sessions",
+    "addons": "Add to your visit",
+    "addonsHint": "Available with visits of 45 minutes or longer.",
+    "areas": "Areas",
+    "newOk": "New and returning patients can both book an initial consultation."
+  },
+  "s3": {
+    "title": "Pick a time",
+    "tz": "Times are Pacific Time. Visits run back to back, so the time you pick is exact.",
+    "today": "Today",
+    "day": "Day",
+    "week": "Week",
+    "month": "Month",
+    "prev": "Previous",
+    "next": "Next",
+    "none": "No openings on this day. Try another day.",
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "booked": "Booked",
+    "rest": "Break",
+    "your": "Your visit takes",
+    "full": "Full",
+    "open": "Open times",
+    "closed": "Closed",
+    "legend": "Open",
+    "pick": "Choose a time to continue.",
+    "with": "with",
+    "anyNote": "You’ll see",
+    "loading": "Loading available times…",
+    "loadError": "We couldn’t load the available times.",
+    "retry": "Try again"
+  },
+  "s4": {
+    "title": "Your details",
+    "name": "Full name",
+    "phone": "Mobile number",
+    "email": "Email address",
+    "concern": "What brings you in?",
+    "concernHelp": "Share only what helps us prepare. In an emergency, call 911.",
+    "lang": "Preferred language",
+    "pay": "How would you like to hold your time?",
+    "card": "Self-pay with a card on file",
+    "cardHelp": "Your card is saved securely and not charged now. It is only charged under our 24-hour cancellation policy.",
+    "zelle": "Zelle deposit",
+    "zelleHelp": "We hold your time for 24 hours. If the deposit hasn’t arrived by then, the time is released automatically. Payment instructions follow as soon as you confirm.",
+    "cardBox": "Secure card form (Stripe) appears here",
+    "policy": "I understand the 24-hour cancellation policy.",
+    "sms": "Text me appointment reminders. Message and data rates may apply.",
+    "ins": "Using insurance?",
+    "insLink": "Request a benefit review first",
+    "confirm": "Confirm appointment",
+    "back": "Back",
+    "next": "Continue",
+    "preview": "Preview only: nothing is saved or charged.",
+    "required": "Please complete the highlighted fields.",
+    "ppo": "Insurance (verified plan)",
+    "ppoHelp": "Your benefits have been verified. We’ll bill your plan.",
+    "taken": "Sorry, someone just booked that time. Please pick another."
+  },
+  "sum": {
+    "title": "Your visit",
+    "who": "Practitioner",
+    "what": "Service",
+    "add": "Add-ons",
+    "when": "Time",
+    "length": "Length",
+    "total": "Total",
+    "none": "Not chosen yet",
+    "min": "min"
+  },
+  "done": {
+    "title": "You’re booked",
+    "text": "A confirmation and a reschedule link are on their way to your email, and a reminder follows 24 hours before your visit.",
+    "code": "Confirmation code",
+    "zelleTitle": "Your Zelle deposit",
+    "zelleText": "Your time is held until",
+    "zelleMore": "Payment instructions are in your confirmation email.",
+    "another": "Book another visit",
+    "home": "Back to home",
+    "preview": "Preview only: no appointment was created."
+  },
+  "lang": {
+    "en": "English",
+    "zh": "中文",
+    "es": "Español"
+  }
+}

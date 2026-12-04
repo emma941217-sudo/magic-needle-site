@@ -1,0 +1,126 @@
+{
+  "title": "Tienda",
+  "lead": "Tés herbales, herramientas para el hogar y artículos botánicos cotidianos de la tradición de la Medicina China. Envíos dentro de Estados Unidos.",
+  "find": {
+    "title": "Buscar por objetivo",
+    "all": "Todos los productos",
+    "sleep": "Apoyo al sueño",
+    "digestion": "Comodidad digestiva",
+    "relax": "Relajación del estrés",
+    "warmth": "Calidez y confort"
+  },
+  "browse": "Comprar por categoría",
+  "items": "productos",
+  "none": "Aún no hay productos para ese objetivo.",
+  "subSave": "Suscríbase y ahorre",
+  "cats": {
+    "c1": {
+      "t": "Nutrición herbal",
+      "d": "Tés herbales, bocadillos y mezclas para sopa fáciles de preparar, de la tradición de “alimento y medicina comparten un origen”."
+    },
+    "c2": {
+      "t": "Herramientas para meridianos",
+      "d": "Calor, piedra y madera para cuidarse en casa."
+    },
+    "c3": {
+      "t": "Vida botánica",
+      "d": "Artículos cotidianos aromáticos y de origen vegetal de la tradición herbal china."
+    },
+    "c4": {
+      "t": "Vida cultural",
+      "d": "Regalos y objetos cotidianos que llevan el ritmo estacional de la Medicina China a su rutina."
+    },
+    "c5": {
+      "t": "Exclusivo de la clínica",
+      "d": "Preparaciones hechas para usted por su profesional."
+    }
+  },
+  "c5": {
+    "title": "Exclusivo de la clínica",
+    "text": "Algunas preparaciones, como los parches estacionales para acupuntos y las fórmulas personalizadas de gránulos concentrados, se elaboran solo después de una consulta con su profesional. No se venden en la tienda en línea.",
+    "text2": "Si desea saber si una preparación es adecuada para usted, reserve una visita y su profesional se lo explicará.",
+    "cta": "Reservar una visita"
+  },
+  "dshea": "Estas declaraciones no han sido evaluadas por la Administración de Alimentos y Medicamentos. Este producto no está destinado a diagnosticar, tratar, curar ni prevenir ninguna enfermedad.",
+  "pdp": {
+    "add": "Añadir al carrito",
+    "qty": "Cantidad",
+    "size": "Talla",
+    "pickSize": "Elija una talla",
+    "once": "Compra única",
+    "subscribe": "Suscríbase y ahorre",
+    "save": "Ahorre",
+    "every": "Enviar cada",
+    "weeks": "semanas",
+    "subNote": "Pause o cancele cuando quiera desde su cuenta.",
+    "spec": "Detalles",
+    "ingr": "Ingredientes",
+    "pack": "Presentación",
+    "cert": "Certificaciones",
+    "material": "Material",
+    "ship": "Envío dentro de Estados Unidos. El envío y el impuesto sobre las ventas se calculan al pagar.",
+    "stock": "Disponible",
+    "related": "También le puede gustar",
+    "clinic": "Desde la clínica",
+    "back": "Todos los productos",
+    "ext": "Solo para uso externo.",
+    "each": "por envío",
+    "clinicK": {
+      "food": "Conozca nuestros planes de terapia alimentaria",
+      "moxa": "Reservar moxibustión robótica",
+      "cosmetic": "Reservar acupuntura cosmética",
+      "auricular": "Reservar sesión auricular y de peine craneal",
+      "bath": "Reservar vapor y baño de hierbas",
+      "move": "Conozca nuestros planes de prescripción de movimiento"
+    }
+  },
+  "cart": {
+    "title": "Su carrito",
+    "empty": "Su carrito está vacío.",
+    "browse": "Ver la tienda",
+    "subtotal": "Subtotal",
+    "note": "El envío y el impuesto sobre las ventas se calculan al pagar.",
+    "checkout": "Pagar",
+    "keep": "Seguir comprando",
+    "remove": "Quitar",
+    "qty": "Cantidad",
+    "size": "Talla",
+    "delivery": "Se envía cada {n} semanas",
+    "added": "Añadido a su carrito"
+  },
+  "co": {
+    "title": "Pago",
+    "contact": "Contacto",
+    "email": "Correo electrónico",
+    "ship": "Dirección de envío",
+    "usOnly": "Por ahora solo enviamos dentro de Estados Unidos.",
+    "name": "Nombre completo",
+    "a1": "Dirección",
+    "a2": "Apartamento, suite (opcional)",
+    "city": "Ciudad",
+    "state": "Estado",
+    "pickState": "Seleccione un estado",
+    "zip": "Código postal",
+    "phone": "Teléfono (para consultas de entrega)",
+    "pay": "Pago",
+    "payBox": "Aquí aparece el formulario seguro de pago (Stripe), con Apple Pay y Google Pay",
+    "summary": "Resumen del pedido",
+    "sub": "Subtotal",
+    "shipping": "Envío",
+    "tax": "Impuesto sobre las ventas",
+    "total": "Total de hoy",
+    "calc": "Se calcula al pagar",
+    "place": "Realizar pedido",
+    "terms": "Acepto los Términos de uso y la política de reembolsos y cancelaciones.",
+    "subConsent": "Acepto que mis artículos en suscripción se renueven automáticamente según el calendario indicado hasta que los cancele. Puedo pausarlos o cancelarlos cuando quiera desde mi cuenta.",
+    "renews": "Se renueva cada {n} semanas por",
+    "empty": "Su carrito está vacío.",
+    "back": "Volver a la tienda",
+    "req": "Complete los campos resaltados.",
+    "done": "Pedido realizado",
+    "doneText": "Una confirmación va en camino a su correo.",
+    "num": "Número de pedido",
+    "preview": "Solo vista previa: no se cobró ni se envió nada.",
+    "again": "Seguir comprando"
+  }
+}

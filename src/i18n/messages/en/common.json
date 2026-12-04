@@ -1,0 +1,91 @@
+{
+  "home": "Home",
+  "menu": "Menu",
+  "close": "Close",
+  "account": "Account",
+  "cart": "Cart",
+  "language": "Language",
+  "skip": "Skip to content",
+  "brandAlt": "Magic Needle, home",
+  "nav": {
+    "clinic": "Clinic",
+    "about": "About the clinic",
+    "doctors": "Doctors",
+    "services": "Services & pricing",
+    "insurance": "Insurance verification",
+    "book": "Book online",
+    "shop": "Shop",
+    "shopAll": "All products",
+    "c1": "Herbal nutrition",
+    "c2": "Meridian therapy tools",
+    "c3": "Botanical living",
+    "c4": "Cultural living",
+    "c5": "Clinic exclusive",
+    "learn": "Learn",
+    "blog": "Blog",
+    "videos": "Videos",
+    "courses": "Courses",
+    "experiences": "Experiences",
+    "workshops": "Workshops",
+    "camp": "7-day camp",
+    "tours": "China & Taiwan tours",
+    "contact": "Contact"
+  },
+  "legal": {
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "npp": "Notice of privacy practices",
+    "refund": "Refund & cancellation",
+    "access": "Accessibility"
+  },
+  "footer": {
+    "cta": "Ready to begin?",
+    "ctaText": "Your initial consultation and treatment takes 60 minutes and costs $150.",
+    "address": "Address",
+    "hours": "Monday to Sunday, 9:00 AM to 6:00 PM",
+    "byAppt": "By appointment only",
+    "newsTitle": "Seasonal notes by email",
+    "newsText": "Solar-term wellness notes, new classes and workshop dates. Unsubscribe any time.",
+    "emailLabel": "Email address",
+    "subscribe": "Subscribe",
+    "subscribed": "Thanks. This is a preview, so nothing was sent.",
+    "wechat": "WeChat QR code (to be supplied)",
+    "disclaimer": "Statements regarding herbal formulas, food therapy protocols, and lifestyle recommendations on this website have not been evaluated by the Food and Drug Administration (FDA). These services, plans, and products are not intended to diagnose, treat, cure, or prevent any medical condition. Licensed Acupuncturists in California practice within their professional scope under the California Acupuncture Board.",
+    "rights": "All rights reserved.",
+    "style": "Design system (preview)"
+  },
+  "login": {
+    "title": "Sign in or create an account",
+    "sub": "One account for appointments, orders, courses and events.",
+    "email": "Email address",
+    "send": "Email me a code",
+    "google": "Continue with Google",
+    "apple": "Continue with Apple",
+    "or": "or",
+    "sent": "Preview only. On the live site a 6-digit code would be emailed to you."
+  },
+  "cartD": {
+    "title": "Your cart",
+    "empty": "Your cart is empty.",
+    "browse": "Browse the shop",
+    "checkout": "Checkout"
+  },
+  "coming": {
+    "title": "Coming soon",
+    "body": "This page will be published once its text has been reviewed.",
+    "roadmap": "Build order",
+    "done": "Done",
+    "next": "Up next",
+    "back": "Back to home",
+    "steps": [
+      "Design system and homepage",
+      "Clinic pages and online booking",
+      "7-day camp presale page",
+      "Shop",
+      "Learn: blog, videos, courses, workshops, tours"
+    ]
+  },
+  "pageTitles": {
+    "/_design": "Design system"
+  }
+}

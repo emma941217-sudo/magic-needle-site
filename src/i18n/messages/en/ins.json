@@ -1,0 +1,48 @@
+{
+  "title": "Insurance verification",
+  "lead": "Send us your coverage details and we’ll check your acupuncture benefits before your visit.",
+  "howTitle": "How it works",
+  "steps": [
+    "Submit the form below with photos of your insurance card.",
+    "Our billing team reviews your benefits, deductible, co-insurance and visit limits within 24 business hours and replies by email.",
+    "Book your visit. After every visit you receive an itemized superbill for reimbursement."
+  ],
+  "notesTitle": "Good to know",
+  "notes": [
+    "We provide itemized superbills so you can submit claims to your insurer for possible reimbursement.",
+    "HSA and FSA receipts are available.",
+    "Coverage varies by plan. Some plans, such as HMOs, require a referral or prior authorization from your medical group.",
+    "A benefits quote is not a guarantee of coverage."
+  ],
+  "inNet": "Plans we are contracted with",
+  "formTitle": "Request a benefit verification",
+  "f": {
+    "first": "Legal first name",
+    "last": "Legal last name",
+    "dob": "Date of birth",
+    "phone": "Phone",
+    "email": "Email",
+    "carrier": "Your insurance company",
+    "pick": "Select your plan",
+    "member": "Member ID",
+    "group": "Group number (optional)",
+    "sub": "Are you the primary subscriber?",
+    "yes": "Yes",
+    "no": "No, I’m covered under a spouse, parent or employer",
+    "front": "Insurance card, front",
+    "back": "Insurance card, back",
+    "accept": "Photos or PDF",
+    "consent": "I authorize Magic Needle Acupuncture & Integrative Wellness to contact my insurer to verify my acupuncture benefits. I understand a benefits quote is not a guarantee of coverage and that I am responsible for any balance my plan does not cover.",
+    "privacy": "Your details are used only to verify benefits and are handled as protected health information.",
+    "submit": "Submit for verification",
+    "other": "Other plan",
+    "auto": "Auto accident (PIP / MedPay)"
+  },
+  "done": {
+    "title": "Request received",
+    "text": "We’ll reply by email within 24 business hours.",
+    "ref": "Reference",
+    "preview": "Preview only: nothing was sent or stored.",
+    "again": "Submit another request"
+  }
+}

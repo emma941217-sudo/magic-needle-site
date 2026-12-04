@@ -1,0 +1,45 @@
+/* ===== camp presale page ===== */
+.camp-hero .hero-grid{align-items:center}
+.camp-hero .hero-copy{align-self:center}
+.camp-seg{display:inline-flex;flex-wrap:wrap;gap:2px;max-width:100%;padding:3px;border-radius:28px;background:var(--sage);margin-bottom:1.5rem}
+.camp-seg a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;color:var(--ink)}
+.camp-seg a:hover{background:rgba(255,255,255,.6)}
+.camp-seg a[aria-current="page"]{background:var(--moss);color:#fff}
+.camp-hero h1{font-size:clamp(2.1rem,4.4vw,3.5rem);max-width:15em}
+html[lang="zh-Hans"] .camp-hero h1{font-size:clamp(2.1rem,4.2vw,3.3rem)}
+.camp-who{margin:1.4rem 0 0;max-width:32em;color:var(--ink-2)}
+.camp-hero .hero-actions{margin-top:1.6rem}
+.camp-hero-art{justify-self:center;width:min(100%,430px);align-self:end}
+@media (min-width:900px){.camp-hero-art{justify-self:end}}
+.camp-hero-art .camp-art{width:100%}
+.facts{margin:0;display:grid}
+.facts>div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-top:1px solid rgba(43,58,47,.14)}
+.facts>div:last-child{border-bottom:1px solid rgba(43,58,47,.14)}
+.facts dt{color:var(--ink-2)}
+.facts dd{margin:0;font-weight:600;text-align:right;max-width:20em}
+.tbd{font-weight:500;color:var(--ink-2)}
+.days{display:grid;gap:12px}
+.day{background:#fff;border-radius:30px;overflow:hidden}
+.day summary{display:flex;align-items:center;gap:16px;min-height:76px;padding:14px 24px;cursor:pointer;list-style:none}
+.day summary::-webkit-details-marker{display:none}
+.day summary::after{content:"";flex:none;margin-left:auto;width:11px;height:11px;border-right:2px solid var(--moss-deep);border-bottom:2px solid var(--moss-deep);transform:rotate(45deg);transition:transform .2s}
+.day[open] summary::after{transform:rotate(-135deg)}
+.day-n{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--moss);color:#fff;font-weight:700}
+.day-meta{display:grid;line-height:1.3;min-width:0}
+.day-meta small{color:var(--ink-2)}
+.day-meta strong{font-family:var(--ff-display);font-weight:400;font-size:1.2rem}
+html[lang="zh-Hans"] .day-meta strong{font-weight:600}
+.day-rows{display:grid;gap:6px;padding:0 18px 20px}
+.day-row{display:grid;gap:2px;padding:14px 16px;border-radius:20px}
+.day-row h4{margin:0;font:700 .85rem/1.2 var(--ff-body);color:var(--moss-deep)}
+.day-row strong{font-weight:600}
+.day-row p{margin:0;color:var(--ink-2);font-size:.95rem;line-height:1.6}
+.day-row.em{background:var(--sage)}
+.team{display:grid;gap:36px}
+@media (min-width:760px){.team{grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}}
+.mini-doc{display:grid;grid-template-columns:116px minmax(0,1fr);gap:22px;align-items:center}
+.mini-doc .doc-portrait{width:116px;margin:0;box-shadow:none}
+.mini-doc h3{margin:0 0 .3em;font-size:1.25rem}
+.mini-doc p{margin:0 0 .5rem;color:var(--ink-2);font-size:.98rem}
+
+@media (max-width:640px){.camp-seg{display:flex;width:100%}.camp-seg a{flex:1 1 auto}}

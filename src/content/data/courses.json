@@ -1,0 +1,531 @@
+[
+  {
+    "id": 1,
+    "slug": "wuqinxi",
+    "launch": 129,
+    "regular": 199,
+    "tint": "sage",
+    "icon": "channel",
+    "who": [
+      "eason"
+    ],
+    "title": {
+      "en": "Wuqinxi: The Five Animals Vitality Practice",
+      "zh": "五禽戏与脏腑仿生导引全景班",
+      "es": "Wuqinxi: la práctica de vitalidad de los Cinco Animales"
+    },
+    "tag": {
+      "en": "Qigong practice",
+      "zh": "功法实修",
+      "es": "Práctica de qigong"
+    },
+    "lead": {
+      "en": "Learn the Five Animals set step by step, with the posture work that gives each animal its character.",
+      "zh": "一步一步学会五禽戏，并掌握让每一禽各具神韵的身形要领。",
+      "es": "Aprenda la serie de los Cinco Animales paso a paso, con el trabajo postural que da carácter a cada animal."
+    },
+    "eps": [
+      {
+        "min": 22,
+        "t": {
+          "en": "Origins of Wuqinxi, the Five Animals and the Five Phases, and the standing-post stance",
+          "zh": "五禽戏源流、五禽与五脏五行的传统配属、练习前的立柱桩身法",
+          "es": "Orígenes del Wuqinxi, los Cinco Animales y las Cinco Fases, y la postura de pie"
+        }
+      },
+      {
+        "min": 18,
+        "t": {
+          "en": "Tiger: lengthening the waist, the gaze, and the Governing Vessel",
+          "zh": "虎戏：引腰拔背、神发于目与通督脉",
+          "es": "Tigre: alargar la cintura, la mirada y el Vaso Gobernador"
+        }
+      },
+      {
+        "min": 20,
+        "t": {
+          "en": "Deer: multi-directional spinal rotation and tailbone movement",
+          "zh": "鹿戏：脊柱多维扭转与尾闾运化",
+          "es": "Ciervo: rotación espinal multidireccional y movimiento del coxis"
+        }
+      },
+      {
+        "min": 19,
+        "t": {
+          "en": "Bear: sinking the center and gently rocking the abdomen",
+          "zh": "熊戏：中焦沉坠与腹部摇晃",
+          "es": "Oso: hundir el centro y mecer suavemente el abdomen"
+        }
+      },
+      {
+        "min": 17,
+        "t": {
+          "en": "Ape: lifting the heels, drawing in the neck, quick and light",
+          "zh": "猿戏：提踵缩颈，机巧敏锐",
+          "es": "Mono: elevar los talones, recoger el cuello, ágil y ligero"
+        }
+      },
+      {
+        "min": 21,
+        "t": {
+          "en": "Crane: opening the chest like wings, and the breath",
+          "zh": "鸟戏：开胸展翼与呼吸",
+          "es": "Grulla: abrir el pecho como alas y la respiración"
+        }
+      },
+      {
+        "min": 15,
+        "t": {
+          "en": "The full set in 15 minutes: a daily follow-along with breath pacing",
+          "zh": "全套五禽戏 15 分钟日常跟练与呼吸节奏",
+          "es": "La serie completa en 15 minutos: práctica diaria guiada con ritmo de respiración"
+        }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "baduanjin",
+    "launch": 99,
+    "regular": 159,
+    "tint": "celadon",
+    "icon": "fascia",
+    "who": [
+      "eason"
+    ],
+    "title": {
+      "en": "Baduanjin and Fascial Movement",
+      "zh": "医家八段锦与现代筋膜解剖精解班",
+      "es": "Baduanjin y movimiento fascial"
+    },
+    "tag": {
+      "en": "Form and fascia",
+      "zh": "动作纠错",
+      "es": "Forma y fascia"
+    },
+    "lead": {
+      "en": "Learn each of the eight movements through foot mechanics and fascial lines, so the form works as well as it looks.",
+      "zh": "从足部力学与筋膜线入手学习八式，让动作不只好看，更有内在的支撑。",
+      "es": "Aprenda cada uno de los ocho movimientos a través de la mecánica del pie y las líneas fasciales, para que la forma funcione tan bien como se ve."
+    },
+    "eps": [
+      {
+        "min": 25,
+        "t": {
+          "en": "Why can the Eight Brocades feel flat? Foot-arch lines and the Deep Front Line",
+          "zh": "为什么八段锦有时练不出“气感”？足弓力线与深前线激活",
+          "es": "Por qué los Ocho Brocados a veces se sienten planos: líneas del arco del pie y la Línea Frontal Profunda"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Form 1, hands hold up the heavens: the Superficial Front Line and tone along the Triple Burner",
+          "zh": "第一式 双手托天理三焦：前表线与三焦水道的张力",
+          "es": "Forma 1, las manos sostienen el cielo: la Línea Frontal Superficial y el tono del Triple Calentador"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Form 2, drawing the bow: opening the Lung channel and thoracic rotation",
+          "zh": "第二式 左右开弓似射雕：肺经开合与胸椎旋转",
+          "es": "Forma 2, tensar el arco: apertura del canal del Pulmón y rotación torácica"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Form 3, single arm lifts: opposing force couples and visceral fascia glide",
+          "zh": "第三式 调理脾胃须单举：对拉力偶与内脏滑动筋膜",
+          "es": "Forma 3, elevar un brazo: pares de fuerza opuestos y deslizamiento de la fascia visceral"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Form 4, looking back: turning the head and calming the stress response",
+          "zh": "第四式 五劳七伤往后瞧：转头回望与放松应激反应",
+          "es": "Forma 4, mirar atrás: girar la cabeza y calmar la respuesta de estrés"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Form 5, swaying head and tail: pelvic balance and Heart–Kidney connection",
+          "zh": "第五式 摇头摆尾去心火：骨盆力偶平衡与心肾相交",
+          "es": "Forma 5, balancear cabeza y cola: equilibrio pélvico y conexión Corazón-Riñón"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Form 6, reaching for the feet: the full Superficial Back Line and the Governing Vessel",
+          "zh": "第六式 两手攀足固肾腰：浅背线完整拉伸与督脉",
+          "es": "Forma 6, alcanzar los pies: la Línea Posterior Superficial completa y el Vaso Gobernador"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Form 7, clenched fists and a fierce gaze: continuity of fascial lines and grip power",
+          "zh": "第七式 攒拳怒目增气力：肌筋膜力线贯通与指力",
+          "es": "Forma 7, puños cerrados y mirada firme: continuidad de las líneas fasciales y fuerza de agarre"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Form 8, seven bounces behind the back: gentle bone loading and the soleus pump",
+          "zh": "第八式 背后七颠：骨骼受力刺激与比目鱼肌泵",
+          "es": "Forma 8, siete saltitos: carga ósea suave y la bomba del sóleo"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "The full Eight Brocades in 12 minutes: a follow-along with breath integration",
+          "zh": "八段锦完整 12 分钟沉浸式伴练与气息统合",
+          "es": "Los Ocho Brocados completos en 12 minutos: práctica guiada con integración de la respiración"
+        }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "yijinjing",
+    "launch": 149,
+    "regular": 229,
+    "tint": "apricot",
+    "icon": "tung",
+    "who": [
+      "eason"
+    ],
+    "title": {
+      "en": "Yi Jin Jing: Twelve Postures for Sinews and Joints",
+      "zh": "易筋经十二势与深层关节重塑课",
+      "es": "Yi Jin Jing: doce posturas para tendones y articulaciones"
+    },
+    "tag": {
+      "en": "Advanced qigong",
+      "zh": "高阶导引",
+      "es": "Qigong avanzado"
+    },
+    "lead": {
+      "en": "Twelve postures that build spiral tension and steady strength through the joints, taught slowly and in order.",
+      "zh": "十二势循序渐进，教你在关节中建立螺旋对拉的张力与稳定的力量。",
+      "es": "Doce posturas que desarrollan tensión en espiral y fuerza estable en las articulaciones, enseñadas despacio y en orden."
+    },
+    "eps": [
+      {
+        "min": 20,
+        "t": {
+          "en": "The Yi Jin Jing frame and the principle of spiral pull",
+          "zh": "易筋经的骨架结构与螺旋对拉原理",
+          "es": "La estructura del Yi Jin Jing y el principio de la tracción en espiral"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Wei Tuo Presents the Pestle, first posture",
+          "zh": "韦驮献杵第一势",
+          "es": "Wei Tuo ofrece la maza, primera postura"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Wei Tuo Presents the Pestle, second posture",
+          "zh": "韦驮献杵第二势",
+          "es": "Wei Tuo ofrece la maza, segunda postura"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Wei Tuo Presents the Pestle, third posture",
+          "zh": "韦驮献杵第三势",
+          "es": "Wei Tuo ofrece la maza, tercera postura"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Plucking the Stars and Changing the Dipper",
+          "zh": "摘星换斗势",
+          "es": "Arrancar las estrellas y cambiar la Osa"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Pulling Nine Oxen by the Tail",
+          "zh": "倒拽九牛尾势",
+          "es": "Tirar de la cola de nueve bueyes"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Extending the Claws and Spreading the Wings",
+          "zh": "出爪亮翅势",
+          "es": "Extender las garras y abrir las alas"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Nine Ghosts Draw the Sabre",
+          "zh": "九鬼拔马刀势",
+          "es": "Nueve fantasmas desenvainan el sable"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Three Plates Fall to the Ground",
+          "zh": "三盘落地势",
+          "es": "Tres platos caen al suelo"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Green Dragon Extends a Claw",
+          "zh": "青龙探爪势",
+          "es": "El dragón verde extiende una garra"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Crouching Tiger Springs on Its Prey",
+          "zh": "卧虎扑食势",
+          "es": "El tigre agazapado salta sobre su presa"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Bowing Down",
+          "zh": "打躬势",
+          "es": "Reverencia profunda"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Swinging the Tail",
+          "zh": "掉尾势",
+          "es": "Mover la cola"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "The twelve postures as one flow, with a daily resistance-stretch routine",
+          "zh": "十二势连贯流转与抗阻拉伸日常巩固方案",
+          "es": "Las doce posturas como un solo flujo, con una rutina diaria de estiramiento con resistencia"
+        }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "acupressure-home-care",
+    "launch": 89,
+    "regular": 139,
+    "tint": "oat",
+    "icon": "needle",
+    "who": [
+      "eason",
+      "maggie"
+    ],
+    "title": {
+      "en": "Acupressure and Self-Massage for Home Care",
+      "zh": "家庭经穴按摩与自我保健手法课",
+      "es": "Acupresión y automasaje para el cuidado en casa"
+    },
+    "tag": {
+      "en": "Home care",
+      "zh": "家庭保健",
+      "es": "Cuidado en casa"
+    },
+    "lead": {
+      "en": "Find acupoints on your own body and learn simple routines for everyday self-care at home.",
+      "zh": "学会在自己身上找到穴位，掌握可在家日常使用的简单手法。",
+      "es": "Aprenda a encontrar puntos de acupuntura en su propio cuerpo y rutinas sencillas de autocuidado en casa."
+    },
+    "eps": [
+      {
+        "min": 18,
+        "t": {
+          "en": "Proportional measurement (cun) made quick: finding your own acupoints",
+          "zh": "骨度分寸法速成：在自己身上精准摸到穴位反应点",
+          "es": "La medición proporcional (cun) en poco tiempo: encontrar sus propios puntos"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Easing neck tension and head pressure: GB 20, GV 16, BL 10 and the wooden comb",
+          "zh": "缓解颈部紧张与头部压力：风池、风府、天柱与降真香木梳",
+          "es": "Aliviar la tensión del cuello y la presión de la cabeza: VB 20, VG 16, V 10 y el peine de madera"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Digestive comfort: ST 25, CV 12 and the clockwise and counter-clockwise “immortal belly rub”",
+          "zh": "中焦消化舒适：天枢、中脘与“仙人揉腹”顺逆手法",
+          "es": "Comodidad digestiva: E 25, VC 12 y el «masaje del inmortal» en sentido horario y antihorario"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Settling and relaxing: HT 7, PC 6, SP 6 and auricular vagal points",
+          "zh": "安神放松与耳部迷走神经按压：神门、内关、三阴交",
+          "es": "Asentar y relajar: C 7, PC 6, B 6 y puntos auriculares vagales"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Comfort during menstruation: Shiqizhui, warm moxa at CV 4 and massage of SP 10",
+          "zh": "月经期的舒适照护：十七椎、关元温灸与血海按揉",
+          "es": "Confort durante la menstruación: Shiqizhui, moxa tibia en VC 4 y masaje de B 10"
+        }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "plant-based-gastronomy",
+    "launch": 119,
+    "regular": 179,
+    "tint": "sage",
+    "icon": "bath",
+    "who": [
+      "maggie"
+    ],
+    "title": {
+      "en": "Plant-Based TCM Gastronomy: Seasonal Cooking",
+      "zh": "现代科学素食与四时药膳烹饪营",
+      "es": "Gastronomía MTC vegetal: cocina de temporada"
+    },
+    "tag": {
+      "en": "Food and cooking",
+      "zh": "食养烹饪",
+      "es": "Alimentación y cocina"
+    },
+    "lead": {
+      "en": "Cook plant-based meals the Chinese-medicine way, balancing the nature and flavor of ingredients across the seasons.",
+      "zh": "以中医的思路做素食，随四季平衡食材的寒热属性与五味。",
+      "es": "Cocine platos vegetales al estilo de la Medicina China, equilibrando la naturaleza y el sabor de los ingredientes a lo largo de las estaciones."
+    },
+    "eps": [
+      {
+        "min": 24,
+        "t": {
+          "en": "The cold trap of plant-based eating: balancing cooling foods with the four natures and five flavors",
+          "zh": "传统素食的“虚寒陷阱”：用四气五味平衡寒凉食材",
+          "es": "La trampa del frío en la alimentación vegetal: equilibrar alimentos refrescantes con las cuatro naturalezas y cinco sabores"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Getting more from plant protein: herbal spices, fermentation and digestive harmony",
+          "zh": "植物蛋白的吸收：本草香料、发酵与脾胃运化",
+          "es": "Aprovechar mejor la proteína vegetal: especias herbales, fermentación y armonía digestiva"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Spring and summer: light, rising soups and cooling dampness-clearing dishes",
+          "zh": "春生夏长：舒展清爽的汤煲与清凉祛湿药膳",
+          "es": "Primavera y verano: sopas ligeras y platos refrescantes que eliminan la humedad"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Autumn and winter: lily-pear soup for dry air and a warming polygonatum-nut drink",
+          "zh": "秋收冬藏：润燥的百合雪梨羹与温润的黄精坚果露",
+          "es": "Otoño e invierno: sopa de lirio y pera para el aire seco y una bebida cálida de polygonatum y frutos secos"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Rethinking staple foods for blood-sugar-aware eating",
+          "zh": "关注血糖的主食改造指南",
+          "es": "Replantear los alimentos básicos para quien cuida su glucosa"
+        }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "aromatics-sound",
+    "launch": 79,
+    "regular": 129,
+    "tint": "celadon",
+    "icon": "chrono",
+    "who": [
+      "maggie"
+    ],
+    "title": {
+      "en": "Herbal Aromatherapy and Sound for Unwinding",
+      "zh": "本草香学与自然音疗减压课",
+      "es": "Aromaterapia herbal y sonido para relajarse"
+    },
+    "tag": {
+      "en": "Aroma and sound",
+      "zh": "芳香音疗",
+      "es": "Aroma y sonido"
+    },
+    "lead": {
+      "en": "Explore how scent and the five tones are used in Chinese tradition, with practices for winding down in the evening.",
+      "zh": "了解中国传统里香气与五音的运用，并学习适合晚间放松的练习。",
+      "es": "Explore cómo se usan el aroma y los cinco tonos en la tradición china, con prácticas para relajarse por la noche."
+    },
+    "eps": [
+      {
+        "min": 20,
+        "t": {
+          "en": "The five tones, scent and the nervous system: a primer",
+          "zh": "五音、嗅觉与神经系统：入门概览",
+          "es": "Los cinco tonos, el olfato y el sistema nervioso: introducción"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "Blending herbal incense: aloeswood, jiangzhen, agastache and atractylodes for slow breathing",
+          "zh": "本草合香法：沉香、降真香、藿香与苍术的调息配伍",
+          "es": "Mezclar incienso herbal: agar, jiangzhen, agastache y atractylodes para respirar con calma"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "The five tones (jiao, zhi, gong, shang, yu): guided audio and home singing-bowl meditation",
+          "zh": "角徵宫商羽五音音频导引与居家铜磬冥想",
+          "es": "Los cinco tonos (jiao, zhi, gong, shang, yu): audio guiado y meditación con cuenco en casa"
+        }
+      },
+      {
+        "min": null,
+        "t": {
+          "en": "An evening wind-down ritual: scent before bed and a listening meditation",
+          "zh": "晚间放松仪式：睡前香气与耳根圆通冥想引导",
+          "es": "Un ritual nocturno para relajarse: aroma antes de dormir y una meditación de escucha"
+        }
+      }
+    ]
+  }
+]

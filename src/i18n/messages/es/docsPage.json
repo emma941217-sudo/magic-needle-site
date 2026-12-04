@@ -1,0 +1,55 @@
+{
+  "title": "Nuestros profesionales",
+  "lead": "Dos acupuntores con licencia que comparten un mismo enfoque: evaluación manual cuidadosa, técnica clásica y ciencia moderna del movimiento.",
+  "focus": "Áreas de enfoque",
+  "creds": "Formación y credenciales",
+  "phil": "Filosofía de práctica",
+  "view": "Ver perfil",
+  "all": "Todos los profesionales",
+  "bookWith": "Reservar con",
+  "licensed": "Con licencia en California",
+  "eason": {
+    "slug": "eason-wan",
+    "key": "eason",
+    "name": "Eason Wan, L.Ac., candidato a DAOM",
+    "role": "Director clínico",
+    "focus": "Medicina ortopédica, neurofuncional e interna",
+    "book": "Reservar con Eason",
+    "spec": [
+      "Dolor musculoesquelético persistente",
+      "Biomecánica deportiva y restauración postural",
+      "Recuperación neurofuncional",
+      "Crono-acupuntura",
+      "Regulación del sistema nervioso autónomo"
+    ],
+    "cred": [
+      "Acupuntor con licencia de California (L.Ac.)",
+      "Candidato a Doctor en Acupuntura y Medicina Oriental (DAOM), Five Branches University",
+      "Licenciatura en Medicina China Tradicional, Universidad de Medicina China de Nanjing",
+      "Antiguo residente clínico, Hospital de Medicina China de Nanjing"
+    ],
+    "quote": "La verdadera sanación ocurre donde la biomecánica estructural se cruza con las vías energéticas de los canales. Mediante la palpación de los canales y el movimiento funcional dirigido, trabajamos para liberar la tensión a lo largo de las vías neurovasculares, mejorar la mecánica articular y favorecer un movimiento más cómodo."
+  },
+  "maggie": {
+    "slug": "maggie-koo",
+    "key": "maggie",
+    "name": "Dra. Maggie Koo, DAOM, L.Ac.",
+    "role": "Directora clínica asociada",
+    "focus": "Salud femenina, metabólica y acupuntura cosmética",
+    "book": "Reservar con la Dra. Koo",
+    "spec": [
+      "Equilibrio hormonal y endocrino",
+      "Apoyo a la fertilidad y prenatal",
+      "Dolor menstrual y SOP",
+      "Apoyo al sueño y la ansiedad",
+      "Rejuvenecimiento facial (acupuntura cosmética)",
+      "Terapia alimentaria clínica"
+    ],
+    "cred": [
+      "Acupuntora con licencia de California (L.Ac.)",
+      "Doctora en Acupuntura y Medicina Oriental (DAOM), Five Branches University",
+      "Mentora clínica en terapia alimentaria herbal clásica y acupuntura dermatológica"
+    ],
+    "quote": "La vitalidad y la belleza exterior son un reflejo del equilibrio metabólico interno. Al armonizar las redes de órganos Zang-Fu, suavizar el Qi del hígado y nutrir en profundidad la esencia vital y la sangre, acompañamos a las mujeres en cada transición biológica con serenidad, vitalidad y equilibrio."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Contact",
+  "lead": "Questions about care, classes or events? Send a note or call us.",
+  "find": "Find us",
+  "hours": "Hours",
+  "call": "Call",
+  "f": {
+    "name": "Your name",
+    "email": "Email address",
+    "phone": "Phone (optional)",
+    "lang": "Preferred language",
+    "msg": "How can we help?",
+    "notice": "Please don’t include health details in this form. To talk about your care, call us or book a visit.",
+    "send": "Send message",
+    "sent": "Thank you. This is a preview, so nothing was sent."
+  }
+}

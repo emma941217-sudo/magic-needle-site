@@ -1,0 +1,113 @@
+[
+  {
+    "id": "culinary",
+    "min": 150,
+    "price": 120,
+    "tint": "sage",
+    "icon": "bath",
+    "name": {
+      "en": "Culinary Medicine & Herbal Gastronomy",
+      "zh": "食养药膳沉浸工坊",
+      "es": "Medicina culinaria y gastronomía herbal"
+    },
+    "gift": {
+      "en": "A seasonal soup pack you blend yourself, to simmer at home",
+      "zh": "亲手调配、可带回家慢炖的当令药膳汤料包",
+      "es": "Un paquete de sopa de temporada que usted mezcla, para cocinar a fuego lento en casa"
+    },
+    "does": {
+      "en": [
+        "Touch and smell authentic herbs: polygonatum, angelica, goji, dendrobium and poria.",
+        "Complete a bilingual constitution self-check, then choose flavors that suit you with the practitioner.",
+        "Blend your own seasonal medicinal soup pack under guidance.",
+        "Enjoy a seasonal herbal afternoon tea and snacks made at the clinic."
+      ],
+      "zh": [
+        "近距离触摸、品嗅道地药材：黄精、当归、枸杞、铁皮石斛、茯苓。",
+        "完成双语体质自查表，并与医师面对面挑选适合自己的调味。",
+        "在指导下亲手调配一份当令药膳汤料包。",
+        "享用诊所特制的时令节气本草下午茶与点心。"
+      ],
+      "es": [
+        "Toque y huela hierbas auténticas: polygonatum, angélica, goji, dendrobium y poria.",
+        "Complete una autoevaluación bilingüe de constitución y elija con el profesional los sabores que le convienen.",
+        "Mezcle con guía su propio paquete de sopa medicinal de temporada.",
+        "Disfrute de un té de la tarde herbal de temporada y bocadillos preparados en la clínica."
+      ]
+    }
+  },
+  {
+    "id": "aroma",
+    "min": 150,
+    "price": 135,
+    "tint": "apricot",
+    "icon": "moxa",
+    "name": {
+      "en": "Bianstone, Crystals & Herbal Aromatherapy",
+      "zh": "水晶砭石与本草芳疗工坊",
+      "es": "Piedra Bian, cristales y aromaterapia herbal"
+    },
+    "gift": {
+      "en": "A Sibin Bianstone gua sha board and a 10 ml custom plant-based roller",
+      "zh": "泗滨砭石刮痧板 1 枚，与 10 毫升定制植物滚珠油",
+      "es": "Una tabla de guasha de piedra Bian Sibin y un roll-on vegetal personalizado de 10 ml"
+    },
+    "does": {
+      "en": [
+        "Learn key relaxing points on the head, neck, shoulders and face: Yintang, Taiyang, Jianjing and Tianzhu.",
+        "Practice warm-stone and herbal-oil technique step by step with the practitioner.",
+        "Choose single-note essential oils to match your traditional constitution type.",
+        "Blend your own personal “constitution oil” to take home."
+      ],
+      "zh": [
+        "学习头、颈肩与面部的核心放松穴位：印堂、太阳、肩井、天柱。",
+        "在医师分步指导下练习砭石热熨与草本精油手法。",
+        "按传统体质类型，挑选适合的单方精油。",
+        "亲手调制一瓶专属的“体质调和油”带回家。"
+      ],
+      "es": [
+        "Aprenda puntos clave de relajación en cabeza, cuello, hombros y rostro: Yintang, Taiyang, Jianjing y Tianzhu.",
+        "Practique paso a paso la técnica de piedra tibia y aceite herbal con el profesional.",
+        "Elija aceites esenciales simples según su tipo constitucional tradicional.",
+        "Mezcle su propio «aceite de constitución» para llevar a casa."
+      ]
+    }
+  },
+  {
+    "id": "qigong",
+    "min": 120,
+    "price": 95,
+    "tint": "celadon",
+    "icon": "channel",
+    "name": {
+      "en": "Qigong Flow & Diaphragmatic Breath",
+      "zh": "气功导引与呼吸重置工坊",
+      "es": "Flujo de qigong y respiración diafragmática"
+    },
+    "gift": {
+      "en": "A linen practice towel and 21 days of audio check-in access",
+      "zh": "棉麻练功巾 1 条，与 21 天音频打卡跟练权限",
+      "es": "Una toalla de práctica de lino y 21 días de acceso a audios de seguimiento"
+    },
+    "does": {
+      "en": [
+        "Practice the 90/90 pelvis–diaphragm position to explore a fuller, lower breath.",
+        "Learn the twelve movements of the “immortal belly rub” and two Baduanjin forms: hands hold up the heavens, and regulating spleen and stomach.",
+        "Measure your heart rate and hand temperature before and after, and notice what changes.",
+        "Leave with a short routine and a 21-day audio practice."
+      ],
+      "zh": [
+        "练习 90/90 骨盆与横膈对位，体会更饱满、更低的呼吸。",
+        "学习“仙人揉腹”十二式，以及八段锦“双手托天”“调理脾胃”两式。",
+        "练习前后各测一次心率与手温，留意有什么变化。",
+        "带走一套简短的日常练习，以及 21 天音频跟练。"
+      ],
+      "es": [
+        "Practique la posición 90/90 de pelvis y diafragma para explorar una respiración más plena y baja.",
+        "Aprenda los doce movimientos del «masaje del inmortal» y dos formas de Baduanjin: las manos sostienen el cielo y regular el bazo y el estómago.",
+        "Mida su frecuencia cardíaca y la temperatura de las manos antes y después, y observe qué cambia.",
+        "Llévese una rutina breve y una práctica de audio de 21 días."
+      ]
+    }
+  }
+]

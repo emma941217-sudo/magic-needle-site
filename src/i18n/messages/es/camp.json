@@ -1,0 +1,262 @@
+{
+  "tbd": "Por anunciar",
+  "tabs": {
+    "culture": "Inmersión cultural",
+    "wellness": "Inmersión de bienestar",
+    "label": "Elija el estilo del campamento"
+  },
+  "v": {
+    "culture": {
+      "title": "Siete días dentro de la cultura daoísta",
+      "lead": "Practique las artes del movimiento, lea los clásicos y haga cosas con sus manos, con la Medicina China en la mesa cada noche.",
+      "points": [
+        "Los clásicos: Daodejing y Zhuangzi",
+        "Artes culturales: BaZi, talismanes, feng shui, lectura de rostro y de palma",
+        "Qigong diario y práctica de pie",
+        "Una cena medicinal cada noche"
+      ],
+      "who": "Para personas curiosas que quieren vivir la cultura daoísta de primera mano. No se necesita experiencia."
+    },
+    "wellness": {
+      "title": "Siete días para aprender a comer, moverse y descansar al estilo de la Medicina China",
+      "lead": "Aprenda hábitos cotidianos de la Medicina China con dos acupuntores con licencia: qigong diario, cenas medicinales de temporada y tardes sin prisa que le enseñan a llevarlo todo a casa.",
+      "points": [
+        "Qigong diario y práctica de pie",
+        "Cenas medicinales y bases de alimentación",
+        "Estaciones, constitución y ritmo diario",
+        "Tardes culturales: clásicos daoístas y artes tradicionales"
+      ],
+      "who": "Para quienes buscan hábitos prácticos para el ritmo diario, la energía y el estrés. No se necesita experiencia."
+    }
+  },
+  "cta": {
+    "join": "Unirme a la lista de preventa",
+    "joinFull": "Unirme a la lista de espera",
+    "week": "Ver la semana"
+  },
+  "facts": {
+    "title": "El campamento de un vistazo",
+    "dur": "Duración",
+    "durV": "7 días, todo incluido",
+    "dates": "Fechas",
+    "where": "Dónde",
+    "whereV": "Área de Los Ángeles. El lugar se anuncia junto con las fechas.",
+    "size": "Tamaño del grupo",
+    "sizeV": "10 a 12 personas",
+    "price": "Precio",
+    "deposit": "Depósito"
+  },
+  "incl": {
+    "title": "Qué incluye",
+    "items": [
+      "Alojamiento",
+      "Todas las comidas, con una cena medicinal cada noche",
+      "Materiales del curso",
+      "Una camiseta del campamento",
+      "Bocadillos de la casa",
+      "Recuerdos para llevar a casa, incluido el cuenco de feng shui que usted elabora"
+    ],
+    "note": "El viaje a Los Ángeles corre por su cuenta."
+  },
+  "week": {
+    "title": "Una semana en el campamento",
+    "lead": "Las mañanas son para el movimiento, las tardes para el estudio y la artesanía, y las noches para las cenas medicinales. Este es el programa preliminar; los detalles se confirman antes de la primera cohorte.",
+    "day": "Día",
+    "am": "Mañana",
+    "pm": "Tarde",
+    "eve": "Noche"
+  },
+  "days": [
+    {
+      "t": "Llegada e inauguración",
+      "am": {
+        "t": "Llegada e instalación",
+        "d": "Registro, presentación del grupo y la postura básica de pie (zhan zhuang) sobre la que se construye la semana."
+      },
+      "pm": {
+        "t": "Daodejing: el camino de la suavidad",
+        "d": "Una introducción al clásico daoísta, leído con calma y comentado en grupo."
+      },
+      "eve": {
+        "t": "Cena de bienvenida",
+        "d": "Una cena medicinal basada en raíces y cereales reconfortantes."
+      }
+    },
+    {
+      "t": "Los Cinco Animales",
+      "am": {
+        "t": "Wuqinxi, los Cinco Animales",
+        "d": "Una serie de movimientos inspirada en el tigre, el ciervo, el oso, el mono y la grulla."
+      },
+      "pm": {
+        "t": "Zhuangzi: libertad y juego",
+        "d": "Historias del Zhuangzi y lo que piden a la vida cotidiana."
+      },
+      "eve": {
+        "t": "Cena de la fase Madera",
+        "d": "Platos verdes y ligeramente ácidos de la fase Madera de las Cinco Fases."
+      }
+    },
+    {
+      "t": "Los Ocho Brocados",
+      "am": {
+        "t": "Baduanjin, los Ocho Brocados",
+        "d": "Una serie suave de ocho movimientos que une la respiración, la columna y los hombros."
+      },
+      "pm": {
+        "t": "Cuatro Pilares (BaZi)",
+        "d": "Introducción a la lectura de la carta natal china como lente cultural sobre el tiempo y el temperamento."
+      },
+      "eve": {
+        "t": "Cena de la fase Fuego",
+        "d": "Verduras amargas e ingredientes rojos de la fase Fuego."
+      }
+    },
+    {
+      "t": "Los Seis Sonidos Curativos",
+      "am": {
+        "t": "Liu Zi Jue, los Seis Sonidos Curativos",
+        "d": "Práctica de respiración y sonido, cada tono asociado a un órgano según la tradición."
+      },
+      "pm": {
+        "t": "Talismanes y las Cinco Fases",
+        "d": "La historia y el simbolismo de los talismanes daoístas, y cómo los organizan las Cinco Fases."
+      },
+      "eve": {
+        "t": "Cena de la fase Tierra",
+        "d": "Platos dorados y suavemente dulces de la fase Tierra."
+      }
+    },
+    {
+      "t": "Tendones y espacio",
+      "am": {
+        "t": "Yi Jin Jing, el Clásico del Cambio de Tendones",
+        "d": "Estiramientos lentos y fuertes, y posturas sostenidas."
+      },
+      "pm": {
+        "t": "Feng shui y el cuenco de feng shui",
+        "d": "Principios del espacio y el flujo, y luego elabora un cuenco propio para llevarse a casa."
+      },
+      "eve": {
+        "t": "Cena de la fase Metal",
+        "d": "Platos blancos y ligeramente picantes de la fase Metal."
+      }
+    },
+    {
+      "t": "Las Siete Estrellas",
+      "am": {
+        "t": "Qixing Gong, la práctica de las Siete Estrellas",
+        "d": "Una práctica de movimiento daoísta impartida por sus instructores."
+      },
+      "pm": {
+        "t": "Lectura de palma y de rostro",
+        "d": "Una introducción lúdica a la lectura tradicional de manos y rostros."
+      },
+      "eve": {
+        "t": "Cena de la fase Agua",
+        "d": "Platos oscuros y de sabor profundo de la fase Agua."
+      }
+    },
+    {
+      "t": "Autocuidado y clausura",
+      "am": {
+        "t": "Los trece métodos de salud de Sun Simiao",
+        "d": "Rutinas sencillas de autocuidado del médico de la dinastía Tang, para seguir practicando en casa."
+      },
+      "pm": {
+        "t": "Daoísmo Quanzhen: cultivar la naturaleza y la vida",
+        "d": "Una introducción al camino conjunto de cultivo interior de la escuela Quanzhen, y luego un círculo de cierre."
+      },
+      "eve": {
+        "t": "Banquete de despedida",
+        "d": "Una mesa de cinco colores que reúne la semana."
+      }
+    }
+  ],
+  "team": {
+    "title": "Sus maestros",
+    "both": "Ambos maestros dirigen las sesiones de la tarde.",
+    "lic": "Acupuntores con licencia en California",
+    "eason": {
+      "n": "Eason Wan, L.Ac.",
+      "d": "Dirige el qigong diario y la práctica de movimiento. Rehabilitación, prescripción de ejercicio y qigong-daoyin."
+    },
+    "maggie": {
+      "n": "Dra. Maggie Koo, DAOM, L.Ac.",
+      "d": "Dirige las cenas medicinales y la enseñanza de alimentación. Terapia alimentaria medicinal, nutrición y constitución."
+    },
+    "profile": "Ver perfil"
+  },
+  "how": {
+    "title": "Cómo funciona la preventa",
+    "steps": [
+      "Postule con unos datos: notas de movimiento y salud, necesidades alimentarias y un contacto de emergencia.",
+      "Revisamos su solicitud y respondemos por correo.",
+      "Pague un depósito para reservar su lugar cuando se anuncien las fechas y los precios.",
+      "Pague el saldo antes del campamento.",
+      "Firme la exención electrónica y reciba su guía previa a la llegada."
+    ],
+    "refund": "Si el campamento no alcanza el tamaño mínimo de grupo, recibirá un reembolso completo."
+  },
+  "form": {
+    "title": "Unirme a la lista de preventa",
+    "titleFull": "Unirme a la lista de espera",
+    "name": "Nombre completo",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "style": "¿Qué estilo de campamento le interesa?",
+    "either": "Cualquiera",
+    "seats": "Lugares",
+    "seatsOne": "1 lugar",
+    "seatsTwo": "2 lugares",
+    "move": "Notas de movimiento y salud",
+    "moveHelp": "Opcional. Mencione lo que afecte la práctica de pie o en movimiento, como lesiones o limitaciones, para que podamos planificar. No es para emergencias.",
+    "diet": "Necesidades alimentarias y alergias",
+    "dietHelp": "Opcional. Las cenas se planifican según el grupo.",
+    "ec": "Contacto de emergencia",
+    "ecName": "Nombre del contacto",
+    "ecPhone": "Teléfono del contacto",
+    "consent": "Acepto que se comuniquen conmigo sobre este campamento. Entiendo que es una experiencia cultural y educativa, no atención médica.",
+    "submit": "Unirme a la lista",
+    "submitFull": "Unirme a la espera",
+    "done": "Ya está en la lista",
+    "doneText": "Le escribiremos cuando se anuncien las fechas y los precios, y será de los primeros en recibir el enlace del depósito.",
+    "ref": "Referencia",
+    "pay": "Pagar el depósito",
+    "preview": "Solo vista previa: no se envió ni se guardó nada.",
+    "again": "Agregar a otra persona"
+  },
+  "note": "El campamento es una experiencia cultural y educativa. No diagnostica ni trata ninguna afección y no sustituye la atención médica. Prácticas como BaZi, talismanes, feng shui y lectura de rostro y de palma se ofrecen como estudio cultural, sin afirmaciones de salud.",
+  "faq": {
+    "title": "Preguntas sobre el campamento",
+    "items": [
+      {
+        "q": "¿Necesito experiencia?",
+        "a": "No. Cada práctica se enseña desde el principio y se puede adaptar a su cuerpo."
+      },
+      {
+        "q": "¿Es atención médica?",
+        "a": "No. El campamento es una experiencia cultural y educativa dirigida por acupuntores con licencia. No diagnostica ni trata ninguna afección y no sustituye la atención médica."
+      },
+      {
+        "q": "¿Dónde se realiza?",
+        "a": "La primera cohorte es en el área de Los Ángeles. El lugar y el alojamiento se anuncian junto con las fechas."
+      },
+      {
+        "q": "¿Qué incluye el precio?",
+        "a": "Alojamiento, todas las comidas, materiales del curso, una camiseta del campamento, bocadillos de la casa y recuerdos. El viaje a Los Ángeles corre por su cuenta."
+      },
+      {
+        "q": "¿Y si tengo necesidades alimentarias o alergias?",
+        "a": "Cuéntenoslo en su solicitud. Las cenas se planifican según las necesidades del grupo."
+      },
+      {
+        "q": "¿Qué pasa si el campamento no se llena?",
+        "a": "Solo realizamos cada cohorte si alcanza el tamaño mínimo de grupo. Si no lo alcanza, recibirá un reembolso completo."
+      }
+    ]
+  },
+  "last": {
+    "title": "Sea de los primeros en la primera cohorte"
+  }
+}

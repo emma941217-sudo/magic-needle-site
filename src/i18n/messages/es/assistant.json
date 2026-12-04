@@ -1,0 +1,27 @@
+{
+  "launch": "Pregúntenos",
+  "launchAria": "Abrir el asistente de IA",
+  "title": "Asistente de IA",
+  "sub": "Preguntas sobre servicios, precios y citas",
+  "notice": "Soy un asistente de IA, no un profesional de la salud, y no puedo dar consejos médicos. Por favor, no comparta aquí datos de salud, números de identificación ni información del seguro.",
+  "emergency": "En una emergencia, llame al 911.",
+  "welcome": "¡Hola! Puedo ayudarle con servicios, precios, horarios, citas, la tienda y los cursos. ¿Qué le gustaría saber?",
+  "chips": [
+    "¿Qué pasa en la primera visita?",
+    "¿Cuánto cuestan los tratamientos?",
+    "¿Cómo reservo una cita?",
+    "¿Puedo pedir reembolso al seguro?"
+  ],
+  "placeholder": "Escriba su pregunta",
+  "send": "Enviar",
+  "stop": "Detener",
+  "thinking": "Pensando",
+  "newChat": "Nueva conversación",
+  "close": "Cerrar chat",
+  "you": "Usted",
+  "bot": "Asistente",
+  "left": "caracteres restantes",
+  "errGeneric": "Lo siento, no pude responder ahora. Inténtelo de nuevo o llame al (909) 380-2793.",
+  "errRate": "Hay muchas preguntas en este momento. Inténtelo en unos minutos o llame al (909) 380-2793.",
+  "errOff": "El asistente no está disponible ahora. Llame al (909) 380-2793 o use la página de contacto."
+}

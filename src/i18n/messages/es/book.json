@@ -1,0 +1,114 @@
+{
+  "title": "Reservar en línea",
+  "lead": "Elija un profesional, un servicio y un horario. Toma unos dos minutos.",
+  "steps": [
+    "Profesional",
+    "Servicio",
+    "Horario",
+    "Datos"
+  ],
+  "s1": {
+    "title": "¿Con quién le gustaría atenderse?",
+    "eason": {
+      "n": "Eason Wan, L.Ac.",
+      "d": "Medicina ortopédica, rehabilitación deportiva y dolor neurológico"
+    },
+    "maggie": {
+      "n": "Dra. Maggie Koo, DAOM, L.Ac.",
+      "d": "Salud femenina, fertilidad, estética y medicina interna"
+    },
+    "any": {
+      "n": "Primer horario disponible",
+      "d": "Le asignaremos a quien tenga su horario libre"
+    }
+  },
+  "s2": {
+    "title": "¿Qué le gustaría reservar?",
+    "main": "Tratamientos",
+    "short": "Sesiones cortas",
+    "addons": "Agregue a su visita",
+    "addonsHint": "Disponible con visitas de 45 minutos o más.",
+    "areas": "Zonas",
+    "newOk": "Pacientes nuevos y recurrentes pueden reservar una consulta inicial."
+  },
+  "s3": {
+    "title": "Elija un horario",
+    "tz": "Los horarios son hora del Pacífico. Las visitas se suceden sin pausas, así que la hora que elija es exacta.",
+    "today": "Hoy",
+    "day": "Día",
+    "week": "Semana",
+    "month": "Mes",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "none": "No hay horarios este día. Pruebe con otro día.",
+    "morning": "Mañana",
+    "afternoon": "Tarde",
+    "booked": "Ocupado",
+    "rest": "Descanso",
+    "your": "Su visita dura",
+    "full": "Completo",
+    "open": "Horarios libres",
+    "closed": "Cerrado",
+    "legend": "Libre",
+    "pick": "Elija un horario para continuar.",
+    "with": "con",
+    "anyNote": "Le atenderá",
+    "loading": "Cargando horarios disponibles…",
+    "loadError": "No pudimos cargar los horarios disponibles.",
+    "retry": "Reintentar"
+  },
+  "s4": {
+    "title": "Sus datos",
+    "name": "Nombre completo",
+    "phone": "Número de celular",
+    "email": "Correo electrónico",
+    "concern": "¿Qué le trae por aquí?",
+    "concernHelp": "Comparta solo lo que nos ayude a prepararnos. En una emergencia, llame al 911.",
+    "lang": "Idioma preferido",
+    "pay": "¿Cómo desea reservar su horario?",
+    "card": "Pago propio con tarjeta en archivo",
+    "cardHelp": "Su tarjeta se guarda de forma segura y no se cobra ahora. Solo se cobra según nuestra política de cancelación de 24 horas.",
+    "zelle": "Depósito por Zelle",
+    "zelleHelp": "Reservamos su horario durante 24 horas. Si el depósito no llega en ese plazo, el horario se libera automáticamente. Las instrucciones de pago llegan en cuanto confirme.",
+    "cardBox": "Aquí aparece el formulario seguro de tarjeta (Stripe)",
+    "policy": "Entiendo la política de cancelación de 24 horas.",
+    "sms": "Envíenme recordatorios de la cita por mensaje de texto. Pueden aplicar tarifas de mensajes y datos.",
+    "ins": "¿Usará seguro?",
+    "insLink": "Solicitar primero una revisión de beneficios",
+    "confirm": "Confirmar cita",
+    "back": "Atrás",
+    "next": "Continuar",
+    "preview": "Solo vista previa: no se guarda ni se cobra nada.",
+    "required": "Complete los campos resaltados.",
+    "ppo": "Seguro (plan verificado)",
+    "ppoHelp": "Sus beneficios fueron verificados. Facturaremos a su plan.",
+    "taken": "Lo sentimos, alguien acaba de reservar ese horario. Elija otro."
+  },
+  "sum": {
+    "title": "Su visita",
+    "who": "Profesional",
+    "what": "Servicio",
+    "add": "Complementos",
+    "when": "Horario",
+    "length": "Duración",
+    "total": "Total",
+    "none": "Aún no elegido",
+    "min": "min"
+  },
+  "done": {
+    "title": "Su cita está reservada",
+    "text": "Una confirmación y un enlace para reprogramar van en camino a su correo, y recibirá un recordatorio 24 horas antes de su visita.",
+    "code": "Código de confirmación",
+    "zelleTitle": "Su depósito por Zelle",
+    "zelleText": "Su horario se reserva hasta",
+    "zelleMore": "Las instrucciones de pago están en su correo de confirmación.",
+    "another": "Reservar otra visita",
+    "home": "Volver al inicio",
+    "preview": "Solo vista previa: no se creó ninguna cita."
+  },
+  "lang": {
+    "en": "English",
+    "zh": "中文",
+    "es": "Español"
+  }
+}

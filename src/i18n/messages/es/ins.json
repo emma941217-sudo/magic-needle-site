@@ -1,0 +1,48 @@
+{
+  "title": "Verificación de seguro",
+  "lead": "Envíenos los datos de su cobertura y revisaremos sus beneficios de acupuntura antes de su visita.",
+  "howTitle": "Cómo funciona",
+  "steps": [
+    "Complete el formulario de abajo con fotos de su tarjeta de seguro.",
+    "Nuestro equipo de facturación revisa sus beneficios, deducible, coseguro y límite de visitas en un plazo de 24 horas hábiles y responde por correo.",
+    "Reserve su visita. Después de cada visita recibe una factura detallada (superbill) para el reembolso."
+  ],
+  "notesTitle": "Conviene saber",
+  "notes": [
+    "Entregamos facturas detalladas (superbill) para que presente reclamos a su aseguradora y solicite un posible reembolso.",
+    "Ofrecemos recibos para HSA y FSA.",
+    "La cobertura varía según el plan. Algunos planes, como los HMO, requieren una referencia o autorización previa de su grupo médico.",
+    "Una consulta de beneficios no garantiza la cobertura."
+  ],
+  "inNet": "Planes con los que tenemos contrato",
+  "formTitle": "Solicitar verificación de beneficios",
+  "f": {
+    "first": "Nombre legal",
+    "last": "Apellido legal",
+    "dob": "Fecha de nacimiento",
+    "phone": "Teléfono",
+    "email": "Correo electrónico",
+    "carrier": "Su compañía de seguros",
+    "pick": "Seleccione su plan",
+    "member": "ID de miembro",
+    "group": "Número de grupo (opcional)",
+    "sub": "¿Es el suscriptor principal?",
+    "yes": "Sí",
+    "no": "No, estoy cubierto por mi cónyuge, mis padres o mi empleador",
+    "front": "Tarjeta de seguro, frente",
+    "back": "Tarjeta de seguro, reverso",
+    "accept": "Fotos o PDF",
+    "consent": "Autorizo a Magic Needle Acupuncture & Integrative Wellness a comunicarse con mi aseguradora para verificar mis beneficios de acupuntura. Entiendo que una consulta de beneficios no garantiza la cobertura y que soy responsable del saldo que mi plan no cubra.",
+    "privacy": "Sus datos se usan solo para verificar beneficios y se manejan como información médica protegida.",
+    "submit": "Enviar para verificación",
+    "other": "Otro plan",
+    "auto": "Accidente de auto (PIP / MedPay)"
+  },
+  "done": {
+    "title": "Solicitud recibida",
+    "text": "Responderemos por correo en un plazo de 24 horas hábiles.",
+    "ref": "Referencia",
+    "preview": "Solo vista previa: no se envió ni se guardó nada.",
+    "again": "Enviar otra solicitud"
+  }
+}

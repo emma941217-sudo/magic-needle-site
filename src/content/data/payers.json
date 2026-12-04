@@ -1,0 +1,47 @@
+{
+  "carriers": [
+    "Blue Shield of California",
+    "Anthem Blue Cross",
+    "UnitedHealthcare / Optum",
+    "Aetna",
+    "Cigna",
+    "TriWest / VA Community Care"
+  ],
+  "payers": [
+    {
+      "id": "blue-shield",
+      "name": "Blue Shield of California",
+      "contract": "none"
+    },
+    {
+      "id": "anthem",
+      "name": "Anthem Blue Cross",
+      "contract": "none"
+    },
+    {
+      "id": "uhc",
+      "name": "UnitedHealthcare / Optum",
+      "contract": "none"
+    },
+    {
+      "id": "aetna",
+      "name": "Aetna",
+      "contract": "none"
+    },
+    {
+      "id": "cigna",
+      "name": "Cigna",
+      "contract": "none"
+    },
+    {
+      "id": "triwest",
+      "name": "TriWest / VA Community Care",
+      "contract": "none"
+    },
+    {
+      "id": "pip",
+      "name": "Auto accident (PIP / MedPay)",
+      "contract": "none"
+    }
+  ]
+}

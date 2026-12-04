@@ -1,0 +1,12 @@
+{
+  "title": "Review your purchase",
+  "price": "Price",
+  "note": "Details",
+  "renew": "I agree this plan renews automatically at the end of each term until I cancel. I can cancel any time from my account.",
+  "renewLine": "Renews every",
+  "for": "for",
+  "pay": "Continue to secure payment",
+  "preview": "Preview only: on the live site Stripe checkout opens here.",
+  "consent": "Please tick the renewal box to continue.",
+  "days": "days"
+}
