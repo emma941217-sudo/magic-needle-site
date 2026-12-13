@@ -28,7 +28,6 @@ export async function POST(req: Request) {
     return fail('assistant_disabled', 'The assistant is turned off.', 503);
   }
 
-  // Same-origin only: the widget calls this route from our own pages.
   const origin = req.headers.get('origin');
   const host = req.headers.get('x-forwarded-host') ?? req.headers.get('host');
   if (origin && host) {
@@ -67,7 +66,7 @@ export async function POST(req: Request) {
     );
   }
 
-  const apiKey = process.env.GEMINI_API_KEY;
+  const apiKey = process.env.GEMINI_API_KEY?.trim();
   if (!apiKey) {
     if (!mockMode()) {
       return fail('assistant_unavailable', 'The assistant is not configured.', 503);
@@ -77,7 +76,6 @@ export async function POST(req: Request) {
     });
   }
 
-  // Keep the latest turns, trim long messages, and make sure the list starts with the visitor.
   let recent = messages.slice(-ASSISTANT.maxMessages).map((m) => ({
     role: m.role,
     content:
@@ -96,19 +94,39 @@ export async function POST(req: Request) {
   }));
 
   const ai = new GoogleGenAI({ apiKey });
-  const model = process.env.ASSISTANT_MODEL || 'gemini-2.0-flash';
+  const candidates = [
+    process.env.ASSISTANT_MODEL,
+    'gemini-2.5-flash',
+    'gemini-2.0-flash',
+    'gemini-1.5-flash',
+  ].filter((m): m is string => Boolean(m));
 
   try {
     const systemInstruction = await buildSystem(lang);
-    const streamResponse = await ai.models.generateContentStream({
-      model,
-      contents,
-      config: {
-        systemInstruction,
-        temperature: 0.3,
-        maxOutputTokens: 600,
-      },
-    });
+    let streamResponse: Awaited<ReturnType<typeof ai.models.generateContentStream>> | null = null;
+    let lastErr: unknown;
+
+    for (const model of candidates) {
+      try {
+        streamResponse = await ai.models.generateContentStream({
+          model,
+          contents,
+          config: {
+            systemInstruction,
+            temperature: 0.3,
+            maxOutputTokens: 600,
+          },
+        });
+        break;
+      } catch (err) {
+        lastErr = err;
+        console.error(`[assistant model failed: ${model}]`, err);
+      }
+    }
+
+    if (!streamResponse) {
+      throw lastErr;
+    }
 
     const encoder = new TextEncoder();
     const readable = new ReadableStream({
