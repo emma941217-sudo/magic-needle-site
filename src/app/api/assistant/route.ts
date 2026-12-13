@@ -93,12 +93,15 @@ export async function POST(req: Request) {
     parts: [{ text: m.content }],
   }));
 
-  const ai = new GoogleGenAI({ apiKey });
+  const isVertexKey = apiKey.startsWith('AQ.');
+  const ai = isVertexKey
+    ? new GoogleGenAI({ vertexai: true, apiKey })
+    : new GoogleGenAI({ apiKey });
+
   const candidates = [
     process.env.ASSISTANT_MODEL,
     'gemini-2.5-flash',
     'gemini-2.0-flash',
-    'gemini-1.5-flash',
   ].filter((m): m is string => Boolean(m));
 
   try {
