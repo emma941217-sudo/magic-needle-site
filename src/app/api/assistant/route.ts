@@ -20,9 +20,6 @@ const num = (v: string | undefined, d: number) => {
   return Number.isFinite(n) && n > 0 ? n : d;
 };
 
-/**
- * POST /api/assistant: streams the assistant's answer as plain text using Gemini.
- */
 export async function POST(req: Request) {
   if (process.env.ASSISTANT_ENABLED === 'false') {
     return fail('assistant_disabled', 'The assistant is turned off.', 503);
@@ -58,8 +55,7 @@ export async function POST(req: Request) {
       {
         ok: false,
         error: 'rate_limited',
-        message:
-          'Too many questions for now. Please try again in a few minutes, or call the clinic.',
+        message: 'Too many questions for now.',
         retryAfterSeconds: limit.retryAfterSeconds,
       },
       { status: 429, headers: { 'Retry-After': String(limit.retryAfterSeconds) } }
@@ -123,7 +119,6 @@ export async function POST(req: Request) {
         break;
       } catch (err) {
         lastErr = err;
-        console.error(`[assistant model failed: ${model}]`, err);
       }
     }
 
@@ -143,7 +138,6 @@ export async function POST(req: Request) {
           }
           controller.close();
         } catch (err) {
-          console.error('[assistant stream error]', err);
           controller.error(err);
         }
       },
@@ -151,7 +145,9 @@ export async function POST(req: Request) {
 
     return new Response(readable, { headers: HEADERS });
   } catch (err) {
-    console.error('[assistant error]', err);
-    return fail('assistant_error', 'The assistant could not answer right now.', 502);
+    const detail = err instanceof Error ? err.message : String(err);
+    return new Response(`[DEBUG] KeyPrefix=${apiKey.slice(0, 4)} | Error=${detail}`, {
+      headers: HEADERS,
+    });
   }
 }
