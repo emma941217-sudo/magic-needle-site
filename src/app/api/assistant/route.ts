@@ -96,7 +96,7 @@ export async function POST(req: Request) {
   }));
 
   const ai = new GoogleGenAI({ apiKey });
-  const model = process.env.ASSISTANT_MODEL || 'gemini-2.5-flash';
+  const model = process.env.ASSISTANT_MODEL || 'gemini-2.0-flash';
 
   try {
     const systemInstruction = await buildSystem(lang);
