@@ -96,11 +96,10 @@ export async function POST(req: Request) {
   // Use default Gemini Developer API endpoint (do NOT pass vertexai: true)
   const ai = new GoogleGenAI({ apiKey });
 
-  const candidates = [
-    process.env.ASSISTANT_MODEL,
-    'gemini-2.5-flash',
-    'gemini-2.0-flash',
-  ].filter((m): m is string => Boolean(m));
+const candidates = [
+  process.env.ASSISTANT_MODEL || 'gemini-3.8-flash',
+  'gemini-3.5-flash',
+].filter((m): m is string => Boolean(m));
 
   try {
     const systemInstruction = await buildSystem(lang);
