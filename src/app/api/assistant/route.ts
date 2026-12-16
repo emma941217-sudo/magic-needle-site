@@ -1,154 +1,85 @@
-import { GoogleGenAI } from '@google/genai';
-import { ASSISTANT } from '@/config/assistant';
-import { fail, mockMode, readJson } from '@/lib/api';
+import Anthropic from '@anthropic-ai/sdk';
 import { assistantSchema } from '@/lib/schemas';
-import { buildSystem } from '@/lib/assistant/prompt';
-import { mockReply } from '@/lib/assistant/mock';
-import { hit } from '@/lib/assistant/rate-limit';
+import { fail, mockMode, readJson } from '@/lib/api';
+import { createLimiter } from '@/lib/assistant/limits';
+import { demoTopic } from '@/lib/assistant/demo';
+import { systemPrompt } from '@/lib/assistant/prompt';
+import { SITE } from '@/config/site';
+import { getServices } from '@/content';
+import { getT } from '@/i18n/server';
+import { fmt } from '@/i18n/translate';
 
-export const runtime = 'nodejs';
-export const dynamic = 'force-dynamic';
-
-const HEADERS = {
-  'Content-Type': 'text/plain; charset=utf-8',
-  'Cache-Control': 'no-store',
-  'X-Content-Type-Options': 'nosniff',
-} as const;
-
-const num = (v: string | undefined, d: number) => {
-  const n = Number(v);
-  return Number.isFinite(n) && n > 0 ? n : d;
-};
+const MODEL = 'claude-opus-5-5';
+const allow = createLimiter({ perVisitor: 8, windowMs: 60_000, perDay: Number(process.env.ASSISTANT_DAILY_LIMIT) || 300 });
+/** Live with an API key, or with ASSISTANT_LIVE=true when the SDK finds another sign-in (for example `ant auth login` on this computer). */
+const live = () => !!process.env.ANTHROPIC_API_KEY || process.env.ASSISTANT_LIVE === 'true';
 
 /**
- * POST /api/assistant: streams the assistant's answer as plain text using Gemini.
+ * POST /api/assistant: streams the reply as plain text. The X-Assistant header says "live" or "demo".
+ * Conversations are not stored or logged here; visitors may type health details despite the notice. In live mode they are sent to the Claude API.
  */
 export async function POST(req: Request) {
-  if (process.env.ASSISTANT_ENABLED === 'false') {
-    return fail('assistant_disabled', 'The assistant is turned off.', 503);
-  }
-
-  const origin = req.headers.get('origin');
-  const host = req.headers.get('x-forwarded-host') ?? req.headers.get('host');
-  if (origin && host) {
-    try {
-      if (new URL(origin).host !== host) {
-        return fail('forbidden', 'Not allowed.', 403);
-      }
-    } catch {
-      return fail('forbidden', 'Not allowed.', 403);
-    }
-  }
-
+  const site = req.headers.get('sec-fetch-site');
+  if (site && site !== 'same-origin') return fail('forbidden', 'Use the assistant on the website.', 403);
   const body = await readJson(req, assistantSchema);
   if ('error' in body) return body.error;
   const { lang, messages } = body.data;
 
-  const visitor =
-    (req.headers.get('x-forwarded-for') ?? '').split(',')[0].trim() ||
-    req.headers.get('x-real-ip') ||
-    'unknown';
-  const limit = hit(visitor, {
-    windowMs: 10 * 60_000,
-    max: num(process.env.ASSISTANT_PER_VISITOR, 20),
-    dailyCap: num(process.env.ASSISTANT_DAILY_CAP, 2000),
-  });
-  if (!limit.ok) {
-    return Response.json(
-      {
-        ok: false,
-        error: 'rate_limited',
-        message:
-          'Too many questions for now. Please try again in a few minutes, or call the clinic.',
-        retryAfterSeconds: limit.retryAfterSeconds,
-      },
-      { status: 429, headers: { 'Retry-After': String(limit.retryAfterSeconds) } }
-    );
+  // Put a trusted proxy in front that sets this header; the daily cap holds even if it is faked.
+  const verdict = allow(req.headers.get('x-forwarded-for')?.split(',')[0].trim() || 'local');
+  if (verdict !== 'ok') return fail(verdict, 'Too many messages.', 429);
+
+  const { t } = await getT(lang, ['assist']);
+  const headers = { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' };
+
+  if (!live()) {
+    if (!mockMode()) return fail('unavailable', 'The assistant is not configured.', 503);
+    const { main } = await getServices();
+    const cost = (id: string) => main.find((s) => s.id === id)?.price ?? '';
+    const reply = fmt(t(`assist.demo.${demoTopic(messages.at(-1)!.text)}`), { phone: SITE.phone, address: `${SITE.street}, ${SITE.cityLine}`, initial: cost('initial'), followup: cost('followup') });
+    return new Response(reply, { headers: { ...headers, 'X-Assistant': 'demo' } });
   }
 
-  const apiKey = process.env.GEMINI_API_KEY?.trim();
-  if (!apiKey) {
-    if (!mockMode()) {
-      return fail('assistant_unavailable', 'The assistant is not configured.', 503);
-    }
-    return new Response(mockReply(lang), {
-      headers: { ...HEADERS, 'X-Assistant-Mock': '1' },
-    });
-  }
-
-  let recent = messages.slice(-ASSISTANT.maxMessages).map((m) => ({
-    role: m.role,
-    content:
-      m.role === 'user'
-        ? m.content.slice(0, ASSISTANT.maxChars)
-        : m.content.slice(0, 4000),
-  }));
-  while (recent.length && recent[0].role !== 'user') recent = recent.slice(1);
-  if (!recent.length) {
-    return fail('validation_failed', 'Nothing to answer.', 422);
-  }
-
-  const contents = recent.map((m) => ({
-    role: m.role === 'assistant' ? 'model' : 'user',
-    parts: [{ text: m.content }],
-  }));
-
-  // Use default Gemini Developer API endpoint (do NOT pass vertexai: true)
-  const ai = new GoogleGenAI({ apiKey });
-
-const candidates = [
-  process.env.ASSISTANT_MODEL || 'gemini-3.8-flash',
-  'gemini-3.5-flash',
-].filter((m): m is string => Boolean(m));
-
+  const abort = new AbortController();
   try {
-    const systemInstruction = await buildSystem(lang);
-    let streamResponse: Awaited<ReturnType<typeof ai.models.generateContentStream>> | null = null;
-    let lastErr: unknown;
-
-    for (const model of candidates) {
-      try {
-        streamResponse = await ai.models.generateContentStream({
-          model,
-          contents,
-          config: {
-            systemInstruction,
-            temperature: 0.3,
-            maxOutputTokens: 600,
-          },
-        });
-        break;
-      } catch (err) {
-        lastErr = err;
-        console.error(`[assistant model failed: ${model}]`, err);
-      }
-    }
-
-    if (!streamResponse) {
-      throw lastErr;
-    }
-
-    const encoder = new TextEncoder();
-    const readable = new ReadableStream({
-      async start(controller) {
+    const stream = await new Anthropic({ timeout: 60_000 }).beta.messages.create({
+      model: MODEL,
+      max_tokens: 4000,
+      stream: true,
+      output_config: { effort: 'low' },
+      system: [{ type: 'text', text: await systemPrompt(), cache_control: { type: 'ephemeral' } }],
+      messages: messages.map((m) => ({ role: m.role, content: m.text })),
+      // If a safety filter declines a harmless question, another model answers in the same call.
+      betas: ['server-side-fallback-2026-07-01'],
+      fallbacks: 'default',
+    }, { signal: abort.signal });
+    const enc = new TextEncoder();
+    const out = new ReadableStream<Uint8Array>({
+      async start(ctrl) {
         try {
-          for await (const chunk of streamResponse) {
-            if (req.signal.aborted) break;
-            if (chunk.text) {
-              controller.enqueue(encoder.encode(chunk.text));
+          let wrote = false;
+          for await (const e of stream) {
+            if (e.type === 'content_block_delta' && e.delta.type === 'text_delta') { wrote = true; ctrl.enqueue(enc.encode(e.delta.text)); }
+            if (e.type === 'message_delta' && e.delta.stop_reason === 'refusal') {
+              ctrl.enqueue(enc.encode(`${wrote ? '\n\n' : ''}${fmt(t('assist.declined'), { phone: SITE.phone })}`));
+              wrote = true;
             }
           }
-          controller.close();
+          if (!wrote) throw new Error('empty reply');
+          ctrl.close();
         } catch (err) {
-          console.error('[assistant stream error]', err);
-          controller.error(err);
+          if (abort.signal.aborted) return; // the visitor left
+          console.error('assistant stream failed:', err instanceof Error ? err.name : 'unknown');
+          ctrl.error(err);
         }
       },
+      cancel() { abort.abort(); },
     });
-
-    return new Response(readable, { headers: HEADERS });
+    return new Response(out, { headers: { ...headers, 'X-Assistant': 'live' } });
   } catch (err) {
-    console.error('[assistant error]', err);
-    return fail('assistant_error', 'The assistant could not answer right now.', 502);
+    // Name and status only: error details could repeat what the visitor typed.
+    console.error('assistant request failed:', err instanceof Anthropic.APIError ? `${err.name} ${err.status ?? ''}` : 'no usable credentials or network');
+    if (err instanceof Anthropic.RateLimitError) return fail('slow_down', 'The assistant is busy.', 429);
+    return fail('unavailable', 'The assistant is not available right now.', 503);
   }
 }

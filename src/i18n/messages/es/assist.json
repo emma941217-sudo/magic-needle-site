@@ -1,0 +1,37 @@
+{
+  "open": "Abrir el asistente de IA",
+  "close": "Cerrar el asistente de IA",
+  "title": "Asistente de IA",
+  "hello": "¡Hola! Puedo ayudarle con servicios, precios, citas, cursos y la tienda. ¿Qué desea saber?",
+  "notice": "La IA puede equivocarse y no ofrece consejo médico. No comparta datos de salud. En una emergencia, llame al 911.",
+  "demoNote": "Demostración: respuestas preparadas, la IA aún no está conectada.",
+  "input": "Escriba su pregunta",
+  "send": "Enviar",
+  "thinking": "Un momento…",
+  "restart": "Reiniciar",
+  "you": "Usted",
+  "me": "Asistente",
+  "asks": [
+    "¿Cuánto cuesta la primera visita?",
+    "¿Cómo reservo una cita?",
+    "¿Aceptan seguro?"
+  ],
+  "declined": "No puedo ayudarle con eso aquí. Llámenos al {phone}.",
+  "err": {
+    "slow_down": "Demasiados mensajes seguidos. Espere un minuto e inténtelo de nuevo.",
+    "daily_limit": "El asistente alcanzó el límite de hoy. Llame al {phone}.",
+    "other": "El asistente no está disponible ahora. Inténtelo de nuevo o llame al {phone}."
+  },
+  "demo": {
+    "urgent": "Si puede ser una emergencia, llame al 911 ahora. Si piensa en hacerse daño, llame o envíe un mensaje al 988.",
+    "price": "La primera visita dura 60 minutos y cuesta ${initial}. El seguimiento cuesta ${followup}. Vea todos los [servicios y precios](/services).",
+    "book": "Elija profesional, servicio y hora en la [página de citas](/book), o llame al {phone}.",
+    "visit": "Estamos en {address}. Abierto de lunes a domingo, de 9:00 a 18:00, con cita previa. Teléfono: {phone}.",
+    "insurance": "Entregamos un superbill detallado para que solicite un posible reembolso a su seguro. La cobertura varía según el plan. Puede [pedir una verificación](/insurance).",
+    "learn": "La primera lección de cada curso es gratis. Vea los [cursos](/courses) y [videos](/videos).",
+    "shop": "Tés de hierbas, herramientas para meridianos y productos botánicos están en la [tienda](/shop). Enviamos dentro de EE. UU.",
+    "doctors": "Nuestros dos profesionales con licencia son Eason Wan y la Dra. Maggie Koo. [Conózcalos aquí](/doctors).",
+    "events": "Ofrecemos [talleres](/workshops), un [campamento de 7 días](/camp) y [viajes de bienestar](/tours). Vea los detalles en cada página.",
+    "unknown": "Esta demostración solo responde preguntas comunes sobre precios, citas, horario, seguro, cursos y la tienda. Para lo demás, llame al {phone} o [envíe un mensaje](/contact)."
+  }
+}

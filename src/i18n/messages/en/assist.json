@@ -1,0 +1,37 @@
+{
+  "open": "Open AI assistant",
+  "close": "Close AI assistant",
+  "title": "AI assistant",
+  "hello": "Hello! I can help with services, prices, booking, courses and the shop. What would you like to know?",
+  "notice": "AI can make mistakes and does not give medical advice. Please don’t share health details. In an emergency, call 911.",
+  "demoNote": "Demo: prepared answers, AI is not connected yet.",
+  "input": "Type your question",
+  "send": "Send",
+  "thinking": "One moment…",
+  "restart": "Start over",
+  "you": "You",
+  "me": "Assistant",
+  "asks": [
+    "How much is a first visit?",
+    "How do I book?",
+    "Do you take insurance?"
+  ],
+  "declined": "I can’t help with that here. Please call us at {phone}.",
+  "err": {
+    "slow_down": "Too many messages at once. Please wait a minute and try again.",
+    "daily_limit": "The assistant has reached today’s limit. Please call {phone}.",
+    "other": "The assistant is not available right now. Please try again or call {phone}."
+  },
+  "demo": {
+    "urgent": "If this may be an emergency, call 911 now. If you are thinking about harming yourself, call or text 988.",
+    "price": "The first visit is 60 minutes and costs ${initial}. Follow-up acupuncture is ${followup}. See all [services and prices](/services).",
+    "book": "You can choose a practitioner, service and time on the [booking page](/book), or call {phone}.",
+    "visit": "We are at {address}. Open Monday to Sunday, 9:00 AM to 6:00 PM, by appointment. Phone: {phone}.",
+    "insurance": "We provide itemized superbills you can submit to your insurer for possible reimbursement. Coverage varies by plan. You can [request a benefit check](/insurance).",
+    "learn": "The first lesson of every course is free. Browse the [courses](/courses) and [videos](/videos).",
+    "shop": "Herbal teas, meridian tools and botanical goods are in the [shop](/shop). We ship within the U.S.",
+    "doctors": "Our two licensed practitioners are Eason Wan and Dr. Maggie Koo. [Meet them here](/doctors).",
+    "events": "We offer [workshops](/workshops), a [7-day camp](/camp) and [wellness journeys](/tours). See each page for details.",
+    "unknown": "This demo can only answer common questions about prices, booking, hours, insurance, courses and the shop. For anything else, call {phone} or [send a message](/contact)."
+  }
+}

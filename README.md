@@ -55,7 +55,6 @@ scripts/               one-off migration helper from the prototype
 
 ## Read next
 
-0. `docs/ASSISTANT.md`: the website AI assistant (setup, compliance decisions, QA prompts).
 1. `docs/ARCHITECTURE.md`: how the pieces fit, rendering choices, the PHI boundary.
 2. `docs/BACKEND_CONTRACT.md`: every endpoint, the data models, background jobs and webhooks to build.
 3. `docs/CONTENT_MODEL.md` and `docs/I18N.md`: where content and translations live and how to change them.
@@ -63,7 +62,6 @@ scripts/               one-off migration helper from the prototype
 
 ## Rules that are easy to break by accident
 
-- **The AI assistant never appears on `/book`, `/insurance` or `/checkout`** and its route never logs or stores messages (`docs/ASSISTANT.md`).
 - **Light theme only.** No dark mode, no dark page backgrounds (blueprint §4). `color-scheme: light` is set.
 - **Never show a payer as contracted** unless its contract is `effective` in `src/content/data/payers.json` (false advertising risk, blueprint §5.4, §11). Today nobody is.
 - **Back-office fields never ship to the browser.** Product cost, supplier and sourcing type are not in the public data on purpose. Keep it that way.

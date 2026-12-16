@@ -83,8 +83,12 @@ export const videoSessionSchema = z.discriminatedUnion('kind', [
 ]);
 export type VideoSource = z.infer<typeof videoSessionSchema>;
 
-/** Website AI assistant (POST /api/assistant). The server keeps only the last few messages and never stores them. */
+/* Website assistant */
+export const ASSISTANT_MAX_CHARS = 1000;
+export const ASSISTANT_MAX_TURNS = 21;
 export const assistantSchema = z.object({
   lang,
-  messages: z.array(z.object({ role: z.enum(['user', 'assistant']), content: z.string().trim().min(1).max(4000) })).min(1).max(40),
-}).refine((m) => m.messages[m.messages.length - 1].role === 'user', { message: 'The last message must come from the visitor.', path: ['messages'] });
+  /** Oldest first, starting and ending with the visitor. */
+  messages: z.array(z.object({ role: z.enum(['user', 'assistant']), text: z.string().trim().min(1).max(20_000) })).min(1).max(ASSISTANT_MAX_TURNS),
+}).refine((v) => v.messages[0].role === 'user' && v.messages.at(-1)!.role === 'user', 'must start and end with a user message')
+  .refine((v) => v.messages.every((m) => m.role === 'assistant' || m.text.length <= ASSISTANT_MAX_CHARS), 'message too long');

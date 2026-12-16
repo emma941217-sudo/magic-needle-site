@@ -1,6 +1,7 @@
 // Static line icons. The path strings are our own constants (never user input), so injecting them is safe.
 const ICON: Record<string, string> = {
   menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+  chat: '<path d="M12 4c5 0 8.5 3 8.5 7s-3.5 7-8.5 7c-.9 0-1.800-.1-2.600-.3L5 20l.9-3.500C4.400 15.200 3.500 13.200 3.500 11c0-4 3.500-7 8.500-7z"/><path d="M8.500 11h.01M12 11h.01M15.500 11h.01"/>',
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
   user: '<circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-4 3.6-6 7-6s6.2 2 7 6"/>',
   cart: '<path d="M4 5h2.2l1.7 10h9.4l1.7-7H7.2"/><circle cx="10" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/>',
@@ -22,8 +23,6 @@ const ICON: Record<string, string> = {
   tung: '<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>',
   fascia: '<path d="M4 7c5 3 11 3 16 0M4 12c5 3 11 3 16 0M4 17c5 3 11 3 16 0"/>',
   moxa: '<path d="M12 3c3 4 5.5 6 5.5 10a5.5 5.5 0 0 1-11 0c0-2.2 1.2-3.6 2.4-4.8.4 2 1.4 2.7 2.4 2.7C11 8.8 11 6 12 3z"/>',
-  chat: '<path d="M5 5.5h14a2 2 0 0 1 2 2V15a2 2 0 0 1-2 2h-6.2L8 20.5V17H5a2 2 0 0 1-2-2V7.5a2 2 0 0 1 2-2z"/><path d="M8 10.2h8M8 13h5"/>',
-  send: '<path d="M4 11.5l16-7.5-5.8 16-3.1-6.6z"/><path d="M11.1 13.4L20 4"/>',
   bath: '<path d="M3 12h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2z"/><path d="M7 12V7a2.5 2.5 0 0 1 5 0M8 3.5c0 1 1 1 1 2"/>',
 };
 

@@ -56,7 +56,6 @@ Appointments, insurance verifications and anything that holds a patient's name w
 - Do not log request bodies for these routes. Do not add analytics or ad pixels to booking, insurance or questionnaire pages.
 - Card and insurance photos upload straight to private encrypted storage with signed URLs; the API receives upload ids only.
 - Business email that touches patients must use a mailbox covered by a BAA (for example Google Workspace with a signed BAA), not a personal Gmail.
-- The website AI assistant (`/api/assistant`, `docs/ASSISTANT.md`) is **outside** this boundary. It is not rendered on booking, insurance or checkout pages, and visitors are told not to share health details in it.
 - The chart (EHR) and billing system from blueprint §5.6 is a separate system behind this boundary and is **not** part of this repository.
 
 ## Payments
@@ -77,6 +76,15 @@ Files live in `private-videos/` (never `public/`). `SecurePlayer.tsx` calls `POS
 - **Watermark:** a moving viewer code over the picture, kept in full screen. It is random per browser until accounts exist; then use the account id in `viewerCode()` so leaks can be traced.
 - **Limits:** this does not stop screen recording, a phone camera, or a buyer with developer tools. iPhone's built-in full screen hides the watermark. Stopping most screen capture needs DRM (Widevine, FairPlay) from a video host; swap it in behind `/api/video/session`.
 - Still to do: caption tracks per language, adaptive quality, a limit on simultaneous viewers per account.
+
+## AI assistant
+
+The chat bubble (`components/assistant/Assistant.tsx`) posts to `/api/assistant`, which streams plain text from the Claude API (`claude-opus-5-5`, low effort). Without a key it gives prepared answers and says it is a demo.
+
+- **Knowledge** is built from the site's own content in `src/lib/assistant/prompt.ts`, so prices stay in step with the pages. The rules there forbid medical advice, promises and unconfirmed insurer claims.
+- **Privacy:** not shown on `/staff`, `/book` or `/insurance`. Nothing is stored or logged by this app, but in live mode messages go to Anthropic. Visitors may still type health details: have counsel confirm the notice, the privacy policy and whether a BAA is needed before launch.
+- **Cost:** 8 messages a minute per visitor and `ASSISTANT_DAILY_LIMIT` a day, in memory per server. Also set a spend limit in the Claude Console.
+- **Links** in replies only work for paths of this site.
 
 ## Scribe desk
 
