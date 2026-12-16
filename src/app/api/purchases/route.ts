@@ -1,6 +1,7 @@
 import { purchaseSchema } from '@/lib/schemas';
 import { fail, mockMode, notImplemented, ok, readJson } from '@/lib/api';
 import { getPurchasables } from '@/content';
+import { grantCourse } from '@/lib/video/viewer';
 
 /**
  * POST /api/purchases: packages, remote plans, courses and the course bundle.
@@ -13,5 +14,8 @@ export async function POST(req: Request) {
   const item = (await getPurchasables())[body.data.item];
   if (!item) return fail('unknown_item', 'Unknown item.', 404);
   if (item.kind === 'plan' && !body.data.renewalConsent) return fail('consent_required', 'Please agree to the renewal terms.', 422);
-  return ok({ item: body.data.item, entitlementGranted: item.kind === 'course' || item.kind === 'bundle' });
+  const entitlementGranted = item.kind === 'course' || item.kind === 'bundle';
+  // Mock only: signed, server-checked access for this browser. The player asks the server, so editing localStorage unlocks nothing.
+  if (entitlementGranted) await grantCourse(body.data.item);
+  return ok({ item: body.data.item, entitlementGranted });
 }

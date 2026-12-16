@@ -1,0 +1,82 @@
+{
+  "title": "Scribe desk",
+  "lead": "Record the visit while the practitioner treats. The practitioner reviews and signs every note.",
+  "demo": "Demo.",
+  "demoText": "These patients are fictional and records vanish on restart. Do not enter real patient information.",
+  "loading": "Loading…",
+  "who": "Who is signing in?",
+  "demoLogin": "The demo has no password. Real staff accounts are required before real use.",
+  "as": {
+    "scribe": "Scribe",
+    "eason": "Eason Wan",
+    "maggie": "Maggie Koo"
+  },
+  "role": {
+    "scribe": "Scribe",
+    "practitioner": "Practitioner"
+  },
+  "list": "Today's visits",
+  "refresh": "Refresh",
+  "signOut": "Sign out",
+  "pick": "Choose a patient to open the note.",
+  "unsaved": "You have unsaved changes. Leave without saving?",
+  "status": {
+    "waiting": "Waiting",
+    "in_visit": "In visit",
+    "review": "To sign",
+    "signed": "Signed"
+  },
+  "concern": "Reason for visit",
+  "consent": "The patient agrees to have a scribe present and taking notes.",
+  "consentScribe": "Ask the patient before you start. If they decline, the practitioner starts the visit alone.",
+  "consentDoctor": "Leave unticked if the patient declines. The scribe will not be able to open this record.",
+  "start": "Start visit with scribe",
+  "startAlone": "Start without scribe",
+  "declined": "This patient declined a scribe. Only the practitioner can open the record.",
+  "note": "Visit note",
+  "f": {
+    "complaint": "Chief complaint",
+    "subjective": "S: Subjective",
+    "tongue": "Tongue",
+    "pulse": "Pulse",
+    "objective": "O: Objective",
+    "assessment": "A: Assessment",
+    "icd10": "ICD-10 codes",
+    "cpt": "CPT codes",
+    "treatment": "Treatment given (points, methods, time)",
+    "plan": "P: Plan and instructions",
+    "followUp": "Suggested return visit"
+  },
+  "noFollow": "Not set",
+  "inDays": "In {n} days",
+  "save": "Save draft",
+  "submit": "Send to practitioner",
+  "returned": "Sent back:",
+  "waitingDoctor": "Waiting for the practitioner to review and sign.",
+  "attest": "I reviewed this note, including what the scribe recorded, and it accurately reflects the visit.",
+  "sign": "Sign and lock",
+  "reason": "What needs correcting?",
+  "return": "Send back to scribe",
+  "addText": "Add to the signed note",
+  "add": "Add addendum",
+  "addenda": "Addenda",
+  "history": "Change history",
+  "did": {
+    "start": "Visit started",
+    "save": "Draft saved",
+    "submit": "Sent for signature",
+    "return": "Sent back",
+    "sign": "Signed and locked",
+    "addendum": "Addendum added"
+  },
+  "err": {
+    "forbidden": "You cannot do this step.",
+    "version_conflict": "Someone else changed this note. Copy your text, then press Refresh.",
+    "bad_state": "This note has moved to another step. Press Refresh.",
+    "consent_required": "The patient must agree to a scribe first.",
+    "incomplete": "Fill in the fields marked *.",
+    "signed_out": "Please sign in again.",
+    "network": "Network error. Nothing was saved.",
+    "other": "Something went wrong. Nothing was saved."
+  }
+}

@@ -6,6 +6,7 @@ import { getT } from '@/i18n/server';
 import { loc } from '@/i18n/translate';
 import { getCourses, getVideos } from '@/content';
 import { TINTS, VideoThumb } from '@/components/learn/Bits';
+import { SecurePlayer, type PlayerLabels } from '@/components/learn/SecurePlayer';
 import { Icon } from '@/components/ui/Icon';
 import { Lk } from '@/components/ui/Lk';
 
@@ -36,12 +37,13 @@ export default async function VideoPage({ params }: { params: Promise<{ lang: st
       <section className="band bg-oat hill-a">
         <div className="wrap two-up">
           <div>
-            {/* TODO(video): replace this frame with the player (signed streaming URL, captions track per language). */}
-            <div className={`vframe tint-${TINTS[i % 4]}`}>
-              <span className="vmotif"><Icon name={v.motif} /></span>
-              <span className="vplay big" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z" fill="currentColor" /></svg></span>
-              <p>{t(s + 'soon')}</p>
-            </div>
+            <SecurePlayer source={{ kind: 'video', id: v.id }} title={loc(v.title, lang)} labels={t<PlayerLabels>('learn.player')} placeholder={(
+              <div className={`vframe tint-${TINTS[i % 4]}`}>
+                <span className="vmotif"><Icon name={v.motif} /></span>
+                <span className="vplay big" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z" fill="currentColor" /></svg></span>
+                <p>{t(s + 'soon')}</p>
+              </div>
+            )} />
             <p className="fine">{t(s + 'cap')}</p>
           </div>
           <div>

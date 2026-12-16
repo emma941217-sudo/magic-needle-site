@@ -40,12 +40,13 @@ Roughly in dependency order. Everything marked **Mock** works today with fake da
 5. **Stripe:** Checkout for shop and courses, Billing for subscriptions, SetupIntent for cards on file, Tax, webhook with idempotent handlers, entitlements for courses and plans. Replace `localStorage` ownership in `src/stores/learn.ts`. **Mock**.
 6. **Shop operations:** inventory, shipping rates and labels (Shippo or EasyPost), orders, refunds, subscription management in the account (pause, cancel, skip). Subscription disclosures at checkout are already in place.
 7. **Events:** one registration system for workshops, the camp and tours: sessions, seats, waitlist, applications and approval, deposits and balance, e-waiver, health and diet questionnaire, QR tickets, pre-trip emails. **Mock** (forms only).
-8. **Video and learning:** streaming host with signed URLs, caption tracks (English narration, Chinese and Spanish captions), lesson handouts (PDF, three languages), server-side progress, certificate PDF with a number and verification link. **Placeholders** in `CoursePlayer.tsx`.
+8. **Video and learning:** signed, watermarked streaming is built (`docs/ARCHITECTURE.md`, Video); still needed: a streaming host (with DRM if wanted), caption tracks (English narration, Chinese and Spanish captions), lesson handouts (PDF, three languages), server-side progress, certificate PDF with a number and verification link. Video files themselves are missing.
 9. **Back office:** modules listed in blueprint §9.3 (calendar, charts and billing, insurance queue with payer configuration, orders and inventory, content, events, users, reports).
-10. **Chart and billing system (phase 1):** see `BACKEND_CONTRACT.md` for the agreed scope and the phase 2 list.
-11. **Hardening:** rate limiting and CAPTCHA on public POST routes, CSP, error monitoring, backups, dependency audit.
-12. **Quality:** self-host fonts (`next/font`), real images with `next/image`, Lighthouse and WCAG 2.1 AA audit (keyboard, screen reader, contrast), Playwright smoke tests, ESLint and Prettier to your conventions (not configured in this repo).
-13. **SEO:** structured data (`MedicalBusiness`/`LocalBusiness`, `Product`, `Course`, `Event`, `Article`, `FAQPage`), Google Business Profile kept identical to the site's name, address, phone; local keywords.
+10. **Scribe desk:** workflow and screens are built at `/[lang]/staff`. Needs real staff accounts, the PHI service for storage, and links to real appointments. **Mock**. Have counsel confirm scribe consent wording and note-signing rules.
+11. **Chart and billing system (phase 1):** see `BACKEND_CONTRACT.md` for the agreed scope and the phase 2 list.
+12. **Hardening:** rate limiting and CAPTCHA on public POST routes, CSP, error monitoring, backups, dependency audit.
+13. **Quality:** self-host fonts (`next/font`), real images with `next/image`, Lighthouse and WCAG 2.1 AA audit (keyboard, screen reader, contrast), Playwright smoke tests, ESLint and Prettier to your conventions (not configured in this repo).
+14. **SEO:** structured data (`MedicalBusiness`/`LocalBusiness`, `Product`, `Course`, `Event`, `Article`, `FAQPage`), Google Business Profile kept identical to the site's name, address, phone; local keywords.
 
 ## 3. Compliance notes
 
@@ -76,7 +77,7 @@ Not legal advice. Have a California attorney who knows healthcare and e-commerce
 ## 4. Limits of the current code
 
 - Availability and bookings are mock and in memory; bookings vanish on restart.
-- Course ownership and progress are in the browser (`localStorage`), so they are per device and can be edited by the user.
+- Course access is a signed cookie, so it is per browser and lost if cookies are cleared. Without `SIGNING_SECRET` it also resets when the server restarts. Progress is in `localStorage` and can be edited by the user.
 - The certificate is an on-screen preview; there is no PDF.
 - Video frames and portraits are placeholders. Blog search is client-side over titles and summaries only.
 - The sitemap lists every page in every language but does not carry dates.

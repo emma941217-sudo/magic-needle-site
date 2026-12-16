@@ -24,6 +24,11 @@ What the browser expects from the server, and what still has to be built. Reques
 | `POST /api/tours/applications` | Tour application | Starts the consultation flow |
 | `POST /api/checkout` | Shop checkout | Recompute prices from the catalog. Real implementation returns a Stripe Checkout Session URL |
 | `POST /api/purchases` | Packages, remote plans, courses, bundle | Access is granted by the webhook, not this response |
+| `GET / POST / DELETE /api/staff/session` | Who is signed in, sign in, sign out | **Mock:** no password. Replace with real staff accounts and a second factor |
+| `GET /api/phi/visits` | Today's visits for the scribe desk | **PHI.** Filtered by role. `401 signed_out` |
+| `PATCH /api/phi/visits/:id` | One step: `start`, `save`, `submit`, `return`, `sign`, `addendum` | **PHI.** Send `version`; `409 version_conflict` if someone else changed the note. Reuse `applyAction`; write every step to `AuditLog` |
+| `POST /api/video/session` | Check access, return a signed video link and watermark | `403 locked`, `404 not_published`. Works without mocks once `SIGNING_SECRET` is set; replace the cookie entitlements with the database |
+| `GET /api/video/stream/:id?t=` | Stream a protected video | Supports ranges. `403` outside the player it was issued to |
 | `POST /api/webhooks/stripe` | Stripe events | Verify signature, idempotent handlers |
 | `POST /api/assistant` | Website AI assistant | Body `{ lang, messages: [{ role, content }] }` (the last message must be from the visitor). Answers a **plain-text stream**, not the `{ ok }` JSON, except for errors (`422`, `403`, `429` with `retryAfterSeconds`, `502`, `503`). **Not PHI**: never shown on booking, insurance or checkout pages; do not log bodies. See `ASSISTANT.md` |
 

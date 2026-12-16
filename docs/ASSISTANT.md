@@ -33,7 +33,7 @@ AssistantWidget (browser)  --POST /api/assistant-->  route.ts  --stream-->  Clau
 
 ## Compliance decisions (please have counsel review)
 
-- **Not shown on `/book`, `/insurance`, `/checkout`** (`ASSISTANT.hiddenPaths`). Those pages handle protected health information or payments; no third-party AI service is placed on them (ARCHITECTURE.md, PHI boundary).
+- **Not shown on `/book`, `/insurance`, `/checkout`, `/staff`** (`ASSISTANT.hiddenPaths`). Those pages handle protected health information or payments; no third-party AI service is placed on them (ARCHITECTURE.md, PHI boundary).
 - **Not a secure channel.** The panel says so, and the rules tell the model to stop people who type health details, IDs, insurance numbers or card numbers and to point them to the booking or insurance forms. A chat message can still contain such details if a visitor ignores this: before launch confirm with counsel whether the AI vendor's terms (zero data retention, no training on inputs, a BAA if one is needed) cover this use, and update the privacy policy and the notice of privacy practices to say the site uses an AI assistant and what happens to the messages.
 - **No storage.** The browser keeps the conversation in memory only (no localStorage, no cookies). The server does not store or log questions or answers. Keep it that way: do not add request-body logging or analytics to `/api/assistant`.
 - **No medical advice, no outcome promises, no insurance claims.** Enforced by the rules in `prompt.ts` (same limits as the site copy; see HANDOFF_CHECKLIST §3). The model can still be wrong: it is a language model, not a rules engine. Test with the list below after every change to the rules, the knowledge or the model.

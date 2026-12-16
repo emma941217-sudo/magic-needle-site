@@ -10,6 +10,7 @@ import '@/styles/30-camp.css';
 import '@/styles/40-shop.css';
 import '@/styles/50-learn.css';
 import '@/styles/60-assistant.css';
+import '@/styles/60-staff.css';
 import { HTML_LANG, LANGS, isLang } from '@/i18n/config';
 import { pickKeys } from '@/i18n/translate';
 import { getT } from '@/i18n/server';

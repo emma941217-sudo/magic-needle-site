@@ -70,7 +70,18 @@ One account for patients, shoppers, learners and event guests. Planned sign-in: 
 
 ## Video
 
-Free lessons and public explainers can use an unlisted embed; paid lessons need signed streaming URLs so links cannot be forwarded. Caption tracks per language (English narration, Chinese and Spanish captions). The player frames in `CoursePlayer.tsx` and `videos/[id]/page.tsx` are placeholders.
+Files live in `private-videos/` (never `public/`). `SecurePlayer.tsx` calls `POST /api/video/session`, which checks access and returns a signed link valid for 2 hours; `GET /api/video/stream/:id` serves it.
+
+- **Access is decided on the server** from a signed `httpOnly` cookie. Explainers and lesson 1 are free; other lessons need the course. Editing `localStorage` unlocks nothing.
+- **A copied link does not work** in another browser, in a new tab, or embedded on another site (token tied to the viewer cookie, `Sec-Fetch-*` checks).
+- **Watermark:** a moving viewer code over the picture, kept in full screen. It is random per browser until accounts exist; then use the account id in `viewerCode()` so leaks can be traced.
+- **Limits:** this does not stop screen recording, a phone camera, or a buyer with developer tools. iPhone's built-in full screen hides the watermark. Stopping most screen capture needs DRM (Widevine, FairPlay) from a video host; swap it in behind `/api/video/session`.
+- Still to do: caption tracks per language, adaptive quality, a limit on simultaneous viewers per account.
+
+## Scribe desk
+
+`/[lang]/staff` (noindex): the scribe records the visit, the treating practitioner reviews, signs and locks it. Rules are in `src/lib/scribe/visits.ts` and enforced by `/api/phi/visits`. A patient must agree to a scribe; if not, only the practitioner can open the record. Practitioners see only their own patients.
+**Demo only:** sign-in has no password, patients are fictional, records are in memory, and website bookings are deliberately not shown. With `MOCK_BACKEND=false` every staff route refuses.
 
 ## Look and feel
 

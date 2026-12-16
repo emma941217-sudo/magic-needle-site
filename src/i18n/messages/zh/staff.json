@@ -1,0 +1,82 @@
+{
+  "title": "秘书跟诊",
+  "lead": "医师看诊时由秘书同步记录，每份病历均由医师审阅签核。",
+  "demo": "示范版。",
+  "demoText": "以下病人均为虚构，重启后记录会清空。请勿输入真实病人资料。",
+  "loading": "载入中…",
+  "who": "请选择登录身份",
+  "demoLogin": "示范版不需密码。正式使用前必须接上真实员工账号。",
+  "as": {
+    "scribe": "秘书",
+    "eason": "Eason Wan",
+    "maggie": "Maggie Koo"
+  },
+  "role": {
+    "scribe": "秘书",
+    "practitioner": "医师"
+  },
+  "list": "今日病人",
+  "refresh": "刷新",
+  "signOut": "退出",
+  "pick": "请选择病人以打开病历。",
+  "unsaved": "有尚未保存的内容，确定离开吗？",
+  "status": {
+    "waiting": "候诊",
+    "in_visit": "看诊中",
+    "review": "待签核",
+    "signed": "已签核"
+  },
+  "concern": "预约时填写的主诉",
+  "consent": "病人同意秘书在场跟诊并记录。",
+  "consentScribe": "开始前请先征得病人同意。若病人不同意，由医师单独开始看诊。",
+  "consentDoctor": "若病人不同意请勿勾选，秘书将无法查看此病历。",
+  "start": "开始跟诊",
+  "startAlone": "不带秘书，开始看诊",
+  "declined": "此病人不同意秘书跟诊，仅医师可查看病历。",
+  "note": "病历",
+  "f": {
+    "complaint": "主诉",
+    "subjective": "S：主观（病史与自述）",
+    "tongue": "舌象",
+    "pulse": "脉象",
+    "objective": "O：客观（检查所见）",
+    "assessment": "A：评估（诊断与辨证）",
+    "icd10": "ICD-10 诊断码",
+    "cpt": "CPT 处置码",
+    "treatment": "处置（穴位、手法、留针时间）",
+    "plan": "P：计划与医嘱",
+    "followUp": "建议回诊时间"
+  },
+  "noFollow": "未设定",
+  "inDays": "{n} 天后",
+  "save": "保存草稿",
+  "submit": "送交医师签核",
+  "returned": "医师退回：",
+  "waitingDoctor": "已送出，等待医师审阅签核。",
+  "attest": "我已审阅此病历（包括秘书记录的内容），确认其准确反映本次诊疗。",
+  "sign": "签核并锁定",
+  "reason": "退回修改的原因",
+  "return": "退回修改",
+  "addText": "补充说明（原病历不变）",
+  "add": "加入补充",
+  "addenda": "补充记录",
+  "history": "操作记录",
+  "did": {
+    "start": "开始看诊",
+    "save": "保存草稿",
+    "submit": "送交签核",
+    "return": "退回修改",
+    "sign": "签核并锁定",
+    "addendum": "加入补充"
+  },
+  "err": {
+    "forbidden": "您没有权限执行此操作。",
+    "version_conflict": "其他人已修改此病历。请先复制您的内容，再按“刷新”。",
+    "bad_state": "此病历的状态已改变，请按“刷新”。",
+    "consent_required": "须先取得病人同意。",
+    "incomplete": "请填写标有 * 的栏位。",
+    "signed_out": "请重新登录。",
+    "network": "网络错误，内容尚未保存。",
+    "other": "发生错误，内容尚未保存。"
+  }
+}

@@ -106,3 +106,10 @@
 .sessions li{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:12px 18px;border-radius:20px;background:rgba(255,255,255,.7)}
 .link-btn.ws-x{display:none}
 .cta-row>div:first-child{max-width:42em}
+
+/* Protected player */
+.vsecure{position:relative;aspect-ratio:16/9;border-radius:32px 32px 32px 10px;overflow:hidden;background:var(--ink);-webkit-user-select:none;user-select:none}
+.vsecure video{display:block;width:100%;height:100%;object-fit:contain}
+.vsecure:fullscreen{border-radius:0;aspect-ratio:auto}
+.vmark{position:absolute;pointer-events:none;color:rgba(255,255,255,.5);text-shadow:0 0 3px rgba(0,0,0,.75);font-size:clamp(.75rem,1.7vw,1.05rem);font-weight:600;white-space:nowrap}
+.vfull{position:absolute;top:12px;right:12px;min-height:44px;padding:0 16px;border:0;border-radius:999px;background:rgba(255,255,255,.9);color:var(--ink);font:600 .9rem var(--ff-body);cursor:pointer}

@@ -142,5 +142,12 @@
       "preview": "Solo vista previa: no se envió nada.",
       "again": "Solicitar de nuevo"
     }
+  },
+  "player": {
+    "loading": "Preparando el video…",
+    "error": "No se pudo reproducir el video.",
+    "retry": "Reintentar",
+    "full": "Pantalla completa",
+    "notice": "Solo para uso personal. El video lleva un código de espectador; no lo grabe ni lo comparta."
   }
 }

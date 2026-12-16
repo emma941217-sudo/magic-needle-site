@@ -1,0 +1,82 @@
+{
+  "title": "Mesa de asistente clínico",
+  "lead": "Registre la visita mientras el profesional atiende. El profesional revisa y firma cada nota.",
+  "demo": "Demostración.",
+  "demoText": "Estos pacientes son ficticios y los registros se borran al reiniciar. No introduzca datos reales de pacientes.",
+  "loading": "Cargando…",
+  "who": "¿Quién inicia sesión?",
+  "demoLogin": "La demostración no pide contraseña. Antes del uso real se necesitan cuentas de personal.",
+  "as": {
+    "scribe": "Asistente",
+    "eason": "Eason Wan",
+    "maggie": "Maggie Koo"
+  },
+  "role": {
+    "scribe": "Asistente",
+    "practitioner": "Profesional"
+  },
+  "list": "Visitas de hoy",
+  "refresh": "Actualizar",
+  "signOut": "Cerrar sesión",
+  "pick": "Elija un paciente para abrir la nota.",
+  "unsaved": "Hay cambios sin guardar. ¿Salir sin guardar?",
+  "status": {
+    "waiting": "En espera",
+    "in_visit": "En consulta",
+    "review": "Por firmar",
+    "signed": "Firmada"
+  },
+  "concern": "Motivo de la visita",
+  "consent": "El paciente acepta que un asistente esté presente y tome notas.",
+  "consentScribe": "Pregunte al paciente antes de empezar. Si no acepta, el profesional inicia la visita a solas.",
+  "consentDoctor": "Déjelo sin marcar si el paciente no acepta. El asistente no podrá abrir este registro.",
+  "start": "Iniciar con asistente",
+  "startAlone": "Iniciar sin asistente",
+  "declined": "Este paciente no aceptó un asistente. Solo el profesional puede abrir el registro.",
+  "note": "Nota de la visita",
+  "f": {
+    "complaint": "Motivo principal",
+    "subjective": "S: Subjetivo",
+    "tongue": "Lengua",
+    "pulse": "Pulso",
+    "objective": "O: Objetivo",
+    "assessment": "A: Evaluación",
+    "icd10": "Códigos ICD-10",
+    "cpt": "Códigos CPT",
+    "treatment": "Tratamiento (puntos, técnicas, tiempo)",
+    "plan": "P: Plan e indicaciones",
+    "followUp": "Próxima visita sugerida"
+  },
+  "noFollow": "Sin definir",
+  "inDays": "En {n} días",
+  "save": "Guardar borrador",
+  "submit": "Enviar al profesional",
+  "returned": "Devuelta:",
+  "waitingDoctor": "A la espera de que el profesional revise y firme.",
+  "attest": "Revisé esta nota, incluido lo registrado por el asistente, y refleja con exactitud la visita.",
+  "sign": "Firmar y bloquear",
+  "reason": "¿Qué hay que corregir?",
+  "return": "Devolver para corregir",
+  "addText": "Añadir a la nota firmada",
+  "add": "Añadir adenda",
+  "addenda": "Adendas",
+  "history": "Historial",
+  "did": {
+    "start": "Visita iniciada",
+    "save": "Borrador guardado",
+    "submit": "Enviada para firma",
+    "return": "Devuelta",
+    "sign": "Firmada y bloqueada",
+    "addendum": "Adenda añadida"
+  },
+  "err": {
+    "forbidden": "No puede realizar este paso.",
+    "version_conflict": "Otra persona modificó esta nota. Copie su texto y pulse Actualizar.",
+    "bad_state": "Esta nota pasó a otro paso. Pulse Actualizar.",
+    "consent_required": "El paciente debe aceptar primero.",
+    "incomplete": "Complete los campos marcados con *.",
+    "signed_out": "Inicie sesión de nuevo.",
+    "network": "Error de red. No se guardó nada.",
+    "other": "Algo salió mal. No se guardó nada."
+  }
+}

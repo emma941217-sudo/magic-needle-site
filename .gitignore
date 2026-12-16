@@ -6,3 +6,7 @@ next-env.d.ts
 .env.local
 *.tsbuildinfo
 coverage
+
+# Paid videos never go into the repository
+private-videos/*
+!private-videos/README.md

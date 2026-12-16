@@ -44,6 +44,7 @@ export function Footer({ lang, t }: { lang: Lang; t: Translator }) {
         <p className="disclaimer">{t('common.footer.disclaimer')}</p>
         <p className="copyright">
           <span>© {new Date().getFullYear()} {SITE.name}. {t('common.footer.rights')}</span>
+          <Link href={href(lang, '/staff')} rel="nofollow">{t('common.footer.staff')}</Link>
           <Link href={href(lang, '/design-system')}>{t('common.footer.style')}</Link>
         </p>
       </div>

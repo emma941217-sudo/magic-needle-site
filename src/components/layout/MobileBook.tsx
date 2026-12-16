@@ -6,16 +6,16 @@ import type { Lang } from '@/i18n/config';
 import { CAMP } from '@/config/site';
 import { href } from '@/lib/format';
 
-/** The thin "Book online" bar on phones. On the booking page it disappears; on the camp pages it becomes "Join the presale list". */
+/** The thin "Book online" bar on phones. On the booking and staff pages it disappears; on the camp pages it becomes "Join the presale list". */
 export function MobileBook({ lang, bookLabel, joinLabel, joinFullLabel }: { lang: Lang; bookLabel: string; joinLabel: string; joinFullLabel: string }) {
   const pathname = usePathname();
-  const isBook = pathname === href(lang, '/book');
+  const hidden = pathname === href(lang, '/book') || pathname === href(lang, '/staff');
   const isCamp = pathname.startsWith(href(lang, '/camp'));
   useEffect(() => {
-    document.body.classList.toggle('has-mobile-book', !isBook);
+    document.body.classList.toggle('has-mobile-book', !hidden);
     return () => document.body.classList.remove('has-mobile-book');
-  }, [isBook]);
-  if (isBook) return null;
+  }, [hidden]);
+  if (hidden) return null;
   return (
     <div className="mobile-book">
       {isCamp ? (

@@ -11,5 +11,5 @@ export function isLang(v: string): v is Lang {
 }
 
 /** Content namespaces. Each maps to src/i18n/messages/<lang>/<ns>.json */
-export const NAMESPACES = ['common', 'home', 'about', 'docsPage', 'svc', 'ins', 'contact', 'book', 'buy', 'camp', 'shop', 'learn', 'assistant'] as const;
+export const NAMESPACES = ['common', 'home', 'about', 'docsPage', 'svc', 'ins', 'contact', 'book', 'buy', 'camp', 'shop', 'learn', 'assistant', 'staff'] as const;
 export type Namespace = (typeof NAMESPACES)[number];

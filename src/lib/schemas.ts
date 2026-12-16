@@ -54,6 +54,35 @@ export const checkoutSchema = z.object({
 });
 export const purchaseSchema = z.object({ item: z.string().min(1), renewalConsent: z.boolean().default(false), lang });
 
+/* Scribe desk (staff only, PHI) */
+const long = z.string().max(6000);
+export const visitNoteSchema = z.object({
+  complaint: long, subjective: long, tongue: z.string().max(500), pulse: z.string().max(500), objective: long,
+  assessment: long, icd10: z.string().max(200), treatment: long, cpt: z.string().max(200), plan: long,
+  followUpDays: z.number().int().min(1).max(365).nullable(),
+});
+export type VisitNote = z.infer<typeof visitNoteSchema>;
+const version = z.number().int().min(1);
+const remark = z.string().trim().min(2).max(2000);
+export const visitActionSchema = z.discriminatedUnion('action', [
+  z.object({ action: z.literal('start'), version, scribeConsent: z.boolean() }),
+  z.object({ action: z.literal('save'), version, note: visitNoteSchema }),
+  z.object({ action: z.literal('submit'), version, note: visitNoteSchema }),
+  z.object({ action: z.literal('return'), version, text: remark }),
+  /** The practitioner attests that the scribed note is accurate. */
+  z.object({ action: z.literal('sign'), version, note: visitNoteSchema, attested: z.literal(true) }),
+  z.object({ action: z.literal('addendum'), version, text: remark }),
+]);
+export type VisitAction = z.infer<typeof visitActionSchema>;
+export const staffSessionSchema = z.object({ staffId: z.enum(['scribe', 'eason', 'maggie']) });
+
+/* Protected video */
+export const videoSessionSchema = z.discriminatedUnion('kind', [
+  z.object({ kind: z.literal('video'), id: z.string().max(40) }),
+  z.object({ kind: z.literal('lesson'), courseId: z.number().int(), index: z.number().int().min(0).max(200) }),
+]);
+export type VideoSource = z.infer<typeof videoSessionSchema>;
+
 /** Website AI assistant (POST /api/assistant). The server keeps only the last few messages and never stores them. */
 export const assistantSchema = z.object({
   lang,

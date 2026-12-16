@@ -30,7 +30,8 @@ npm run dev          # http://localhost:3000  (redirects to /en)
 | All pages in 3 languages, navigation, design system, SEO (hreflang, sitemap, robots) | Every route in `src/app/api/**`: mock answers while `MOCK_BACKEND` is not `false` |
 | Booking rules (15-minute grid, back to back, break, lead time, double-booking check) | Availability data (`src/lib/scheduling/mock-provider.ts` invents a schedule) |
 | Cart, subscription pricing, checkout form, purchase and renewal consent screens | Stripe (Checkout, Billing, Tax, webhook), accounts and login |
-| Course lesson list, locking, progress and certificate screens | Video hosting and signed streams; entitlements and progress live in the browser only |
+| Course lesson list, progress and certificate screens; protected video playback (signed links, server-side locking, watermark) | Video files and accounts; entitlements are a signed cookie, progress is in the browser |
+| Scribe desk workflow (`/zh/staff`) | Staff sign-in, patients and record storage (fictional, in memory) |
 | Forms with validation shared between browser and server (`src/lib/schemas.ts`) | Saving, emailing and texting; file upload for insurance cards |
 | Illustrations (inline SVG) | Photography, logo, product photos, videos |
 

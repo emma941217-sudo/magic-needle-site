@@ -27,7 +27,7 @@ export default async function CoursePage({ params }: { params: Promise<{ lang: s
   const course = await getCourse((await params).slug);
   if (!course) notFound();
   const { t, dict, fallback } = await getT(lang, ['common', 'learn']);
-  const only = (d: typeof dict) => ({ learn: { crs: (d.learn as { crs: object }).crs } });
+  const only = (d: typeof dict) => ({ learn: { crs: d.learn.crs, player: d.learn.player } });
   return (
     <>
       <section className="page-head bg-ivory">

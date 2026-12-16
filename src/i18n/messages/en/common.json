@@ -52,7 +52,8 @@
     "wechat": "WeChat QR code (to be supplied)",
     "disclaimer": "Statements regarding herbal formulas, food therapy protocols, and lifestyle recommendations on this website have not been evaluated by the Food and Drug Administration (FDA). These services, plans, and products are not intended to diagnose, treat, cure, or prevent any medical condition. Licensed Acupuncturists in California practice within their professional scope under the California Acupuncture Board.",
     "rights": "All rights reserved.",
-    "style": "Design system (preview)"
+    "style": "Design system (preview)",
+    "staff": "Staff"
   },
   "login": {
     "title": "Sign in or create an account",

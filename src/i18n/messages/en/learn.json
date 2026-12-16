@@ -142,5 +142,12 @@
       "preview": "Preview only: nothing was sent.",
       "again": "Apply again"
     }
+  },
+  "player": {
+    "loading": "Preparing the video…",
+    "error": "The video could not be played.",
+    "retry": "Try again",
+    "full": "Full screen",
+    "notice": "For your personal viewing only. The video carries a viewer code; please do not record or share it."
   }
 }

@@ -8,12 +8,14 @@ import { money } from '@/lib/format';
 import { Icon } from '@/components/ui/Icon';
 import { useLearn } from '@/stores/learn';
 import { useUi } from '@/stores/ui';
+import { SecurePlayer, type PlayerLabels } from './SecurePlayer';
 
 const lessonLabel = (lang: Lang, i: number) => (lang === 'zh' ? `第 ${i + 1} 课` : `${lang === 'es' ? 'Lección' : 'Lesson'} ${i + 1}`);
 
 /**
  * Lesson list + player frame. Lesson 1 is free without signing in; the rest unlock with the course.
- * PLACEHOLDERS to replace: the video frame (signed streaming URL + caption tracks) and `owned` / `done` (server-side entitlements and progress).
+ * The server decides what plays (/api/video/session); `owned` here only picks which screen to show first.
+ * PLACEHOLDERS to replace: `owned` / `done` (server-side entitlements and progress).
  */
 export function CoursePlayer({ lang, dict, fallback, course }: { lang: Lang; dict: Dict; fallback: Dict; course: Course }) {
   const t = useT(lang, dict, fallback);
@@ -29,17 +31,20 @@ export function CoursePlayer({ lang, dict, fallback, course }: { lang: Lang; dic
   const complete = owned && done.length >= course.eps.length;
   const play = <span className="vplay big" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z" fill="currentColor" /></svg></span>;
 
+  const lockedFrame = (
+    <div className={`vframe locked tint-${course.tint}`}>
+      <span className="lockbig"><Icon name="lock" /></span><p>{t(s + 'lockedMsg')}</p>
+      <button type="button" className="btn btn-primary" onClick={() => openBuy(`course-${course.id}`)}>{t(s + 'unlock')} ({money(course.launch)})</button>
+    </div>
+  );
+
   return (
     <div className="cplayer">
       <div className="cp-main">
         {open ? (
-          <div className={`vframe tint-${course.tint}`}><span className="vmotif"><Icon name={course.icon} /></span>{play}<p>{t(s + 'player')}</p></div>
-        ) : (
-          <div className={`vframe locked tint-${course.tint}`}>
-            <span className="lockbig"><Icon name="lock" /></span><p>{t(s + 'lockedMsg')}</p>
-            <button type="button" className="btn btn-primary" onClick={() => openBuy(`course-${course.id}`)}>{t(s + 'unlock')} ({money(course.launch)})</button>
-          </div>
-        )}
+          <SecurePlayer source={{ kind: 'lesson', courseId: course.id, index: i }} title={loc(ep.t, lang)} labels={t<PlayerLabels>('learn.player')} locked={lockedFrame}
+            placeholder={<div className={`vframe tint-${course.tint}`}><span className="vmotif"><Icon name={course.icon} /></span>{play}<p>{t(s + 'player')}</p></div>} />
+        ) : lockedFrame}
         <h2 className="cp-h">{lessonLabel(lang, i)}: {loc(ep.t, lang)}</h2>
         <p className="form-note">{t(s + 'cap')}</p>
         {open && (
