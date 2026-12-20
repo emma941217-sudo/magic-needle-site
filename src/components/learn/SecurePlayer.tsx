@@ -7,8 +7,8 @@ import { useUi } from '@/stores/ui';
 export interface PlayerLabels { loading: string; error: string; retry: string; full: string; notice: string }
 type State = { k: 'loading' | 'locked' | 'soon' | 'error' } | { k: 'ready'; url: string; watermark: string };
 
-/** Watermark positions (percent). It moves so it cannot simply be cropped away. */
-const SPOTS = [[6, 10], [58, 16], [30, 44], [62, 64], [8, 70], [40, 24]];
+/** Watermark positions (percent of the free space, so it never leaves the picture). It moves so it cannot simply be cropped away. Keep the top right clear: the full-screen button is there. */
+const SPOTS = [[4, 8], [96, 44], [30, 42], [90, 68], [6, 66], [30, 14]];
 
 /**
  * Plays a protected video: asks the server for a signed link, then shows a moving viewer code over the picture.
@@ -85,7 +85,7 @@ export function SecurePlayer({ source, title, labels, placeholder, locked }: { s
           onLoadedMetadata={(e) => { if (resumeAt.current) { e.currentTarget.currentTime = resumeAt.current; void e.currentTarget.play().catch(() => {}); } }}
           onTimeUpdate={(e) => { if (e.currentTarget.currentTime) resumeAt.current = e.currentTarget.currentTime; }}
           onPlaying={() => { retried.current = false; }} onError={onError} />
-        <span className="vmark" aria-hidden="true" style={{ left: `${left}%`, top: `${top}%` }}>{mark}</span>
+        <span className="vmark" aria-hidden="true" style={{ left: `${left}%`, top: `${top}%`, transform: `translate(-${left}%, -${top}%)` }}>{mark}</span>
         {canFull && <button type="button" className="vfull" onClick={() => (document.fullscreenElement ? document.exitFullscreen() : box.current?.requestFullscreen())}>{labels.full}</button>}
       </div>
       <p className="fine">{labels.notice}</p>
