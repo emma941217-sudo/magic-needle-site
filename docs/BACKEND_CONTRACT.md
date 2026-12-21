@@ -29,6 +29,7 @@ What the browser expects from the server, and what still has to be built. Reques
 | `PATCH /api/phi/visits/:id` | One step: `start`, `save`, `submit`, `return`, `sign`, `addendum` | **PHI.** Send `version`; `409 version_conflict` if someone else changed the note. Reuse `applyAction`; write every step to `AuditLog` |
 | `POST /api/assistant` | AI assistant | Streams plain text; header `X-Assistant: live` or `demo`. `429 slow_down` / `daily_limit`. Do not log bodies |
 | `POST /api/video/session` | Check access, return a signed video link and watermark | `403 locked`, `404 not_published`. Works without mocks once `SIGNING_SECRET` is set; replace the cookie entitlements with the database |
+| `GET /api/video/access` | Courses this browser may watch `{ owned }` | Keeps the page in step with the server. With accounts, read the database |
 | `GET /api/video/stream/:id?t=` | Stream a protected video | Supports ranges. `403` outside the player it was issued to |
 | `POST /api/webhooks/stripe` | Stripe events | Verify signature, idempotent handlers |
 

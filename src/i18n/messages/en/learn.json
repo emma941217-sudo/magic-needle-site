@@ -148,6 +148,7 @@
     "error": "The video could not be played.",
     "retry": "Try again",
     "full": "Full screen",
-    "notice": "For your personal viewing only. The video carries a viewer code; please do not record or share it."
+    "notice": "For your personal viewing only. The video carries a viewer code; please do not record or share it.",
+    "away": "The video pauses and blurs while you are away from this page. Press play to continue."
   }
 }

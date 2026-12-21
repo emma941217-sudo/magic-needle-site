@@ -73,6 +73,7 @@ Files live in `private-videos/` (never `public/`). `SecurePlayer.tsx` calls `POS
 
 - **Access is decided on the server** from a signed `httpOnly` cookie. Explainers and lesson 1 are free; other lessons need the course. Editing `localStorage` unlocks nothing.
 - **A copied link does not work** in another browser, in a new tab, or embedded on another site (token tied to the viewer cookie, `Sec-Fetch-*` checks).
+- **Leaving the page** (another tab or window, a snipping tool, Print Screen) pauses and blurs the picture; printing hides it.
 - **Watermark:** a moving viewer code over the picture, kept in full screen. It is random per browser until accounts exist; then use the account id in `viewerCode()` so leaks can be traced.
 - **Limits:** this does not stop screen recording, a phone camera, or a buyer with developer tools. iPhone's built-in full screen hides the watermark. Stopping most screen capture needs DRM (Widevine, FairPlay) from a video host; swap it in behind `/api/video/session`.
 - Still to do: caption tracks per language, adaptive quality, a limit on simultaneous viewers per account.

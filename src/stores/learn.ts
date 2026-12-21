@@ -7,6 +7,8 @@ interface LearnState {
   owned: (number | 'all')[];
   done: Record<number, number[]>;
   grant: (item: string) => void;
+  /** Replace with what the server says this browser owns. */
+  setOwned: (owned: (number | 'all')[]) => void;
   toggleDone: (courseId: number, index: number) => void;
 }
 
@@ -20,6 +22,7 @@ export const useLearn = create<LearnState>()(
           const id = item === 'bundle' ? 'all' : Number(item.replace('course-', ''));
           return s.owned.includes(id) ? s : { owned: [...s.owned, id] };
         }),
+      setOwned: (owned) => set({ owned }),
       toggleDone: (courseId, index) =>
         set((s) => {
           const cur = s.done[courseId] ?? [];

@@ -113,4 +113,10 @@
 .vsecure:fullscreen{border-radius:0;aspect-ratio:auto}
 /* The dark backing keeps the code readable on light and dark pictures alike. */
 .vmark{position:absolute;pointer-events:none;padding:.25em .7em;border-radius:999px;background:rgba(30,42,34,.28);color:rgba(255,255,255,.85);text-shadow:0 0 3px rgba(0,0,0,.45);font-size:clamp(.75rem,1.7vw,1.05rem);font-weight:600;white-space:nowrap}
+/* Paused and blurred while the page is not in front (SecurePlayer). */
+.vsecure video{transition:filter .15s}
+.vsecure.away video{filter:blur(24px) brightness(.7)}
+.vsecure.away .vmark{visibility:hidden}
+.vaway{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:24px;text-align:center;color:#fff;font-weight:600;text-shadow:0 1px 4px rgba(0,0,0,.6);pointer-events:none}
+@media print{.vsecure video,.vmark,.vaway{visibility:hidden}}
 .vfull{position:absolute;top:12px;right:12px;min-height:44px;padding:0 16px;border:0;border-radius:999px;background:rgba(255,255,255,.9);color:var(--ink);font:600 .9rem var(--ff-body);cursor:pointer}

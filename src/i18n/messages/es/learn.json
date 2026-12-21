@@ -148,6 +148,7 @@
     "error": "No se pudo reproducir el video.",
     "retry": "Reintentar",
     "full": "Pantalla completa",
-    "notice": "Solo para uso personal. El video lleva un código de espectador; no lo grabe ni lo comparta."
+    "notice": "Solo para uso personal. El video lleva un código de espectador; no lo grabe ni lo comparta.",
+    "away": "El video se pausa y se difumina mientras está fuera de esta página. Pulse reproducir para seguir."
   }
 }
