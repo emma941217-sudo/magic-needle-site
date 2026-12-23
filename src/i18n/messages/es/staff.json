@@ -78,5 +78,34 @@
     "signed_out": "Inicie sesión de nuevo.",
     "network": "Error de red. No se guardó nada.",
     "other": "Algo salió mal. No se guardó nada."
+  },
+  "dict": {
+    "title": "Dictar todos los campos a la vez",
+    "help": "Lo más preciso: pulse el micrófono junto a un campo, hable y púlselo otra vez. O dicte todo aquí y ordénelo en campos. Dicte solo la nota, no grabe la conversación y pida permiso al paciente. La voz puede pasar por los servidores del fabricante del navegador.",
+    "start": "Empezar a hablar",
+    "stop": "Detener",
+    "lang": "Idioma",
+    "noSpeech": "Este navegador no admite entrada de voz. Use Chrome o Edge, o escriba abajo.",
+    "said": "Lo que dijo (editable)",
+    "example": "Por ejemplo: Motivo de consulta rigidez de cuello. Lengua pálida. Pulso tenso. Tratamiento VB20, VB21, 20 minutos. Seguimiento en una semana.",
+    "sort": "Ordenar en campos",
+    "sorting": "Ordenando…",
+    "listening": "Escuchando. Empiece a hablar…",
+    "check": "Revise antes de aplicar",
+    "byAi": "Ordenado por IA, que puede equivocarse. Revise cada punto. El texto existente se conserva.",
+    "byNames": "Ordenado según los nombres de campo que dijo. Haga una breve pausa antes de cada uno. El texto existente se conserva.",
+    "apply": "Aplicar los campos marcados",
+    "discard": "Descartar",
+    "msg": {
+      "noMic": "El micrófono está bloqueado. Permítalo desde la barra de direcciones.",
+      "noDevice": "No se encontró ningún micrófono.",
+      "speechFailed": "El reconocimiento de voz se detuvo. Inténtelo de nuevo o escriba.",
+      "busy": "Demasiadas solicitudes. Inténtelo en un momento.",
+      "failed": "No se pudo ordenar ahora. Su texto sigue aquí; inténtelo de nuevo.",
+      "nothing": "No hay nada nuevo que añadir.",
+      "applied": "Campos completados. Revise la nota y guarde el borrador."
+    },
+    "hearing": "Le oigo. Algunos navegadores muestran el texto solo tras una pausa.",
+    "hearingShort": "Escuchando, pulse para detener"
   }
 }

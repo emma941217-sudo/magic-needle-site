@@ -26,3 +26,23 @@
 .sd-log ul{margin:0;padding-left:1.2em}
 .sd-log small{display:block;color:var(--ink-2)}
 .btn:disabled{opacity:.5;cursor:not-allowed}
+/* Dictation */
+.sd-dict{margin:0 0 24px;padding:18px 20px;border-radius:22px;background:var(--sage)}
+.sd-dict h3,.sd-draft h4{margin:0 0 6px;font:700 1.1rem/1.4 var(--ff-body)}
+.sd-dict .sd-actions{align-items:center;margin:10px 0 14px}
+.sd-dict .btn .icon{width:20px;height:20px;margin-right:6px}
+.sd-dict .status:empty{display:none}
+.sd-lang{display:flex;align-items:center;gap:8px;font-weight:600}
+.sd-lang select{min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:14px;background:#fff;font:inherit}
+.sd-label{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px}
+.sd-label label{margin:0}
+.sd-mic{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:none;min-width:44px;min-height:44px;padding:0 10px;border:0;border-radius:999px;background:none;color:var(--moss-deep);font:600 .9rem/1 var(--ff-body);cursor:pointer}
+.sd-mic:hover{background:var(--sage)}
+.sd-mic.on{background:var(--moss-deep);color:#fff}
+.sd-mic .icon{width:22px;height:22px}
+.sd-draft{margin-top:16px;padding:16px 18px;border-radius:18px;background:#fff}
+.sd-draft ul{list-style:none;margin:0;padding:0}
+.sd-new{display:block;white-space:pre-line;overflow-wrap:anywhere}
+.sd-live{animation:sd-pulse 1.600s ease-in-out infinite}
+@keyframes sd-pulse{50%{opacity:.7}}
+@media (prefers-reduced-motion:reduce){.sd-live{animation:none}}

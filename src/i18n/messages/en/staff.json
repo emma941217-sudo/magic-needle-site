@@ -78,5 +78,34 @@
     "signed_out": "Please sign in again.",
     "network": "Network error. Nothing was saved.",
     "other": "Something went wrong. Nothing was saved."
+  },
+  "dict": {
+    "title": "Dictate all fields at once",
+    "help": "Most accurate: press the microphone beside a field, speak, then press it again. Or dictate everything here and sort it into fields. Dictate the note only, do not record the conversation, and ask the patient first. Speech may pass through your browser maker’s servers.",
+    "start": "Start speaking",
+    "stop": "Stop",
+    "lang": "Language",
+    "noSpeech": "This browser has no speech input. Use Chrome or Edge, or type below.",
+    "said": "What you said (editable)",
+    "example": "For example: Chief complaint neck stiffness for two weeks. Tongue pale red, thin white coat. Pulse wiry. Treatment GB20, GB21, 20 minutes. Follow up in one week.",
+    "sort": "Sort into fields",
+    "sorting": "Sorting…",
+    "listening": "Listening. Start speaking…",
+    "check": "Check before applying",
+    "byAi": "Sorted by AI, which can make mistakes. Check every item. Existing text is kept.",
+    "byNames": "Sorted by the field names you said. Pause briefly before each one. Existing text is kept.",
+    "apply": "Apply ticked fields",
+    "discard": "Discard",
+    "msg": {
+      "noMic": "The microphone is blocked. Allow it from the browser’s address bar.",
+      "noDevice": "No microphone was found.",
+      "speechFailed": "Speech recognition stopped. Try again or type instead.",
+      "busy": "Too many requests. Please try again shortly.",
+      "failed": "Could not sort this right now. Your text is still here; please try again.",
+      "nothing": "Nothing new to fill in.",
+      "applied": "Filled in. Check the note, then save the draft."
+    },
+    "hearing": "Hearing you. Some browsers show the words only after a pause.",
+    "hearingShort": "Listening, press to stop"
   }
 }

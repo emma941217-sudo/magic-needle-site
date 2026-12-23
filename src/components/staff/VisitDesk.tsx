@@ -7,7 +7,10 @@ import { sendJson } from '@/lib/api-client';
 import { fmtDate, fmtDateTime, fmtTime } from '@/lib/format';
 import type { VisitAction, VisitNote } from '@/lib/schemas';
 import { canEdit, missingFields, REQUIRED, type Staff, type Visit } from '@/lib/scribe/visits';
+import { addPhrase, MAX } from '@/lib/scribe/dictation';
 import { Icon } from '@/components/ui/Icon';
+import { Dictation, SPOKEN, type Spoken } from './Dictation';
+import { useSpeech } from './useSpeech';
 
 type Step = VisitAction extends infer A ? (A extends VisitAction ? Omit<A, 'version'> : never) : never;
 type TextField = Exclude<keyof VisitNote, 'followUpDays'>;
@@ -19,7 +22,6 @@ const FIELDS: { key: TextField; kind: 'area' | 'line'; wide?: boolean }[] = [
   { key: 'assessment', kind: 'area', wide: true }, { key: 'icd10', kind: 'line' }, { key: 'cpt', kind: 'line' },
   { key: 'treatment', kind: 'area', wide: true }, { key: 'plan', kind: 'area', wide: true },
 ];
-const MAX: Partial<Record<TextField, number>> = { tongue: 500, pulse: 500, icd10: 200, cpt: 200 };
 const FOLLOW_UP = [3, 7, 14, 28];
 const KNOWN_ERRORS = ['forbidden', 'version_conflict', 'bad_state', 'consent_required', 'incomplete', 'signed_out', 'network'];
 
@@ -31,6 +33,12 @@ export function VisitDesk({ lang, dict, fallback, services }: { lang: Lang; dict
   const [openId, setOpenId] = useState('');
   const [dirty, setDirty] = useState(false);
   const [error, setError] = useState('');
+  /** Dictated text lives here so saving a draft does not lose it. Tied to one visit: it must never show up under another patient. */
+  const [speech, setSpeech] = useState({ id: '', text: '' });
+  const [spoken, setSpoken] = useState<Spoken>(lang === 'zh' ? 'zh-CN' : lang === 'es' ? 'es-US' : 'en-US');
+  // Remembered on this computer, so staff choose their accent once.
+  useEffect(() => { const s = localStorage.getItem('mn-dictation-lang'); if (s && s in SPOKEN) setSpoken(s as Spoken); }, []);
+  const chooseSpoken = (s: Spoken) => { setSpoken(s); localStorage.setItem('mn-dictation-lang', s); };
   const say = useCallback((code: string) => setError(t(`staff.err.${KNOWN_ERRORS.includes(code) ? code : 'other'}`)), [t]);
 
   const load = useCallback(async () => {
@@ -52,7 +60,7 @@ export function VisitDesk({ lang, dict, fallback, services }: { lang: Lang; dict
   }, [dirty]);
 
   const leave = () => !dirty || window.confirm(t('staff.unsaved'));
-  const clear = () => { setOpenId(''); setDirty(false); setError(''); };
+  const clear = () => { setOpenId(''); setDirty(false); setError(''); setSpeech({ id: '', text: '' }); };
 
   async function signIn(staffId: string) {
     const r = await sendJson<{ staff: Staff }>('POST', '/api/staff/session', { staffId });
@@ -105,7 +113,8 @@ export function VisitDesk({ lang, dict, fallback, services }: { lang: Lang; dict
           </ul>
         </nav>
         {visit
-          ? <VisitEditor key={`${visit.id}-${visit.version}`} lang={lang} t={t} staff={staff} visit={visit} setDirty={setDirty} onError={say}
+          ? <VisitEditor key={`${visit.id}-${visit.version}`} lang={lang} t={t} staff={staff} visit={visit} setDirty={setDirty} onError={say} spoken={spoken} setSpoken={chooseSpoken}
+              said={speech.id === visit.id ? speech.text : ''} setSaid={(update) => setSpeech((s) => ({ id: visit.id, text: update(s.id === visit.id ? s.text : '') }))}
               onDone={(v) => { setDay((d) => ({ ...d, visits: d.visits.map((x) => (x.id === v.id ? v : x)) })); setDirty(false); setError(''); }} />
           : <div className="panel sd-empty"><Icon name="book" /><p>{t('staff.pick')}</p></div>}
       </div>
@@ -113,8 +122,8 @@ export function VisitDesk({ lang, dict, fallback, services }: { lang: Lang; dict
   );
 }
 
-function VisitEditor({ lang, t, staff, visit, setDirty, onDone, onError }: {
-  lang: Lang; t: ReturnType<typeof useT>; staff: Staff; visit: Visit; setDirty: (v: boolean) => void; onDone: (v: Visit) => void; onError: (code: string) => void;
+function VisitEditor({ lang, t, staff, visit, setDirty, said, setSaid, spoken, setSpoken, onDone, onError }: {
+  lang: Lang; t: ReturnType<typeof useT>; staff: Staff; visit: Visit; setDirty: (v: boolean) => void; said: string; setSaid: (update: (s: string) => string) => void; spoken: Spoken; setSpoken: (s: Spoken) => void; onDone: (v: Visit) => void; onError: (code: string) => void;
 }) {
   const [note, setNote] = useState(visit.note);
   const [consent, setConsent] = useState(false);
@@ -122,12 +131,14 @@ function VisitEditor({ lang, t, staff, visit, setDirty, onDone, onError }: {
   const [remark, setRemark] = useState('');
   const [busy, setBusy] = useState(false);
   const [showMissing, setShowMissing] = useState(false);
+  const mic = useSpeech();
   const doctor = staff.role === 'practitioner';
   const editable = canEdit(staff, visit);
   const missing = missingFields(note);
   const hidden = !doctor && visit.scribeConsent === false;
 
-  const change = (patch: Partial<VisitNote>) => { setNote({ ...note, ...patch }); setDirty(true); };
+  const change = (patch: Partial<VisitNote>) => { setNote((n) => ({ ...n, ...patch })); setDirty(true); };
+  const speakInto = (key: TextField) => mic.start(key, spoken, (said) => { setNote((n) => ({ ...n, [key]: addPhrase(key, n[key], said) })); setDirty(true); });
   async function act(step: Step) {
     if ((step.action === 'submit' || step.action === 'sign') && missing.length) {
       setShowMissing(true); onError('incomplete');
@@ -158,17 +169,27 @@ function VisitEditor({ lang, t, staff, visit, setDirty, onDone, onError }: {
 
       {visit.status !== 'waiting' && !hidden && (
         <>
+          {editable && <Dictation t={t} speech={mic} spoken={spoken} setSpoken={setSpoken} visitId={visit.id} note={note} text={said} setText={(u) => { setSaid(u); setDirty(true); }} onApply={change} />}
+          {editable && mic.error && <p className="status err" role="alert">{t(`staff.dict.msg.${mic.error}`)}</p>}
           <fieldset className="sd-fields form-grid" disabled={busy}>
             <legend className="sr-only">{t('staff.note')}</legend>
             {FIELDS.map(({ key, kind, wide }) => {
               const required = (REQUIRED as readonly string[]).includes(key);
+              const on = mic.target === key;
               const common = {
-                id: `sd-${key}`, value: note[key], readOnly: !editable, maxLength: MAX[key] ?? 6000,
+                id: `sd-${key}`, value: on && mic.interim ? addPhrase(key, note[key], mic.interim) : note[key], readOnly: !editable || on, maxLength: MAX[key] ?? 6000,
                 'aria-required': required || undefined, 'aria-invalid': (showMissing && required && !note[key].trim()) || undefined,
               };
               return (
                 <div key={key} className={`field${wide ? ' span-2' : ''}`}>
-                  <label htmlFor={`sd-${key}`}>{t(`staff.f.${key}`)}{required && editable ? ' *' : ''}</label>
+                  <div className="sd-label">
+                    <label htmlFor={`sd-${key}`}>{t(`staff.f.${key}`)}{required && editable ? ' *' : ''}</label>
+                    {editable && mic.supported && (
+                      <button type="button" className={`sd-mic${on ? ' on' : ''}`} aria-pressed={on} aria-label={`${t(on ? 'staff.dict.stop' : 'staff.dict.start')}: ${t(`staff.f.${key}`)}`} onClick={() => (on ? mic.stop() : speakInto(key))}>
+                        <Icon name="mic" />{on && <span>{t(mic.hearing ? 'staff.dict.hearingShort' : 'staff.dict.stop')}</span>}
+                      </button>
+                    )}
+                  </div>
                   {kind === 'area' ? <textarea {...common} onChange={(e) => change({ [key]: e.target.value })} /> : <input type="text" autoComplete="off" {...common} onChange={(e) => change({ [key]: e.target.value })} />}
                 </div>
               );
@@ -177,15 +198,15 @@ function VisitEditor({ lang, t, staff, visit, setDirty, onDone, onError }: {
               <label htmlFor="sd-follow">{t('staff.f.followUp')}</label>
               <select id="sd-follow" disabled={!editable} value={note.followUpDays ?? ''} onChange={(e) => change({ followUpDays: e.target.value ? Number(e.target.value) : null })}>
                 <option value="">{t('staff.noFollow')}</option>
-                {FOLLOW_UP.map((n) => <option key={n} value={n}>{t('staff.inDays').replace('{n}', String(n))}</option>)}
+                {[...new Set([...FOLLOW_UP, ...(note.followUpDays ? [note.followUpDays] : [])])].sort((a, b) => a - b).map((n) => <option key={n} value={n}>{t('staff.inDays').replace('{n}', String(n))}</option>)}
               </select>
             </div>
           </fieldset>
 
           {visit.status === 'in_visit' && editable && (
             <div className="sd-actions">
-              <button type="button" className="btn btn-quiet" disabled={busy} onClick={() => act({ action: 'save', note })}>{t('staff.save')}</button>
-              <button type="button" className="btn btn-primary" disabled={busy} onClick={() => act({ action: 'submit', note })}>{t('staff.submit')}</button>
+              <button type="button" className="btn btn-quiet" disabled={busy || !!mic.target} onClick={() => act({ action: 'save', note })}>{t('staff.save')}</button>
+              <button type="button" className="btn btn-primary" disabled={busy || !!mic.target} onClick={() => act({ action: 'submit', note })}>{t('staff.submit')}</button>
             </div>
           )}
           {visit.status === 'review' && !doctor && <p className="sd-callout">{t('staff.waitingDoctor')}</p>}
@@ -193,8 +214,8 @@ function VisitEditor({ lang, t, staff, visit, setDirty, onDone, onError }: {
             <>
               <label className="choice"><input type="checkbox" checked={attested} onChange={(e) => setAttested(e.target.checked)} /><span>{t('staff.attest')}</span></label>
               <div className="sd-actions">
-                <button type="button" className="btn btn-quiet" disabled={busy} onClick={() => act({ action: 'save', note })}>{t('staff.save')}</button>
-                <button type="button" className="btn btn-primary" disabled={busy || !attested} onClick={() => act({ action: 'sign', note, attested: true })}>{t('staff.sign')}</button>
+                <button type="button" className="btn btn-quiet" disabled={busy || !!mic.target} onClick={() => act({ action: 'save', note })}>{t('staff.save')}</button>
+                <button type="button" className="btn btn-primary" disabled={busy || !!mic.target || !attested} onClick={() => act({ action: 'sign', note, attested: true })}>{t('staff.sign')}</button>
               </div>
             </>
           )}

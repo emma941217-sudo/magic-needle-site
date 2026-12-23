@@ -28,6 +28,7 @@ What the browser expects from the server, and what still has to be built. Reques
 | `GET / POST / DELETE /api/staff/session` | Who is signed in, sign in, sign out | **Mock:** no password. Replace with real staff accounts and a second factor |
 | `GET /api/phi/visits` | Today's visits for the scribe desk | **PHI.** Filtered by role. `401 signed_out` |
 | `PATCH /api/phi/visits/:id` | One step: `start`, `save`, `submit`, `return`, `sign`, `addendum` | **PHI.** Send `version`; `409 version_conflict` if someone else changed the note. Reuse `applyAction`; write every step to `AuditLog` |
+| `POST /api/phi/visits/:id/dictation` | Sort dictated text into a draft note `{ draft, source }` | **PHI.** Saves nothing. `source: ai` sends the text to the Claude API, `names` splits on spoken field names. ICD-10 and CPT codes that were not said are dropped |
 | `POST /api/assistant` | AI assistant | Streams plain text; header `X-Assistant: live` or `demo`. `429 slow_down` / `daily_limit`. Do not log bodies |
 | `POST /api/video/session` | Check access, return a signed video link and watermark | `403 locked`, `404 not_published`. Works without mocks once `SIGNING_SECRET` is set; replace the cookie entitlements with the database |
 | `GET /api/video/access` | Courses this browser may watch `{ owned }` | Keeps the page in step with the server. With accounts, read the database |

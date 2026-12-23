@@ -67,6 +67,7 @@ export const visitNoteSchema = z.object({
   followUpDays: z.number().int().min(1).max(365).nullable(),
 });
 export type VisitNote = z.infer<typeof visitNoteSchema>;
+export const dictationSchema = z.object({ transcript: z.string().trim().min(2).max(6000) });
 const version = z.number().int().min(1);
 const remark = z.string().trim().min(2).max(2000);
 export const visitActionSchema = z.discriminatedUnion('action', [

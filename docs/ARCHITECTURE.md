@@ -91,6 +91,7 @@ The chat bubble (`components/assistant/Assistant.tsx`) posts to `/api/assistant`
 
 `/[lang]/staff` (noindex): the scribe records the visit, the treating practitioner reviews, signs and locks it. Rules are in `src/lib/scribe/visits.ts` and enforced by `/api/phi/visits`. A patient must agree to a scribe; if not, only the practitioner can open the record. Practitioners see only their own patients.
 **Demo only:** sign-in has no password, patients are fictional, records are in memory, and website bookings are deliberately not shown. With `MOCK_BACKEND=false` every staff route refuses.
+**Dictation** (`components/staff/Dictation.tsx`): the browser's speech recognition makes text (audio may go to the browser maker), the server sorts it into fields, a person ticks what to apply, and the practitioner still signs. No audio is stored. Before real patients: BAAs for Anthropic and the speech service (or on-premises speech recognition), and counsel's view on consent.
 
 ## Look and feel
 
