@@ -7,6 +7,7 @@ import { getCourses } from '@/content';
 import { money } from '@/lib/format';
 import { LaunchLine, taughtBy } from '@/components/learn/Bits';
 import { OwnedOrBuy } from '@/components/learn/OwnedOrBuy';
+import { PaidReturn, type PaidLabels } from '@/components/learn/PaidReturn';
 import { BuyButton } from '@/components/forms/BuyButton';
 import { Icon } from '@/components/ui/Icon';
 import { Lk } from '@/components/ui/Lk';
@@ -29,6 +30,7 @@ export default async function Courses({ params }: { params: Promise<{ lang: stri
       <PageHead title={t(s + 'title')} lead={t(s + 'lead')} />
       <section className="band bg-oat hill-a">
         <div className="wrap">
+          <PaidReturn labels={t<PaidLabels>('learn.paid')} />
           <div className="cgrid">
             {courses.map((c) => (
               <article key={c.id} className="ccard">

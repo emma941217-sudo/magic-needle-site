@@ -103,7 +103,7 @@
     "zip": "Código postal",
     "phone": "Teléfono (para consultas de entrega)",
     "pay": "Pago",
-    "payBox": "Aquí aparece el formulario seguro de pago (Stripe), con Apple Pay y Google Pay",
+    "payBox": "Pasará a la página de pago seguro de Stripe para ingresar su tarjeta. Allí también puede usar Apple Pay y Google Pay.",
     "summary": "Resumen del pedido",
     "sub": "Subtotal",
     "shipping": "Envío",

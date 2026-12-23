@@ -18,7 +18,7 @@ import { Icon } from '@/components/ui/Icon';
 type Pick = 'eason' | 'maggie' | 'any';
 type View = 'day' | 'week' | 'month';
 interface Sel { ymd: string; s: number; doc: DoctorKey }
-interface Form { name: string; phone: string; email: string; concern: string; lang: Lang; pay: 'card' | 'zelle' | 'ppo'; policy: boolean; sms: boolean }
+interface Form { name: string; phone: string; email: string; concern: string; lang: Lang; pay: 'card' | 'zelle' | 'insurance' | 'ppo'; policy: boolean; sms: boolean }
 interface Done { ref: string; doc: DoctorKey; ymd: string; s: number; dur: number; service: string; price: number; pay: Form['pay']; holdUntil: number | null }
 
 interface Props {
@@ -325,9 +325,10 @@ export function BookingEngine({ lang, dict, fallback, services, standalone, addo
       <div className="opts">
         {payOpt('card', t('book.s4.card'), t('book.s4.cardHelp'))}
         {payOpt('zelle', t('book.s4.zelle'), t('book.s4.zelleHelp'))}
+        {payOpt('insurance', t('book.s4.insReview'), t('book.s4.insReviewHelp'))}
         {hasContractedPayer && payOpt('ppo', t('book.s4.ppo'), t('book.s4.ppoHelp'))}
       </div>
-      {form.pay === 'card' && <div className="cardbox" aria-hidden="true">{t('book.s4.cardBox')}</div>}
+      {(form.pay === 'card' || form.pay === 'insurance') && <div className="cardbox" aria-hidden="true">{t('book.s4.cardBox')}</div>}
       <p className="form-note">{t('book.s4.ins')} <Link className="link" href={href(lang, '/insurance')}>{t('book.s4.insLink')}</Link></p>
       <label className="choice"><input type="checkbox" checked={form.policy} onChange={(e) => set('policy', e.target.checked)} {...bad(form.policy)} /><span>{t('book.s4.policy')}</span></label>
       <label className="choice"><input type="checkbox" checked={form.sms} onChange={(e) => set('sms', e.target.checked)} /><span className="form-note">{t('book.s4.sms')}</span></label>
@@ -353,6 +354,7 @@ export function BookingEngine({ lang, dict, fallback, services, standalone, addo
             <div><dt>{t('book.sum.total')}</dt><dd>{money(done.price)}</dd></div>
           </dl>
           {done.pay === 'zelle' && done.holdUntil && <div className="hold"><h3>{t('book.done.zelleTitle')}</h3><p>{t('book.done.zelleText')} <strong>{fmtDateTime(done.holdUntil, lang)}</strong>. {t('book.done.zelleMore')}</p></div>}
+          {done.pay === 'insurance' && <div className="hold"><h3>{t('book.done.insTitle')}</h3><p>{t('book.done.insText')}</p><Link className="btn btn-primary" href={href(lang, '/insurance', { ref: done.ref })}>{t('book.done.insBtn')}</Link></div>}
           <p className="form-note">{t('book.done.preview')}</p>
           <div className="actions">
             <button type="button" className="btn btn-primary" onClick={() => { setDone(null); setStep(1); setSel(null); setPicked({}); setServiceId('initial'); setDoctor('any'); setAnchor(null); setForm({ name: '', phone: '', email: '', concern: '', lang, pay: 'card', policy: false, sms: false }); }}>{t('book.done.another')}</button>

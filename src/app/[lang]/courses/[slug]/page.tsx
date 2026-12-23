@@ -7,6 +7,7 @@ import { loc } from '@/i18n/translate';
 import { getCourse, getCourses } from '@/content';
 import { taughtBy } from '@/components/learn/Bits';
 import { CoursePlayer } from '@/components/learn/CoursePlayer';
+import { PaidReturn, type PaidLabels } from '@/components/learn/PaidReturn';
 import { BuyButton } from '@/components/forms/BuyButton';
 import { Btn, CtaBand } from '@/components/ui/Page';
 import { Lk } from '@/components/ui/Lk';
@@ -37,7 +38,7 @@ export default async function CoursePage({ params }: { params: Promise<{ lang: s
           <h1>{loc(course.title, lang)}</h1><p className="lead">{loc(course.lead, lang)}</p><p className="form-note">{taughtBy(course, t)}</p>
         </div>
       </section>
-      <section className="band bg-oat hill-a"><div className="wrap"><CoursePlayer lang={lang} dict={only(dict)} fallback={only(fallback)} course={course} /></div></section>
+      <section className="band bg-oat hill-a"><div className="wrap"><PaidReturn labels={t<PaidLabels>('learn.paid')} /><CoursePlayer lang={lang} dict={only(dict)} fallback={only(fallback)} course={course} /></div></section>
       <CtaBand title={t('learn.crs.bundle')} tint="sage" hill="hill-b">
         <BuyButton item="bundle" className="btn btn-primary">{t('learn.crs.bundleBuy')}</BuyButton>
         <Btn lang={lang} to="/courses" kind="quiet">{t('learn.crs.back')}</Btn>

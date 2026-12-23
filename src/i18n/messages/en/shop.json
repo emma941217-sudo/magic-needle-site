@@ -103,7 +103,7 @@
     "zip": "ZIP code",
     "phone": "Phone (for delivery questions)",
     "pay": "Payment",
-    "payBox": "Secure payment form (Stripe), with Apple Pay and Google Pay, appears here",
+    "payBox": "You will be taken to Stripe's secure payment page to enter your card. Apple Pay and Google Pay are available there.",
     "summary": "Order summary",
     "sub": "Subtotal",
     "shipping": "Shipping",

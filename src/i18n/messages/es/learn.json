@@ -150,5 +150,13 @@
     "full": "Pantalla completa",
     "notice": "Solo para uso personal. El video lleva un código de espectador; no lo grabe ni lo comparta.",
     "away": "El video se pausa y se difumina mientras está fuera de esta página. Pulse reproducir para seguir."
+  },
+  "paid": {
+    "checking": "Confirmando su pago con Stripe…",
+    "done": "Pago recibido. Su curso está desbloqueado.",
+    "notPaid": "Este pago no se ha completado, así que el curso sigue bloqueado.",
+    "otherBrowser": "Abra el curso en el navegador con el que pagó. Si ya pagó y no puede verlo, contáctenos.",
+    "failed": "No pudimos confirmar este pago. Si ya pagó, inténtelo de nuevo o contáctenos. No pague dos veces.",
+    "retry": "Comprobar de nuevo"
   }
 }

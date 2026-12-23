@@ -82,7 +82,9 @@
     "required": "Please complete the highlighted fields.",
     "ppo": "Insurance (verified plan)",
     "ppoHelp": "Your benefits have been verified. We’ll bill your plan.",
-    "taken": "Sorry, someone just booked that time. Please pick another."
+    "taken": "Sorry, someone just booked that time. Please pick another.",
+    "insReview": "Insurance: benefit review + superbill",
+    "insReviewHelp": "Your card is saved securely to hold your time and is only charged under our 24-hour cancellation policy. Send us your plan details and we’ll check your out-of-network acupuncture benefits. After each visit you receive an itemized superbill for possible reimbursement. A benefits quote is not a guarantee of coverage."
   },
   "sum": {
     "title": "Your visit",
@@ -104,7 +106,10 @@
     "zelleMore": "Payment instructions are in your confirmation email.",
     "another": "Book another visit",
     "home": "Back to home",
-    "preview": "Preview only: no appointment was created."
+    "preview": "Preview only: no appointment was created.",
+    "insTitle": "Next step: your insurance review",
+    "insText": "Send your plan details so our billing team can check your benefits before your visit. We reply by email within 24 business hours.",
+    "insBtn": "Start benefit review"
   },
   "lang": {
     "en": "English",

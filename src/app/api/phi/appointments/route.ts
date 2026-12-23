@@ -2,6 +2,7 @@ import { appointmentSchema } from '@/lib/schemas';
 import { fail, mockMode, notImplemented, ok, readJson, reference } from '@/lib/api';
 import { busyBetween, recordBooking } from '@/lib/scheduling/mock-provider';
 import { assignDoctor, laNow, type DoctorKey } from '@/lib/scheduling/slots';
+import { getPayers } from '@/content';
 
 /**
  * POST /api/phi/appointments  (PHI: patient name, contact details and chief complaint)
@@ -14,6 +15,12 @@ export async function POST(req: Request) {
   if ('error' in body) return body.error;
   const a = body.data;
   if (!mockMode()) return notImplemented('POST /api/phi/appointments');
+
+  // "Bill my plan" is only allowed while a payer contract is effective. The booking page hides it, but the server must refuse it too (blueprint §5.4).
+  if (a.payment === 'ppo') {
+    const { payers } = await getPayers();
+    if (!payers.some((p) => p.contract === 'effective')) return fail('payer_not_contracted', 'Billing a plan is not available yet. Please choose another option or request a benefit review.', 422);
+  }
 
   const doctors: DoctorKey[] = a.doctor === 'any' ? ['eason', 'maggie'] : [a.doctor];
   const busy = busyBetween(a.date, a.date, doctors);

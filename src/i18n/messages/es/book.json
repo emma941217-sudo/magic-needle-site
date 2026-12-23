@@ -82,7 +82,9 @@
     "required": "Complete los campos resaltados.",
     "ppo": "Seguro (plan verificado)",
     "ppoHelp": "Sus beneficios fueron verificados. Facturaremos a su plan.",
-    "taken": "Lo sentimos, alguien acaba de reservar ese horario. Elija otro."
+    "taken": "Lo sentimos, alguien acaba de reservar ese horario. Elija otro.",
+    "insReview": "Seguro: revisión de beneficios + superbill",
+    "insReviewHelp": "Su tarjeta se guarda de forma segura para reservar su horario y solo se cobra según nuestra política de cancelación de 24 horas. Envíenos los datos de su plan y revisaremos sus beneficios de acupuntura fuera de la red. Después de cada visita recibe un superbill detallado para un posible reembolso. Una cotización de beneficios no garantiza la cobertura."
   },
   "sum": {
     "title": "Su visita",
@@ -104,7 +106,10 @@
     "zelleMore": "Las instrucciones de pago están en su correo de confirmación.",
     "another": "Reservar otra visita",
     "home": "Volver al inicio",
-    "preview": "Solo vista previa: no se creó ninguna cita."
+    "preview": "Solo vista previa: no se creó ninguna cita.",
+    "insTitle": "Siguiente paso: la revisión de su seguro",
+    "insText": "Envíe los datos de su plan para que nuestro equipo de facturación revise sus beneficios antes de su visita. Respondemos por correo en 24 horas hábiles.",
+    "insBtn": "Iniciar revisión de beneficios"
   },
   "lang": {
     "en": "English",

@@ -150,5 +150,13 @@
     "full": "Full screen",
     "notice": "For your personal viewing only. The video carries a viewer code; please do not record or share it.",
     "away": "The video pauses and blurs while you are away from this page. Press play to continue."
+  },
+  "paid": {
+    "checking": "Confirming your payment with Stripe…",
+    "done": "Payment received. Your course is unlocked.",
+    "notPaid": "This payment is not complete, so the course is still locked.",
+    "otherBrowser": "Please open the course in the browser you paid with. If you have paid and cannot watch, contact us.",
+    "failed": "We could not confirm this payment. If you have paid, try again or contact us. Please do not pay twice.",
+    "retry": "Check again"
   }
 }

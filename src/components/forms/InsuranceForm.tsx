@@ -1,4 +1,5 @@
 'use client';
+import { useEffect, useState } from 'react';
 import type { Lang } from '@/i18n/config';
 import type { Dict } from '@/i18n/translate';
 import { useT } from '@/i18n/use-t';
@@ -9,6 +10,12 @@ export function InsuranceForm({ lang, dict, fallback, carriers }: { lang: Lang; 
   const t = useT(lang, dict, fallback);
   const { submit, sending, error, result, reset } = useSubmit<{ reference: string }>('/api/phi/insurance-verifications');
   const f = 'ins.f.';
+  // Comes from the booking page as /insurance?ref=MN-XXXXXX so the review can be linked to the appointment.
+  const [ref, setRef] = useState<string | undefined>();
+  useEffect(() => {
+    const r = new URLSearchParams(window.location.search).get('ref');
+    if (r && /^MN-[A-Z0-9]{6}$/.test(r)) setRef(r);
+  }, []);
 
   if (result) {
     return (
@@ -36,7 +43,7 @@ export function InsuranceForm({ lang, dict, fallback, carriers }: { lang: Lang; 
         await submit({
           firstName: d.get('first'), lastName: d.get('last'), dateOfBirth: d.get('dob'), phone: d.get('phone'), email: d.get('email'),
           carrier: d.get('carrier'), memberId: d.get('member'), groupNumber: d.get('group') || undefined,
-          primarySubscriber: d.get('sub'), consent: d.get('consent') === 'on',
+          primarySubscriber: d.get('sub'), consent: d.get('consent') === 'on', appointmentRef: ref,
         });
       }}>
         <div className="form-grid">

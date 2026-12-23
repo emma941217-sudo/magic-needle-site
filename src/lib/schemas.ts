@@ -15,7 +15,8 @@ export const appointmentSchema = z.object({
   startMinute: z.number().int().min(0).max(24 * 60),
   durationMinutes: z.number().int().min(15).max(240),
   customer: z.object({ name, phone, email, concern: z.string().max(2000).default(''), lang, sms: z.boolean().default(false) }),
-  payment: z.enum(['card', 'zelle', 'ppo']),
+  /** card = card on file; zelle = deposit; insurance = benefit review + superbill (patient is not billed to a plan); ppo = bill a contracted plan (only while a contract is effective). */
+  payment: z.enum(['card', 'zelle', 'insurance', 'ppo']),
   cancellationPolicyAccepted: z.literal(true),
 });
 export type AppointmentInput = z.infer<typeof appointmentSchema>;
@@ -32,6 +33,8 @@ export const insuranceSchema = z.object({
   primarySubscriber: z.enum(['yes', 'no']), consent: z.literal(true),
   /** Card photos are uploaded separately (multipart or a signed-URL upload). Not part of this JSON body. */
   cardFrontUploadId: z.string().optional(), cardBackUploadId: z.string().optional(),
+  /** Confirmation code of the booking this review belongs to (set when the patient comes from the booking page). */
+  appointmentRef: z.string().regex(/^MN-[A-Z0-9]{6}$/).optional(),
 });
 
 export const contactSchema = z.object({ name, email, phone: z.string().max(40).optional(), lang, message: z.string().trim().min(2).max(4000) });
@@ -53,6 +56,8 @@ export const checkoutSchema = z.object({
   lang,
 });
 export const purchaseSchema = z.object({ item: z.string().min(1), renewalConsent: z.boolean().default(false), lang });
+/** A Stripe Checkout Session id, as added to the return address. */
+export const purchaseConfirmSchema = z.object({ session: z.string().regex(/^cs_[A-Za-z0-9_]{10,250}$/) });
 
 /* Scribe desk (staff only, PHI) */
 const long = z.string().max(6000);

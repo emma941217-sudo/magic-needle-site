@@ -103,7 +103,7 @@
     "zip": "邮编",
     "phone": "电话（用于配送沟通）",
     "pay": "支付",
-    "payBox": "此处将出现安全支付表单（Stripe），支持 Apple Pay 与 Google Pay",
+    "payBox": "点击下方按钮后，将跳转到 Stripe 安全支付页面填写银行卡信息，并可使用 Apple Pay 与 Google Pay。",
     "summary": "订单摘要",
     "sub": "小计",
     "shipping": "运费",

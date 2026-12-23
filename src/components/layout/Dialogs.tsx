@@ -116,14 +116,18 @@ function BuyDialog({ lang, dict, fallback, purchasables }: Props) {
   const item = buy ? purchasables[buy] : undefined;
   const [consent, setConsent] = useState(false);
   const [status, setStatus] = useState<{ text: string; error: boolean }>({ text: '', error: false });
+  const [busy, setBusy] = useState(false);
   const recurring = item?.kind === 'plan';
-  const shut = () => { close('buy'); setStatus({ text: '', error: false }); setConsent(false); };
+  const shut = () => { close('buy'); setBusy(false); setStatus({ text: '', error: false }); setConsent(false); };
 
   async function go() {
     if (!buy || !item) return;
     if (recurring && !consent) { setStatus({ text: t('buy.consent'), error: true }); return; }
-    // Real flow: this call returns a Stripe Checkout URL and the browser redirects to it. Access is granted by the webhook, not here.
-    const res = await postJson('/api/purchases', { item: buy, renewalConsent: consent, lang });
+    setBusy(true);
+    const res = await postJson<{ url?: string }>('/api/purchases', { item: buy, renewalConsent: consent, lang });
+    // Real payment: go to Stripe's page. The course opens after /api/purchases/confirm has checked the payment.
+    if (res.ok && res.data.url) { window.location.assign(res.data.url); return; }
+    setBusy(false);
     if (!res.ok) { setStatus({ text: res.message, error: true }); return; }
     if (item.kind === 'course' || item.kind === 'bundle') {
       grant(buy);
@@ -148,7 +152,7 @@ function BuyDialog({ lang, dict, fallback, purchasables }: Props) {
               </>
             )}
             <p className={`status${status.error ? ' err' : ''}`} role="status">{status.text}</p>
-            <button type="button" className="btn btn-primary" style={{ width: '100%' }} onClick={go}>{t('buy.pay')}</button>
+            <button type="button" className="btn btn-primary" style={{ width: '100%' }} disabled={busy} onClick={go}>{t('buy.pay')}</button>
           </div>
         )}
       </div>

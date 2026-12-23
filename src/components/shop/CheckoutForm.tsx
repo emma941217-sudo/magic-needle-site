@@ -1,4 +1,5 @@
 'use client';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import type { Lang } from '@/i18n/config';
 import { loc, type Dict } from '@/i18n/translate';
@@ -14,17 +15,24 @@ import type { CartProduct } from '@/components/layout/Dialogs';
 export function CheckoutForm({ lang, dict, fallback, products, states }: { lang: Lang; dict: Dict; fallback: Dict; products: CartProduct[]; states: [string, string][] }) {
   const t = useT(lang, dict, fallback);
   const { lines, clear } = useCart();
-  const { submit, sending, error, result } = useSubmit<{ orderNumber: string }>('/api/checkout');
+  const { submit, sending, error, result } = useSubmit<{ orderNumber: string; url?: string; mock?: boolean }>('/api/checkout');
+  // Stripe sends the customer back here with ?paid=<order number>. This only changes what is shown; the webhook is what confirms payment.
+  const [paid, setPaid] = useState<string | null>(null);
+  useEffect(() => {
+    const n = new URLSearchParams(window.location.search).get('paid');
+    if (n && /^MN-O-[A-Z0-9]{6}$/.test(n)) { setPaid(n); clear(); }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const bySku = new Map(products.map((p) => [p.sku, p]));
   const shown = lines.filter((l) => bySku.has(l.sku));
   const c = 'shop.co.';
   const subs = shown.filter((l) => l.sub > 0);
   const total = subtotalCents(shown, (sku) => bySku.get(sku)!.price);
 
-  if (result) {
+  if ((result && !result.url) || paid) {
     return (
       <div className="wrap co"><div className="panel"><div className="done-card">
-        <Icon name="check" /><h2>{t(c + 'done')}</h2><p>{t(c + 'doneText')}</p><p><strong>{t(c + 'num')}:</strong> {result.orderNumber}</p><p className="form-note">{t(c + 'preview')}</p>
+        <Icon name="check" /><h2>{t(c + 'done')}</h2><p>{t(c + 'doneText')}</p><p><strong>{t(c + 'num')}:</strong> {paid ?? result?.orderNumber}</p>{!paid && result?.mock && <p className="form-note">{t(c + 'preview')}</p>}
         <Link className="btn btn-primary" href={href(lang, '/shop')}>{t(c + 'again')}</Link>
       </div></div></div>
     );
@@ -45,7 +53,11 @@ export function CheckoutForm({ lang, dict, fallback, products, states }: { lang:
             shipping: { name: d.get('name'), line1: d.get('a1'), line2: d.get('a2') || undefined, city: d.get('city'), state: d.get('state'), zip: d.get('zip'), phone: d.get('phone') || undefined },
             lines: shown, termsAccepted: d.get('terms') === 'on', subscriptionConsent: d.get('subConsent') === 'on', lang,
           });
-          if (res.ok) clear();
+          if (res.ok) {
+            // Real payment: go to Stripe's hosted page. The cart is cleared when the customer comes back paid.
+            if (res.data.url) { window.location.href = res.data.url; return; }
+            clear();
+          }
         }}>
           <h2>{t(c + 'contact')}</h2>{field('email', t(c + 'email'), 'email', { required: true, autoComplete: 'email' })}
           <h2 className="mt">{t(c + 'ship')}</h2><p className="form-note">{t(c + 'usOnly')}</p>
